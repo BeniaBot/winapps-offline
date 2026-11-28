@@ -36,8 +36,8 @@
  },
  "IsoBuilder.exe": {
   "carry": 25,
-  "seen": 18,
-  "total": 43
+  "seen": 19,
+  "total": 44
  },
  "Setup-3DViewer-Original.exe": {
   "carry": 6,
@@ -81,8 +81,8 @@
  },
  "Setup-Calculator.exe": {
   "carry": 6,
-  "seen": 31,
-  "total": 37
+  "seen": 32,
+  "total": 38
  },
  "Setup-Camera.exe": {
   "carry": 4,
@@ -226,8 +226,8 @@
  },
  "Setup-Notepad-Win11.exe": {
   "carry": 5,
-  "seen": 59,
-  "total": 64
+  "seen": 60,
+  "total": 65
  },
  "Setup-OfficeHub.exe": {
   "carry": 4,
@@ -241,8 +241,8 @@
  },
  "Setup-Paint-Win11.exe": {
   "carry": 5,
-  "seen": 26,
-  "total": 31
+  "seen": 27,
+  "total": 32
  },
  "Setup-Paint3D-Original.exe": {
   "carry": 0,
@@ -336,8 +336,8 @@
  },
  "Setup-SnippingTool-Win11.exe": {
   "carry": 0,
-  "seen": 34,
-  "total": 34
+  "seen": 37,
+  "total": 37
  },
  "Setup-SoundRecorder-Win10.exe": {
   "carry": 2,
