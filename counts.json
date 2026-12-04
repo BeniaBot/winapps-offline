@@ -16,8 +16,8 @@
  },
  "Csharf.bat": {
   "carry": 15,
-  "seen": 9,
-  "total": 24
+  "seen": 10,
+  "total": 25
  },
  "disc-kit.zip": {
   "carry": 1,
@@ -191,8 +191,8 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 28,
-  "total": 144
+  "seen": 30,
+  "total": 146
  },
  "Setup-MediaPlayer.exe": {
   "carry": 1,
@@ -396,8 +396,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 80,
-  "total": 85
+  "seen": 81,
+  "total": 86
  },
  "Setup-Translator-Original.exe": {
   "carry": 6,
