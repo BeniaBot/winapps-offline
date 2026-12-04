@@ -1,8 +1,8 @@
 {
  "2049_Setup.exe": {
   "carry": 16,
-  "seen": 5,
-  "total": 21
+  "seen": 6,
+  "total": 22
  },
  "AnyDesk-5.2.1.exe": {
   "carry": 0,
@@ -11,13 +11,13 @@
  },
  "CapsFix-5.exe": {
   "carry": 0,
-  "seen": 24,
-  "total": 24
+  "seen": 26,
+  "total": 26
  },
  "Csharf.bat": {
   "carry": 15,
-  "seen": 8,
-  "total": 23
+  "seen": 9,
+  "total": 24
  },
  "disc-kit.zip": {
   "carry": 1,
@@ -31,13 +31,13 @@
  },
  "ELIZA.exe": {
   "carry": 1,
-  "seen": 42,
-  "total": 43
+  "seen": 43,
+  "total": 44
  },
  "IsoBuilder.exe": {
   "carry": 25,
-  "seen": 29,
-  "total": 54
+  "seen": 30,
+  "total": 55
  },
  "Setup-3DViewer-Original.exe": {
   "carry": 6,
@@ -81,8 +81,8 @@
  },
  "Setup-Calculator.exe": {
   "carry": 6,
-  "seen": 45,
-  "total": 51
+  "seen": 46,
+  "total": 52
  },
  "Setup-Camera.exe": {
   "carry": 4,
@@ -96,8 +96,8 @@
  },
  "Setup-Clock.exe": {
   "carry": 3,
-  "seen": 43,
-  "total": 46
+  "seen": 44,
+  "total": 47
  },
  "Setup-Copilot.exe": {
   "carry": 1,
@@ -151,8 +151,8 @@
  },
  "Setup-Hebrew.exe": {
   "carry": 0,
-  "seen": 43,
-  "total": 43
+  "seen": 44,
+  "total": 44
  },
  "Setup-HEIFExtension.exe": {
   "carry": 4,
@@ -191,8 +191,8 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 27,
-  "total": 143
+  "seen": 28,
+  "total": 144
  },
  "Setup-MediaPlayer.exe": {
   "carry": 1,
@@ -221,13 +221,13 @@
  },
  "Setup-News.exe": {
   "carry": 0,
-  "seen": 32,
-  "total": 32
+  "seen": 33,
+  "total": 33
  },
  "Setup-Notepad-Win11.exe": {
   "carry": 5,
-  "seen": 78,
-  "total": 83
+  "seen": 80,
+  "total": 85
  },
  "Setup-OfficeHub.exe": {
   "carry": 4,
@@ -241,8 +241,8 @@
  },
  "Setup-Paint-Win11.exe": {
   "carry": 5,
-  "seen": 38,
-  "total": 43
+  "seen": 39,
+  "total": 44
  },
  "Setup-Paint3D-Original.exe": {
   "carry": 0,
@@ -281,8 +281,8 @@
  },
  "Setup-Photos.exe": {
   "carry": 4,
-  "seen": 67,
-  "total": 71
+  "seen": 68,
+  "total": 72
  },
  "Setup-PowerBI-Original.exe": {
   "carry": 6,
@@ -336,8 +336,8 @@
  },
  "Setup-SnippingTool-Win11.exe": {
   "carry": 0,
-  "seen": 48,
-  "total": 48
+  "seen": 49,
+  "total": 49
  },
  "Setup-SoundRecorder-Win10.exe": {
   "carry": 2,
@@ -351,13 +351,13 @@
  },
  "Setup-StickyNotes.exe": {
   "carry": 7,
-  "seen": 49,
-  "total": 56
+  "seen": 50,
+  "total": 57
  },
  "Setup-Store.exe": {
   "carry": 0,
-  "seen": 45,
-  "total": 45
+  "seen": 51,
+  "total": 51
  },
  "Setup-StorePurchase.exe": {
   "carry": 1,
@@ -396,8 +396,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 79,
-  "total": 84
+  "seen": 80,
+  "total": 85
  },
  "Setup-Translator-Original.exe": {
   "carry": 6,
@@ -406,8 +406,8 @@
  },
  "Setup-Translator.exe": {
   "carry": 9,
-  "seen": 46,
-  "total": 55
+  "seen": 47,
+  "total": 56
  },
  "Setup-VP9Extension.exe": {
   "carry": 5,
@@ -416,8 +416,8 @@
  },
  "Setup-Weather.exe": {
   "carry": 1,
-  "seen": 46,
-  "total": 47
+  "seen": 47,
+  "total": 48
  },
  "Setup-WebpExtension.exe": {
   "carry": 6,
@@ -451,8 +451,8 @@
  },
  "SilentInstall.exe": {
   "carry": 0,
-  "seen": 28,
-  "total": 28
+  "seen": 29,
+  "total": 29
  },
  "StoreShell.exe": {
   "carry": 0,
@@ -461,18 +461,18 @@
  },
  "SubtitleStudio.exe": {
   "carry": 2,
-  "seen": 20,
-  "total": 22
+  "seen": 21,
+  "total": 23
  },
  "System-Components-All.exe": {
   "carry": 0,
-  "seen": 43,
-  "total": 43
+  "seen": 45,
+  "total": 45
  },
  "TikNick-Setup.exe": {
   "carry": 10,
-  "seen": 4,
-  "total": 14
+  "seen": 5,
+  "total": 15
  },
  "VC2005-x64.exe": {
   "carry": 0,
@@ -546,8 +546,8 @@
  },
  "WolfSheepCabbage.html": {
   "carry": 12,
-  "seen": 29,
-  "total": 41
+  "seen": 30,
+  "total": 42
  },
  "#87b32f25445b2575": {
   "carry": 0,
