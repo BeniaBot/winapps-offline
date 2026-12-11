@@ -1,8 +1,8 @@
 {
  "2049_Setup.exe": {
   "carry": 23,
-  "seen": 1,
-  "total": 24
+  "seen": 2,
+  "total": 25
  },
  "AnyDesk-5.2.1.exe": {
   "carry": 0,
@@ -11,13 +11,13 @@
  },
  "CapsFix-5.exe": {
   "carry": 0,
-  "seen": 27,
-  "total": 27
+  "seen": 28,
+  "total": 28
  },
  "Csharf.bat": {
   "carry": 15,
-  "seen": 10,
-  "total": 25
+  "seen": 12,
+  "total": 27
  },
  "disc-kit.zip": {
   "carry": 1,
@@ -31,93 +31,93 @@
  },
  "ELIZA.exe": {
   "carry": 1,
-  "seen": 44,
-  "total": 45
+  "seen": 45,
+  "total": 46
  },
  "IsoBuilder.exe": {
   "carry": 25,
-  "seen": 34,
-  "total": 59
+  "seen": 35,
+  "total": 60
  },
  "Setup-3DViewer-Original.exe": {
-  "carry": 6,
-  "seen": 7,
-  "total": 13
- },
- "Setup-3DViewer.exe": {
-  "carry": 3,
-  "seen": 44,
-  "total": 47
- },
- "Setup-AnyDesk-5.2.exe": {
-  "carry": 1,
-  "seen": 20,
-  "total": 21
- },
- "Setup-AppInstaller.exe": {
-  "carry": 2,
-  "seen": 45,
-  "total": 47
- },
- "Setup-AV1Extension.exe": {
-  "carry": 5,
-  "seen": 47,
-  "total": 52
- },
- "Setup-BingSearch.exe": {
-  "carry": 1,
-  "seen": 27,
-  "total": 28
- },
- "Setup-Builder3D-Original.exe": {
   "carry": 6,
   "seen": 8,
   "total": 14
  },
- "Setup-Builder3D.exe": {
-  "carry": 4,
-  "seen": 41,
-  "total": 45
- },
- "Setup-Calculator.exe": {
-  "carry": 6,
-  "seen": 47,
-  "total": 53
- },
- "Setup-Camera.exe": {
-  "carry": 4,
-  "seen": 45,
-  "total": 49
- },
- "Setup-Clipchamp.exe": {
-  "carry": 8,
-  "seen": 53,
-  "total": 61
- },
- "Setup-Clock.exe": {
+ "Setup-3DViewer.exe": {
   "carry": 3,
   "seen": 45,
   "total": 48
  },
+ "Setup-AnyDesk-5.2.exe": {
+  "carry": 1,
+  "seen": 21,
+  "total": 22
+ },
+ "Setup-AppInstaller.exe": {
+  "carry": 2,
+  "seen": 46,
+  "total": 48
+ },
+ "Setup-AV1Extension.exe": {
+  "carry": 5,
+  "seen": 48,
+  "total": 53
+ },
+ "Setup-BingSearch.exe": {
+  "carry": 1,
+  "seen": 28,
+  "total": 29
+ },
+ "Setup-Builder3D-Original.exe": {
+  "carry": 6,
+  "seen": 9,
+  "total": 15
+ },
+ "Setup-Builder3D.exe": {
+  "carry": 4,
+  "seen": 42,
+  "total": 46
+ },
+ "Setup-Calculator.exe": {
+  "carry": 6,
+  "seen": 48,
+  "total": 54
+ },
+ "Setup-Camera.exe": {
+  "carry": 4,
+  "seen": 46,
+  "total": 50
+ },
+ "Setup-Clipchamp.exe": {
+  "carry": 8,
+  "seen": 54,
+  "total": 62
+ },
+ "Setup-Clock.exe": {
+  "carry": 3,
+  "seen": 46,
+  "total": 49
+ },
  "Setup-Copilot.exe": {
   "carry": 1,
-  "seen": 29,
-  "total": 30
+  "seen": 30,
+  "total": 31
  },
  "Setup-CrossDevice-Win10.exe": {
   "carry": 0,
-  "seen": 17,
-  "total": 17
+  "seen": 18,
+  "total": 18
  },
  "Setup-CrossDevice-Win11.exe": {
   "carry": 1,
-  "seen": 26,
-  "total": 27
+  "seen": 28,
+  "total": 29
  },
  "Setup-DevHomeGitHub.exe": {
   "carry": 3,
-  "seen": 33,
-  "total": 36
+  "seen": 34,
+  "total": 37
  },
  "Setup-Everything-Hebrew.exe": {
   "carry": 0,
@@ -126,63 +126,63 @@
  },
  "Setup-Family.exe": {
   "carry": 2,
-  "seen": 28,
-  "total": 30
+  "seen": 29,
+  "total": 31
  },
  "Setup-FeedbackHub.exe": {
   "carry": 0,
-  "seen": 26,
-  "total": 26
+  "seen": 28,
+  "total": 28
  },
  "Setup-FileRecovery.exe": {
   "carry": 16,
-  "seen": 60,
-  "total": 76
+  "seen": 61,
+  "total": 77
  },
  "Setup-GetHelp-Win10.exe": {
   "carry": 0,
-  "seen": 15,
-  "total": 15
+  "seen": 16,
+  "total": 16
  },
  "Setup-GetHelp-Win11.exe": {
   "carry": 1,
-  "seen": 31,
-  "total": 32
+  "seen": 32,
+  "total": 33
  },
  "Setup-Hebrew.exe": {
   "carry": 0,
-  "seen": 45,
-  "total": 45
+  "seen": 46,
+  "total": 46
  },
  "Setup-HEIFExtension.exe": {
   "carry": 4,
-  "seen": 43,
-  "total": 47
+  "seen": 44,
+  "total": 48
  },
  "Setup-HEVCExtension-Win10.exe": {
   "carry": 1,
-  "seen": 22,
-  "total": 23
+  "seen": 23,
+  "total": 24
  },
  "Setup-HEVCExtension-Win11.exe": {
+  "carry": 2,
+  "seen": 44,
+  "total": 46
+ },
+ "Setup-Journal-Original.exe": {
+  "carry": 7,
+  "seen": 8,
+  "total": 15
+ },
+ "Setup-Journal.exe": {
   "carry": 2,
   "seen": 43,
   "total": 45
  },
- "Setup-Journal-Original.exe": {
-  "carry": 7,
-  "seen": 7,
-  "total": 14
- },
- "Setup-Journal.exe": {
-  "carry": 2,
-  "seen": 42,
-  "total": 44
- },
  "Setup-Mail.exe": {
   "carry": 1,
-  "seen": 34,
-  "total": 35
+  "seen": 35,
+  "total": 36
  },
  "Setup-Maps-Original.exe": {
   "carry": 0,
@@ -191,68 +191,68 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 36,
-  "total": 152
+  "seen": 37,
+  "total": 153
  },
  "Setup-MediaPlayer.exe": {
   "carry": 1,
-  "seen": 51,
-  "total": 52
+  "seen": 52,
+  "total": 53
  },
  "Setup-Messaging-Win10.exe": {
   "carry": 1,
-  "seen": 15,
-  "total": 16
+  "seen": 16,
+  "total": 17
  },
  "Setup-Messaging-Win11.exe": {
   "carry": 1,
-  "seen": 26,
-  "total": 27
+  "seen": 27,
+  "total": 28
  },
  "Setup-MixedReality.exe": {
   "carry": 2,
-  "seen": 34,
-  "total": 36
+  "seen": 35,
+  "total": 37
  },
  "Setup-MoviesTV.exe": {
   "carry": 3,
-  "seen": 53,
-  "total": 56
+  "seen": 54,
+  "total": 57
  },
  "Setup-News.exe": {
   "carry": 0,
-  "seen": 34,
-  "total": 34
+  "seen": 35,
+  "total": 35
  },
  "Setup-Notepad-Win11.exe": {
   "carry": 5,
-  "seen": 81,
-  "total": 86
+  "seen": 84,
+  "total": 89
  },
  "Setup-OfficeHub.exe": {
   "carry": 4,
-  "seen": 42,
-  "total": 46
+  "seen": 43,
+  "total": 47
  },
  "Setup-OneNote.exe": {
   "carry": 5,
-  "seen": 41,
-  "total": 46
+  "seen": 43,
+  "total": 48
  },
  "Setup-Paint-Win11.exe": {
   "carry": 5,
-  "seen": 40,
-  "total": 45
+  "seen": 41,
+  "total": 46
  },
  "Setup-Paint3D-Original.exe": {
   "carry": 0,
-  "seen": 9,
-  "total": 9
+  "seen": 10,
+  "total": 10
  },
  "Setup-Paint3D.exe": {
   "carry": 13,
-  "seen": 41,
-  "total": 54
+  "seen": 43,
+  "total": 56
  },
  "Setup-PCManager-Hebrew.exe": {
   "carry": 1,
@@ -261,23 +261,23 @@
  },
  "Setup-PCManager.exe": {
   "carry": 6,
-  "seen": 46,
-  "total": 52
+  "seen": 47,
+  "total": 53
  },
  "Setup-People.exe": {
   "carry": 1,
-  "seen": 34,
-  "total": 35
+  "seen": 35,
+  "total": 36
  },
  "Setup-PhoneLink-Win10.exe": {
   "carry": 0,
-  "seen": 16,
-  "total": 16
+  "seen": 17,
+  "total": 17
  },
  "Setup-PhoneLink-Win11.exe": {
   "carry": 1,
-  "seen": 28,
-  "total": 29
+  "seen": 29,
+  "total": 30
  },
  "Setup-Photos.exe": {
   "carry": 4,
@@ -286,93 +286,93 @@
  },
  "Setup-PowerBI-Original.exe": {
   "carry": 6,
-  "seen": 9,
-  "total": 15
+  "seen": 10,
+  "total": 16
  },
  "Setup-PowerBI.exe": {
   "carry": 1,
-  "seen": 38,
-  "total": 39
+  "seen": 39,
+  "total": 40
  },
  "Setup-PowerShell.exe": {
   "carry": 2,
-  "seen": 35,
-  "total": 37
+  "seen": 36,
+  "total": 38
  },
  "Setup-Print3D-Original.exe": {
   "carry": 6,
-  "seen": 8,
-  "total": 14
+  "seen": 9,
+  "total": 15
  },
  "Setup-Print3D.exe": {
   "carry": 4,
-  "seen": 38,
-  "total": 42
+  "seen": 39,
+  "total": 43
  },
  "Setup-QuickAssist.exe": {
   "carry": 0,
-  "seen": 27,
-  "total": 27
+  "seen": 28,
+  "total": 28
  },
  "Setup-RawExtension-Win10.exe": {
   "carry": 2,
-  "seen": 22,
-  "total": 24
+  "seen": 23,
+  "total": 25
  },
  "Setup-RawExtension-Win11.exe": {
   "carry": 4,
-  "seen": 47,
-  "total": 51
- },
- "Setup-RemoteDesktop.exe": {
-  "carry": 1,
-  "seen": 31,
-  "total": 32
- },
- "Setup-SnippingTool-Win10.exe": {
-  "carry": 3,
-  "seen": 27,
-  "total": 30
- },
- "Setup-SnippingTool-Win11.exe": {
-  "carry": 0,
-  "seen": 50,
-  "total": 50
- },
- "Setup-SoundRecorder-Win10.exe": {
-  "carry": 2,
-  "seen": 20,
-  "total": 22
- },
- "Setup-SoundRecorder-Win11.exe": {
-  "carry": 1,
-  "seen": 38,
-  "total": 39
- },
- "Setup-StickyNotes.exe": {
-  "carry": 7,
-  "seen": 51,
-  "total": 58
- },
- "Setup-Store.exe": {
-  "carry": 0,
-  "seen": 52,
+  "seen": 48,
   "total": 52
  },
- "Setup-StorePurchase.exe": {
+ "Setup-RemoteDesktop.exe": {
   "carry": 1,
   "seen": 32,
   "total": 33
  },
+ "Setup-SnippingTool-Win10.exe": {
+  "carry": 3,
+  "seen": 28,
+  "total": 31
+ },
+ "Setup-SnippingTool-Win11.exe": {
+  "carry": 0,
+  "seen": 51,
+  "total": 51
+ },
+ "Setup-SoundRecorder-Win10.exe": {
+  "carry": 2,
+  "seen": 21,
+  "total": 23
+ },
+ "Setup-SoundRecorder-Win11.exe": {
+  "carry": 1,
+  "seen": 39,
+  "total": 40
+ },
+ "Setup-StickyNotes.exe": {
+  "carry": 7,
+  "seen": 53,
+  "total": 60
+ },
+ "Setup-Store.exe": {
+  "carry": 0,
+  "seen": 54,
+  "total": 54
+ },
+ "Setup-StorePurchase.exe": {
+  "carry": 1,
+  "seen": 33,
+  "total": 34
+ },
  "Setup-Sway-Original.exe": {
   "carry": 6,
-  "seen": 9,
-  "total": 15
+  "seen": 10,
+  "total": 16
  },
  "Setup-Sway.exe": {
   "carry": 1,
-  "seen": 37,
-  "total": 38
+  "seen": 38,
+  "total": 39
  },
  "Setup-Sysinternals.exe": {
   "carry": 4,
@@ -381,48 +381,48 @@
  },
  "Setup-Terminal.exe": {
   "carry": 3,
-  "seen": 42,
-  "total": 45
+  "seen": 43,
+  "total": 46
  },
  "Setup-TerminalPreview.exe": {
   "carry": 4,
-  "seen": 34,
-  "total": 38
+  "seen": 36,
+  "total": 40
  },
  "Setup-ToDo.exe": {
   "carry": 1,
-  "seen": 65,
-  "total": 66
+  "seen": 67,
+  "total": 68
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 82,
-  "total": 87
+  "seen": 85,
+  "total": 90
  },
  "Setup-Translator-Original.exe": {
   "carry": 6,
-  "seen": 15,
-  "total": 21
+  "seen": 16,
+  "total": 22
  },
  "Setup-Translator.exe": {
   "carry": 9,
-  "seen": 48,
-  "total": 57
+  "seen": 49,
+  "total": 58
  },
  "Setup-VP9Extension.exe": {
   "carry": 5,
-  "seen": 49,
-  "total": 54
+  "seen": 50,
+  "total": 55
  },
  "Setup-Weather.exe": {
   "carry": 1,
-  "seen": 48,
-  "total": 49
+  "seen": 49,
+  "total": 50
  },
  "Setup-WebpExtension.exe": {
   "carry": 6,
-  "seen": 49,
-  "total": 55
+  "seen": 54,
+  "total": 60
  },
  "Setup-Whiteboard.exe": {
   "carry": 1,
@@ -431,8 +431,8 @@
  },
  "Setup-Widgets-Win11.exe": {
   "carry": 4,
-  "seen": 36,
-  "total": 40
+  "seen": 37,
+  "total": 41
  },
  "Setup-WinDbg.exe": {
   "carry": 1,
@@ -446,13 +446,13 @@
  },
  "Setup-WSL.exe": {
   "carry": 2,
-  "seen": 32,
-  "total": 34
+  "seen": 33,
+  "total": 35
  },
  "SilentInstall.exe": {
   "carry": 0,
-  "seen": 31,
-  "total": 31
+  "seen": 33,
+  "total": 33
  },
  "StoreShell.exe": {
   "carry": 0,
@@ -461,73 +461,73 @@
  },
  "SubtitleStudio.exe": {
   "carry": 2,
-  "seen": 22,
-  "total": 24
+  "seen": 23,
+  "total": 25
  },
  "System-Components-All.exe": {
   "carry": 0,
-  "seen": 48,
-  "total": 48
+  "seen": 49,
+  "total": 49
  },
  "TikNick-Setup.exe": {
   "carry": 10,
-  "seen": 6,
-  "total": 16
+  "seen": 7,
+  "total": 17
  },
  "VC2005-x64.exe": {
+  "carry": 0,
+  "seen": 40,
+  "total": 40
+ },
+ "VC2005-x86.exe": {
+  "carry": 0,
+  "seen": 34,
+  "total": 34
+ },
+ "VC2008-x64.exe": {
+  "carry": 0,
+  "seen": 37,
+  "total": 37
+ },
+ "VC2008-x86.exe": {
+  "carry": 0,
+  "seen": 36,
+  "total": 36
+ },
+ "VC2010-x64.exe": {
+  "carry": 0,
+  "seen": 37,
+  "total": 37
+ },
+ "VC2010-x86.exe": {
+  "carry": 0,
+  "seen": 37,
+  "total": 37
+ },
+ "VC2012-x64.exe": {
+  "carry": 0,
+  "seen": 37,
+  "total": 37
+ },
+ "VC2012-x86.exe": {
+  "carry": 0,
+  "seen": 36,
+  "total": 36
+ },
+ "VC2013-x64.exe": {
+  "carry": 0,
+  "seen": 37,
+  "total": 37
+ },
+ "VC2013-x86.exe": {
   "carry": 0,
   "seen": 35,
   "total": 35
  },
- "VC2005-x86.exe": {
-  "carry": 0,
-  "seen": 31,
-  "total": 31
- },
- "VC2008-x64.exe": {
-  "carry": 0,
-  "seen": 34,
-  "total": 34
- },
- "VC2008-x86.exe": {
-  "carry": 0,
-  "seen": 33,
-  "total": 33
- },
- "VC2010-x64.exe": {
-  "carry": 0,
-  "seen": 34,
-  "total": 34
- },
- "VC2010-x86.exe": {
-  "carry": 0,
-  "seen": 34,
-  "total": 34
- },
- "VC2012-x64.exe": {
-  "carry": 0,
-  "seen": 34,
-  "total": 34
- },
- "VC2012-x86.exe": {
-  "carry": 0,
-  "seen": 33,
-  "total": 33
- },
- "VC2013-x64.exe": {
-  "carry": 0,
-  "seen": 34,
-  "total": 34
- },
- "VC2013-x86.exe": {
-  "carry": 0,
-  "seen": 32,
-  "total": 32
- },
  "Widgets.NF.Setup.2.1.2.exe": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "winapps-packer.exe": {
   "carry": 0,
@@ -536,8 +536,8 @@
  },
  "WINAPPS-W10-CORE.iso": {
   "carry": 10,
-  "seen": 14,
-  "total": 24
+  "seen": 16,
+  "total": 26
  },
  "WINAPPS-W11-CORE.iso": {
   "carry": 33,
@@ -546,97 +546,97 @@
  },
  "WolfSheepCabbage.html": {
   "carry": 12,
-  "seen": 31,
-  "total": 43
+  "seen": 32,
+  "total": 44
  },
  "#87b32f25445b2575": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "#75e1cdc3cb59271b": {
   "carry": 2,
-  "seen": 5,
-  "total": 7
+  "seen": 6,
+  "total": 8
  },
  "#40a96a4b7775a83a": {
   "carry": 0,
-  "seen": 6,
-  "total": 6
+  "seen": 7,
+  "total": 7
  },
  "#515f8ab22452738d": {
   "carry": 2,
-  "seen": 5,
-  "total": 7
+  "seen": 6,
+  "total": 8
  },
  "#209f94d007363919": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "#913b920a0a5d30af": {
   "carry": 2,
-  "seen": 5,
-  "total": 7
+  "seen": 6,
+  "total": 8
  },
  "#310bffce312a892a": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "#efe2d69061d03920": {
   "carry": 0,
-  "seen": 8,
-  "total": 8
+  "seen": 9,
+  "total": 9
  },
  "#c1bf7e19aa28ce86": {
   "carry": 2,
-  "seen": 6,
-  "total": 8
+  "seen": 7,
+  "total": 9
  },
  "#e52cfff08a26b7f1": {
   "carry": 0,
-  "seen": 6,
-  "total": 6
+  "seen": 7,
+  "total": 7
  },
  "#8e70da0819e8ca67": {
   "carry": 2,
-  "seen": 5,
-  "total": 7
+  "seen": 6,
+  "total": 8
  },
  "#b98bad4c2c43d03d": {
   "carry": 0,
-  "seen": 8,
-  "total": 8
+  "seen": 9,
+  "total": 9
  },
  "#d198ccdc97a3bad3": {
   "carry": 0,
-  "seen": 8,
-  "total": 8
+  "seen": 9,
+  "total": 9
  },
  "#049cc765963c3c17": {
   "carry": 0,
-  "seen": 6,
-  "total": 6
+  "seen": 7,
+  "total": 7
  },
  "#fa1c2c1e528e4418": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "#ebb54cde1ce4109e": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "#0f2c26720d38d2c9": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "#fe7f4f15dc1afa12": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  }
 }
