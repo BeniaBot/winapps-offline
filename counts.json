@@ -1,7 +1,7 @@
 {
  "2049_Setup.exe": {
-  "carry": 23,
-  "seen": 2,
+  "carry": 25,
+  "seen": 0,
   "total": 25
  },
  "AnyDesk-5.2.1.exe": {
@@ -191,8 +191,8 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 37,
-  "total": 153
+  "seen": 39,
+  "total": 155
  },
  "Setup-MediaPlayer.exe": {
   "carry": 1,
