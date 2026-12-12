@@ -5946,6 +5946,7 @@
       "descEn": "Modern VLC-based video and music player — plays every format fully offline, no account, no ads.",
       "enName": "Screenbox",
       "icon": "icons/w32real/Screenbox.png",
+      "heb": true,
       "langMode": "follows-windows",
       "repo": "huynhsontung/Screenbox",
       "relver": "v0.25.1",
@@ -6079,25 +6080,33 @@
       "cat": "ערכות נושא",
       "desc": "ערכת נושא: טפט מתחלף של תמונות חלל מרהיבות מנאס״א. לחיצה כפולה מחליפה את רקע שולחן העבודה.",
       "color": "#1b2838",
-      "url": "https://beniabot.github.io/winapps-offline/themes/Space.deskthemepack",
-      "match": "Space.deskthemepack",
+      "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/Setup-Theme-Space.exe",
+      "match": "Setup-Theme-Space.exe",
       "files": [
         {
-          "exe": "Space.deskthemepack",
-          "mb": 6,
+          "exe": "Setup-Theme-Space.exe",
+          "mb": 7,
           "win": "all",
           "minBuild": 0,
-          "ver": ""
+          "ver": "",
+          "sha256": "346105d45cd7a39d68a02cb3e10834099c2494bcda421db7dd7355ab536eb8b6"
         }
       ],
       "descEn": "A theme: a rotating wallpaper of stunning NASA space images. Double-click to change your desktop background.",
       "enName": "Space - NASA",
       "icon": "icons/w32real/SpaceTheme.jpg",
       "langMode": "no-language",
+      "relver": "apps-v1",
       "origin": "community",
-      "note": "לא מתקין — ערכת נושא. מורידים ולוחצים לחיצה כפולה, וההחלפה מיידית (טפט מתחלף כל חצי שעה). עובד לגמרי בלי רשת. התמונות של נאס״א, נחלת הכלל, בלי אנשים.",
-      "noteEn": "Not an installer — a theme. Download and double-click, and it applies at once (the wallpaper rotates every half hour). Fully offline. Images are NASA public domain, no people.",
-      "silent": "OPEN:"
+      "note": "מורידים ולוחצים לחיצה כפולה: הרקע מתחלף מיד, ומשם מתחלף בין התמונות כל חצי שעה. ב-Windows שלא הופעל מיקרוסופט חוסמת ערכות נושא, ואז מוצבת תמונה אחת מהערכה. עובד לגמרי בלי רשת. התמונות של נאס״א, נחלת הכלל, בלי אנשים.",
+      "noteEn": "Download and double-click: the background changes at once, then rotates through the pictures every half hour. Windows that was never activated refuses themes; there one picture from the theme is set. Fully offline. NASA images, public domain, no people.",
+      "silent": "-auto",
+      "alt": {
+        "label": "קובץ ערכת נושא (deskthemepack)",
+        "labelEn": "Theme file (.deskthemepack)",
+        "url": "https://beniabot.github.io/winapps-offline/themes/Space.deskthemepack",
+        "mb": 7
+      }
     },
     {
       "he": "הרי האלפים",
@@ -6107,25 +6116,33 @@
       "cat": "ערכות נושא",
       "desc": "ערכת נושא: פסגות מושלגות באלפים ובדולומיטים — מאטרהורן, קרחון אלץ׳, פאסו סלה.",
       "color": "#3b5a72",
-      "url": "https://beniabot.github.io/winapps-offline/themes/Mountains.deskthemepack",
-      "match": "Mountains.deskthemepack",
+      "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/Setup-Theme-Mountains.exe",
+      "match": "Setup-Theme-Mountains.exe",
       "files": [
         {
-          "exe": "Mountains.deskthemepack",
+          "exe": "Setup-Theme-Mountains.exe",
           "mb": 11,
           "win": "all",
           "minBuild": 0,
-          "ver": ""
+          "ver": "",
+          "sha256": "ee225371fc722869f594273bc331083416ecd23e42f2efafd29d162a35b4cdaf"
         }
       ],
       "descEn": "A theme: snow-capped peaks in the Alps and Dolomites — the Matterhorn, the Aletsch glacier, Passo Sella.",
       "enName": "Alpine Mountains",
       "icon": "icons/w32real/MountainsTheme.jpg",
       "langMode": "no-language",
+      "relver": "apps-v1",
       "origin": "community",
-      "note": "לא מתקין — ערכת נושא. מורידים ולוחצים לחיצה כפולה, וההחלפה מיידית (הרקע מתחלף כל חצי שעה). עובד לגמרי בלי רשת. תמונות CC0, בלי אנשים.",
-      "noteEn": "Not an installer — a theme. Download and double-click, and it applies at once (the background rotates every half hour). Fully offline. CC0 images, no people.",
-      "silent": "OPEN:"
+      "note": "מורידים ולוחצים לחיצה כפולה: הרקע מתחלף מיד, ומשם מתחלף בין התמונות כל חצי שעה. ב-Windows שלא הופעל מיקרוסופט חוסמת ערכות נושא, ואז מוצבת תמונה אחת מהערכה. עובד לגמרי בלי רשת. תמונות CC0, בלי אנשים.",
+      "noteEn": "Download and double-click: the background changes at once, then rotates through the pictures every half hour. Windows that was never activated refuses themes; there one picture from the theme is set. Fully offline. CC0 images, no people.",
+      "silent": "-auto",
+      "alt": {
+        "label": "קובץ ערכת נושא (deskthemepack)",
+        "labelEn": "Theme file (.deskthemepack)",
+        "url": "https://beniabot.github.io/winapps-offline/themes/Mountains.deskthemepack",
+        "mb": 11
+      }
     },
     {
       "he": "אגמים ומפלים",
@@ -6135,25 +6152,33 @@
       "cat": "ערכות נושא",
       "desc": "ערכת נושא: אגמים ומפלים באירופה — איסלנד, אגם אייבזה, אשינן, לאגו די טובל.",
       "color": "#2c5f6b",
-      "url": "https://beniabot.github.io/winapps-offline/themes/Water.deskthemepack",
-      "match": "Water.deskthemepack",
+      "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/Setup-Theme-Water.exe",
+      "match": "Setup-Theme-Water.exe",
       "files": [
         {
-          "exe": "Water.deskthemepack",
+          "exe": "Setup-Theme-Water.exe",
           "mb": 13,
           "win": "all",
           "minBuild": 0,
-          "ver": ""
+          "ver": "",
+          "sha256": "47a3d5054f6c06e653862b7f81927e84edd2197e9abd816225934a9080062fd2"
         }
       ],
       "descEn": "A theme: European lakes and waterfalls — Iceland, Eibsee, Oeschinensee, Lago di Tovel.",
       "enName": "Lakes & Waterfalls",
       "icon": "icons/w32real/WaterTheme.jpg",
       "langMode": "no-language",
+      "relver": "apps-v1",
       "origin": "community",
-      "note": "לא מתקין — ערכת נושא. מורידים ולוחצים לחיצה כפולה, וההחלפה מיידית (הרקע מתחלף כל חצי שעה). עובד לגמרי בלי רשת. תמונות CC0, בלי אנשים.",
-      "noteEn": "Not an installer — a theme. Download and double-click, and it applies at once (the background rotates every half hour). Fully offline. CC0 images, no people.",
-      "silent": "OPEN:"
+      "note": "מורידים ולוחצים לחיצה כפולה: הרקע מתחלף מיד, ומשם מתחלף בין התמונות כל חצי שעה. ב-Windows שלא הופעל מיקרוסופט חוסמת ערכות נושא, ואז מוצבת תמונה אחת מהערכה. עובד לגמרי בלי רשת. תמונות CC0, בלי אנשים.",
+      "noteEn": "Download and double-click: the background changes at once, then rotates through the pictures every half hour. Windows that was never activated refuses themes; there one picture from the theme is set. Fully offline. CC0 images, no people.",
+      "silent": "-auto",
+      "alt": {
+        "label": "קובץ ערכת נושא (deskthemepack)",
+        "labelEn": "Theme file (.deskthemepack)",
+        "url": "https://beniabot.github.io/winapps-offline/themes/Water.deskthemepack",
+        "mb": 13
+      }
     },
     {
       "he": "יערות ואחו",
@@ -6163,25 +6188,33 @@
       "cat": "ערכות נושא",
       "desc": "ערכת נושא: יערות ואחו באירופה — ערפל בדולומיטים, סייזר אלם, יער אשור שוודי, רמות סקוטלנד.",
       "color": "#3d5a3a",
-      "url": "https://beniabot.github.io/winapps-offline/themes/Forest.deskthemepack",
-      "match": "Forest.deskthemepack",
+      "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/Setup-Theme-Forest.exe",
+      "match": "Setup-Theme-Forest.exe",
       "files": [
         {
-          "exe": "Forest.deskthemepack",
+          "exe": "Setup-Theme-Forest.exe",
           "mb": 10,
           "win": "all",
           "minBuild": 0,
-          "ver": ""
+          "ver": "",
+          "sha256": "f93e4b7f94596007d60e2c9f4bc67e9f784f7b4f77885d0f7dd39b11ee0bbd2b"
         }
       ],
       "descEn": "A theme: European forests and meadows — Dolomite mist, Seiser Alm, a Swedish beech wood, the Scottish Highlands.",
       "enName": "Forests & Meadows",
       "icon": "icons/w32real/ForestTheme.jpg",
       "langMode": "no-language",
+      "relver": "apps-v1",
       "origin": "community",
-      "note": "לא מתקין — ערכת נושא. מורידים ולוחצים לחיצה כפולה, וההחלפה מיידית (הרקע מתחלף כל חצי שעה). עובד לגמרי בלי רשת. תמונות CC0, בלי אנשים.",
-      "noteEn": "Not an installer — a theme. Download and double-click, and it applies at once (the background rotates every half hour). Fully offline. CC0 images, no people.",
-      "silent": "OPEN:"
+      "note": "מורידים ולוחצים לחיצה כפולה: הרקע מתחלף מיד, ומשם מתחלף בין התמונות כל חצי שעה. ב-Windows שלא הופעל מיקרוסופט חוסמת ערכות נושא, ואז מוצבת תמונה אחת מהערכה. עובד לגמרי בלי רשת. תמונות CC0, בלי אנשים.",
+      "noteEn": "Download and double-click: the background changes at once, then rotates through the pictures every half hour. Windows that was never activated refuses themes; there one picture from the theme is set. Fully offline. CC0 images, no people.",
+      "silent": "-auto",
+      "alt": {
+        "label": "קובץ ערכת נושא (deskthemepack)",
+        "labelEn": "Theme file (.deskthemepack)",
+        "url": "https://beniabot.github.io/winapps-offline/themes/Forest.deskthemepack",
+        "mb": 10
+      }
     },
     {
       "he": "עיתים",
@@ -6474,6 +6507,7 @@
       ],
       "desc": "שיבוץ חדרים לפנימייה — חדרים, שמות, וכללים מי לא עם מי. קובץ אחד שנפתח בדפדפן, בלי התקנה. פותח כאן",
       "descEn": "Dormitory room assignment - rooms, names, and rules about who may not share with whom. One file that opens in a browser, no install. Built here",
+      "enName": "Wolf, Sheep and Cabbage",
       "color": "#7c9c5a",
       "icon": "icons/w32/wolfsheepcabbage.svg",
       "heb": true,
@@ -6501,6 +6535,7 @@
       ],
       "desc": "מעביר את Windows לעברית — התפריטים, ההגדרות, סייר הקבצים, המקלדת והאזור. בוחר לבד את החבילה שמתאימה לגרסה שעל המחשב, ומחיל גם על מסך הכניסה ועל משתמשים חדשים.",
       "descEn": "Turns Windows over to Hebrew - menus, settings, Explorer, keyboard and region. It picks the pack that matches this build of Windows on its own, and applies the settings to the sign-in screen and to new accounts as well.",
+      "enName": "Hebrew language experience",
       "color": "#3f7fd0",
       "icon": "icons/w32/hebrewlang.svg",
       "heb": true,
@@ -6526,6 +6561,7 @@
       ],
       "desc": "הצ'אטבוט הראשון בהיסטוריה, מ-1966, כתוכנה לווינדוס — ובעברית. קובץ אחד, בלי התקנה ובלי רשת. פותח כאן",
       "descEn": "The first chatbot in history, from 1966, as a Windows program - and in Hebrew. One file, no install, no network. Built here",
+      "enName": "Eliza",
       "color": "#4bb3a0",
       "heb": true,
       "langMode": "in-app-picker",
@@ -6553,6 +6589,7 @@
       ],
       "desc": "ניקוד עברי בוורד, בחלון משלו ובכל תוכנה. מה שוודאי מתנקד לבד, ובמילה שאפשר לקרוא בכמה דרכים — שואל. בלי אינטרנט, והטקסט לא יוצא מהמחשב. פותח כאן",
       "descEn": "Hebrew nikud (vowel points) in Word, in its own window and in any program. What is certain is pointed at once; where a word can be read several ways, it asks. No internet, and the text never leaves the PC. Built here",
+      "enName": "NekuDot",
       "color": "#0E284E",
       "icon": "icons/w32png/NekuDot.png",
       "heb": true,
@@ -6581,6 +6618,7 @@
       ],
       "desc": "משחק לחיצה אחת בחלל: החללית מקיפה כוכב, ולחיצה משגרת אותה בקו ישר אל הכוכב הבא — לפני שהכוכב שלה מתפרק. קובץ אחד שנפתח בדפדפן. פותח כאן",
       "descEn": "A one-button space game: the ship circles a planet, and a tap fires it in a straight line to the next one - before its own planet falls apart. One file that opens in a browser. Built here",
+      "enName": "Orbitap",
       "color": "#141a33",
       "icon": "icons/w32png/Orbitap.png",
       "heb": true,
