@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>חנות אפליקציות אופליין ל-Windows</title>
 <script>try { if (localStorage.theme === 'light') document.documentElement.classList.add('light'); } catch (e) {}</script>
+<script>try { var a = JSON.parse(localStorage.a11y || '{}'), c = document.documentElement.classList; if (a.size > 0 && a.size < 4) c.add('a11y-s' + a.size); ['contrast', 'links', 'font', 'still'].forEach(function (o) { if (a[o]) c.add('a11y-' + o); }); } catch (e) {}</script>
 <!--SHABBAT:START-->
 <script>
 /* The shop rests on Shabbat and yom tov. The times are a table built ahead of time by
@@ -1018,6 +1019,58 @@
 
   footer { border-top: 1px solid var(--stroke); margin-top: 64px; padding: 30px 0 44px; color: var(--muted); font-size: .85rem; text-align: center; }
   footer img { width: 30px; height: 30px; opacity: .85; margin-bottom: 10px; }
+  footer { position: relative; }
+  footer .by-link { color: var(--accent); text-decoration: none; }
+  footer .by-link:hover { text-decoration: underline; }
+  body.on-disc footer .by-link { color: inherit; pointer-events: none; }
+  /* Accessibility settings. The law asks for them, and the owner asked for them apart from the
+     footer's row of links: a small quiet button in the footer's corner. Every choice is one class
+     on <html>, kept in localStorage.a11y and put back by the line at the top of <head> before the
+     page paints. */
+  .a11y { position: absolute; bottom: 10px; inset-inline-end: 14px; text-align: start; }
+  .a11y-btn { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px;
+    background: none; border: 1px solid transparent; color: var(--muted); font: inherit; font-size: .76rem;
+    cursor: pointer; opacity: .7; }
+  .a11y-btn svg { width: 15px; height: 15px; }
+  .a11y-btn:hover, .a11y-btn:focus-visible, .a11y-btn.on,
+  .a11y-btn[aria-expanded="true"] { opacity: 1; color: var(--ink); border-color: var(--stroke); }
+  .a11y-panel { position: absolute; bottom: calc(100% + 8px); inset-inline-end: 0; width: 250px; z-index: 60;
+    background: var(--panel); border: 1px solid var(--stroke); border-radius: 14px; box-shadow: var(--shadow);
+    padding: 12px; color: var(--ink); font-size: .86rem; }
+  .a11y-panel[hidden] { display: none; }
+  .a11y-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  .a11y-panel button { font: inherit; color: var(--ink); background: var(--tile); border: 1px solid var(--stroke);
+    border-radius: 9px; cursor: pointer; }
+  .a11y-panel button:hover { border-color: var(--accent); }
+  .a11y-x { width: 28px; height: 28px; padding: 0; }
+  .a11y-size { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+  .a11y-size span { flex: 1; }
+  .a11y-size button { width: 42px; height: 32px; font-weight: 700; }
+  .a11y-opt { display: block; width: 100%; text-align: start; padding: 7px 10px; margin-bottom: 6px; }
+  .a11y-opt[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  .a11y-opt[aria-pressed="true"]::after { content: " ✓"; }
+  .a11y-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; }
+  .a11y-foot button { padding: 5px 12px; }
+  .a11y-foot a { color: var(--accent); }
+  :root.a11y-s1 { font-size: 112.5%; }  :root.a11y-s1 body { font-size: 17.5px; }
+  :root.a11y-s2 { font-size: 125%; }    :root.a11y-s2 body { font-size: 19.5px; }
+  :root.a11y-s3 { font-size: 140%; }    :root.a11y-s3 body { font-size: 21.5px; }
+  /* larger text must not push the page sideways: the long "all in one file" chips wrap instead */
+  :root.a11y-s1 .grouphead, :root.a11y-s2 .grouphead, :root.a11y-s3 .grouphead { flex-wrap: wrap; }
+  :root.a11y-s1 .grouphead .chip, :root.a11y-s2 .grouphead .chip, :root.a11y-s3 .grouphead .chip { white-space: normal; }
+  :root.a11y-contrast { --ink: #ffffff; --ink2: #ffffff; --muted: #dfe6f3; --stroke: rgba(255,255,255,.5); --accent: #8be6ff; }
+  :root.light.a11y-contrast { --ink: #000000; --ink2: #000000; --muted: #1f2733; --stroke: #59647a; --accent: #003f7d; }
+  :root.a11y-links a { text-decoration: underline !important; text-decoration-thickness: 2px !important; text-underline-offset: 3px; }
+  :root.a11y-font body, :root.a11y-font body *:not(code):not(pre):not(.mono) { font-family: Arial, "Segoe UI", sans-serif !important; }
+  :root.a11y-font body { letter-spacing: .02em; word-spacing: .06em; }
+  :root.a11y-still, :root.a11y-still * { scroll-behavior: auto !important; }
+  :root.a11y-still *, :root.a11y-still *::before, :root.a11y-still *::after { animation: none !important; transition: none !important; }
+  /* the one animation that ran even for someone who asked the system for less motion */
+  @media (prefers-reduced-motion: reduce) { .sk .ph { animation: none; } }
+  /* what happens to a request, said once it has been sent */
+  .ask .hint.sent { color: var(--ink2); font-size: .86rem; line-height: 1.6; background: var(--tile);
+    border: 1px solid var(--stroke); border-inline-start: 3px solid var(--ok); border-radius: 10px; padding: 10px 12px; }
+  .ask .hint.sent b { color: var(--ok); }
 </style>
 </head>
 <body>
@@ -1202,8 +1255,20 @@
   <div class="wrap">
     <img src="logo.svg" alt=""><br>
     <div>החבילות שבתוך המתקינים מגיעות חתומות מהשרתים של מיקרוסופט, ללא שינוי — מלבד היכן שמצוין אחרת במפורש (גרסאות שתורגמו כאן, וחבילות שתוקנו כדי להיפתח בלי אינטרנט; לצד כל אחת מהן מוצעת גם המקורית). הפרויקט עצמאי ואינו קשור למיקרוסופט.</div>
-    <div class="footlinks" style="margin-top:6px">נבנה ומתוחזק בידי <b>בני הבוט</b><span class="sep"> · </span><a href="#" id="contact-link" style="color:var(--accent)">יצירת קשר</a><span class="sep"> · </span><a class="src-link" href="https://github.com/BeniaBot/winapps-offline" style="color:var(--accent)">קוד המקור</a><span class="sep"> · </span><button class="donate" id="donate-btn">לתרומה לפרוייקט</button><span class="sep"> · </span><span id="updated"></span></div>
+    <div class="footlinks" style="margin-top:6px">נבנה ומתוחזק בידי <a class="by-link" href="https://github.com/BeniaBot"><b>בני הבוט</b></a><span class="sep"> · </span><a href="#" id="contact-link" style="color:var(--accent)">יצירת קשר</a><span class="sep"> · </span><a class="src-link" href="https://github.com/BeniaBot/winapps-offline" style="color:var(--accent)">קוד המקור</a><span class="sep"> · </span><button class="donate" id="donate-btn">לתרומה לפרוייקט</button><span class="sep"> · </span><span id="updated"></span></div>
     <div style="margin-top:6px"><a href="legal.html" style="color:var(--accent)">תנאי שימוש</a> · <a href="legal.html#privacy" style="color:var(--accent)">פרטיות</a> · <a href="legal.html#copyright" style="color:var(--accent)">זכויות יוצרים והסרה</a> · <a href="legal.html#security" style="color:var(--accent)">אבטחה ואימות</a></div>
+  </div>
+  <div class="a11y" id="a11y">
+    <button class="a11y-btn" id="a11y-btn" aria-expanded="false" aria-controls="a11y-panel" title="הגדרות נגישות"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2" fill="currentColor" stroke="none"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5l-3.5 6M12 14.5l3.5 6"/></svg><span>נגישות</span></button>
+    <div class="a11y-panel" id="a11y-panel" role="dialog" aria-labelledby="a11y-title" hidden>
+      <div class="a11y-head"><b id="a11y-title">הגדרות נגישות</b><button class="a11y-x" id="a11y-x" title="סגירה">✕</button></div>
+      <div class="a11y-size"><span>גודל הטקסט</span><button data-step="-1" title="הקטנת הטקסט">א−</button><button data-step="1" title="הגדלת הטקסט">א+</button></div>
+      <button class="a11y-opt" data-opt="contrast" aria-pressed="false">ניגודיות גבוהה</button>
+      <button class="a11y-opt" data-opt="links" aria-pressed="false">הדגשת קישורים</button>
+      <button class="a11y-opt" data-opt="font" aria-pressed="false">גופן פשוט</button>
+      <button class="a11y-opt" data-opt="still" aria-pressed="false">עצירת תנועה</button>
+      <div class="a11y-foot"><button id="a11y-reset">איפוס</button><a href="legal.html#accessibility">הצהרת נגישות</a></div>
+    </div>
   </div>
 </footer>
 
@@ -1713,7 +1778,24 @@ const EN = {
   'העדכנית ביותר': 'newest release',
   '✓ הבקשה נשלחה': '✓ Request sent',
   'לחיצה אחת ונשלח. לא צריך תוכנת דואר ולא צריך להירשם.': 'One click and it is sent. No mail client, no sign-up.',
-  'תודה! הבקשה הגיעה. אשמח לעדכן כשזה ייכנס לחנות.': 'Thank you! It arrived. I will let you know when it lands in the store.',
+  'תודה, הבקשה הגיעה.': 'Thank you, it arrived.',
+  'כל בקשה נבדקת, ונכנסת לחנות רק אם היא תועיל לכלל המשתמשים, ולא רק למבקש.': 'Every request is reviewed, and goes into the store only if it helps users at large, not only the one who asked.',
+  'בינתיים אפשר לנסות להשיג אותה לבד: אם זו אפליקציה מחנות מיקרוסופט, אפשר להוריד אותה דרך': 'Meanwhile you can try to get it yourself: if it is a Microsoft Store app, you can download it through',
+  '— מדביקים שם את הקישור שלה בחנות.': '— paste its Store link there.',
+  'תודה! הדיווח הגיע.': 'Thank you! The report arrived.',
+  'נגישות': 'Accessibility',
+  'הגדרות נגישות': 'Accessibility settings',
+  'גודל הטקסט': 'Text size',
+  'הקטנת הטקסט': 'Smaller text',
+  'הגדלת הטקסט': 'Larger text',
+  'א−': 'A−',
+  'א+': 'A+',
+  'ניגודיות גבוהה': 'High contrast',
+  'הדגשת קישורים': 'Highlight links',
+  'גופן פשוט': 'Plain font',
+  'עצירת תנועה': 'Stop motion',
+  'איפוס': 'Reset',
+  'הצהרת נגישות': 'Accessibility statement',
   'נבנה ומתוחזק בידי': 'Built and maintained by',
   'בני הבוט': 'BeniaBot',
   'יצירת קשר': 'Contact',
@@ -1817,7 +1899,8 @@ const esc = s => String(s == null ? '' : s)
    gets the final value at once - the animation is decoration, and decoration is the first
    thing to drop when someone has said they do not want it. */
 function countUp(root) {
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    document.documentElement.classList.contains('a11y-still');
   root.querySelectorAll('[data-to]').forEach(el => {
     const to = parseFloat(el.dataset.to) || 0;
     const dp = (el.dataset.to.indexOf('.') >= 0) ? 1 : 0;
@@ -2954,6 +3037,7 @@ askBtn.onclick = () => {
   askBtn.disabled = true;
   askBtn.textContent = T('שולח…');
   askHint.textContent = '';
+  askHint.classList.remove('sent');
   fetch(ASK_ENDPOINT, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -2970,8 +3054,19 @@ askBtn.onclick = () => {
     if (j && /activation/i.test(j.message || '')) throw new Error('pending activation');
     if (j && (j.success === 'true' || j.success === true)) {
       askBtn.textContent = '✓ ' + T('הבקשה נשלחה');
-      askHint.style.color = 'var(--ok)';
-      askHint.textContent = T('תודה! הבקשה הגיעה. אשמח לעדכן כשזה ייכנס לחנות.');
+      // what happens next: every request is weighed for everyone, and an app from Microsoft's own
+      // store can meanwhile be fetched by hand
+      askHint.style.color = '';
+      askHint.classList.add('sent');
+      askHint.innerHTML = f.kind === 'דיווח על תקלה'
+        ? '<b>' + T('תודה! הדיווח הגיע.') + '</b>'
+        : '<b>' + T('תודה, הבקשה הגיעה.') + '</b> ' +
+          T('כל בקשה נבדקת, ונכנסת לחנות רק אם היא תועיל לכלל המשתמשים, ולא רק למבקש.') +
+          (f.kind === 'בקשת אפליקציה'
+            ? '<br>' + T('בינתיים אפשר לנסות להשיג אותה לבד: אם זו אפליקציה מחנות מיקרוסופט, אפשר להוריד אותה דרך') +
+              ' <a href="https://store.rg-adguard.net/" target="_blank" rel="noopener">store.rg-adguard.net</a> ' +
+              T('— מדביקים שם את הקישור שלה בחנות.')
+            : '');
       ['ask-app', 'ask-note', 'ask-from'].forEach(id => document.getElementById(id).value = '');
       setTimeout(() => { askBtn.disabled = false; askBtn.textContent = T('שליחת בקשה נוספת'); }, 2500);
     } else { throw new Error('relay refused'); }
@@ -2986,6 +3081,42 @@ askBtn.onclick = () => {
     if (am) am.onclick = ev => { ev.preventDefault(); openMail(m.subject, m.body); };
   });
 };
+
+/* Accessibility settings, in the footer's corner. Each choice is a class on <html>, kept in
+   localStorage.a11y; the line at the top of <head> puts them back before the page paints. */
+(function () {
+  const root = document.documentElement, btn = document.getElementById('a11y-btn'),
+        panel = document.getElementById('a11y-panel');
+  if (!btn || !panel) return;
+  const OPTS = ['contrast', 'links', 'font', 'still'];
+  let st = {};
+  try { st = JSON.parse(localStorage.a11y || '{}') || {}; } catch (e) { st = {}; }
+  const apply = () => {
+    st.size = Math.max(0, Math.min(3, st.size | 0));
+    for (let i = 1; i <= 3; i++) root.classList.toggle('a11y-s' + i, st.size === i);
+    OPTS.forEach(o => root.classList.toggle('a11y-' + o, !!st[o]));
+    panel.querySelectorAll('[data-opt]').forEach(b => b.setAttribute('aria-pressed', st[b.dataset.opt] ? 'true' : 'false'));
+    const any = st.size > 0 || OPTS.some(o => st[o]);
+    btn.classList.toggle('on', any);
+    try { if (any) localStorage.a11y = JSON.stringify(st); else localStorage.removeItem('a11y'); } catch (e) {}
+  };
+  const show = open => {
+    panel.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (!open) return;
+    // the title is what the language switch translates, so the spoken name follows it
+    panel.querySelectorAll('[title]').forEach(b => b.setAttribute('aria-label', b.getAttribute('title')));
+    panel.querySelector('[data-step]').focus();
+  };
+  btn.onclick = () => show(panel.hidden);
+  document.getElementById('a11y-x').onclick = () => { show(false); btn.focus(); };
+  panel.querySelectorAll('[data-step]').forEach(b => b.onclick = () => { st.size = (st.size | 0) + Number(b.dataset.step); apply(); });
+  panel.querySelectorAll('[data-opt]').forEach(b => b.onclick = () => { st[b.dataset.opt] = !st[b.dataset.opt]; apply(); });
+  document.getElementById('a11y-reset').onclick = () => { st = {}; apply(); };
+  panel.addEventListener('keydown', e => { if (e.key === 'Escape') { show(false); btn.focus(); } });
+  document.addEventListener('click', e => { if (!panel.hidden && !e.target.closest('#a11y')) show(false); });
+  apply();
+})();
 
 const topBtn = document.getElementById('top-btn');
 topBtn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
