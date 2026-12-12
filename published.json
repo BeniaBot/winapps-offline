@@ -5,6 +5,7 @@
  "Csharf.bat",
  "ELIZA.exe",
  "IsoBuilder.exe",
+ "NekuDot-Full.exe",
  "Setup-3DViewer-Original.exe",
  "Setup-3DViewer.exe",
  "Setup-AV1Extension.exe",
@@ -89,9 +90,11 @@
  "Setup-WinDbg.exe",
  "SilentInstall.exe",
  "StoreShell.exe",
+ "Subtext.exe",
  "SubtitleStudio.exe",
  "System-Components-All.exe",
  "TikNick-Setup.exe",
+ "UsageTimer.exe",
  "VC2005-x64.exe",
  "VC2005-x86.exe",
  "VC2008-x64.exe",
@@ -108,5 +111,6 @@
  "WolfSheepCabbage.html",
  "disc-kit.zip",
  "disc-runtime.zip",
+ "orbitap.html",
  "winapps-packer.exe"
 ]
