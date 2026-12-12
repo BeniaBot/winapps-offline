@@ -4974,8 +4974,39 @@
       "heb": true,
       "langMode": "hebrew-only",
       "relver": "apps-v1",
-      "note": "צריך PDF-XChange Editor מותקן, גרסה 9 ומעלה (המנוע הרגיל). PDF-XChange מוריד שפות מתוך התוכנה, ובמחשב בלי אינטרנט זה לא אפשרי. אחרי ההתקנה: המרה ← OCR, ולבחור עברית או יידיש.",
-      "noteEn": "Needs PDF-XChange Editor installed, version 9 or later (the default engine). PDF-XChange downloads languages from inside the program, which an offline computer cannot do. Afterwards: Convert > OCR, and pick Hebrew or Yiddish.",
+      "note": "צריך PDF-XChange Editor מותקן, גרסה 9 ומעלה. PDF-XChange מוריד שפות מתוך התוכנה, ובמחשב בלי אינטרנט זה לא אפשרי. אחרי ההתקנה: המרה ← OCR, ולבחור עברית או יידיש. לזיהוי המשופר של Plus ו-PRO יש חבילה נפרדת.",
+      "noteEn": "Needs PDF-XChange Editor installed, version 9 or later. PDF-XChange downloads languages from inside the program, which an offline computer cannot do. Afterwards: Convert > OCR, and pick Hebrew or Yiddish. The Enhanced OCR of Plus and PRO has a pack of its own.",
+      "silent": "/S"
+    },
+    {
+      "he": "עברית ויידיש לזיהוי המשופר (PDF-XChange Plus/PRO)",
+      "en": "OcrHebrewAbbyy",
+      "net": false,
+      "w32": true,
+      "cat": "תוכנות נפוצות",
+      "desc": "מילונים בעברית וביידיש למנוע הזיהוי המשופר (ABBYY) של PDF-XChange Plus ו-PRO. זיהוי מדויק יותר של מסמכים סרוקים, בלי אינטרנט",
+      "color": "#8a1a22",
+      "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/OCR-Hebrew-Yiddish-ABBYY.exe",
+      "match": "OCR-Hebrew-Yiddish-ABBYY.exe",
+      "files": [
+        {
+          "exe": "OCR-Hebrew-Yiddish-ABBYY.exe",
+          "mb": 8,
+          "win": "all",
+          "minBuild": 0,
+          "ver": "",
+          "sha256": "f4d7bc2677bab754a887c23a74899611a44cde74343fc6b3f4da360fed28c3ee"
+        }
+      ],
+      "descEn": "Hebrew and Yiddish dictionaries for the Enhanced (ABBYY) OCR of PDF-XChange Plus and PRO. More accurate recognition of scans, no internet",
+      "enName": "Hebrew and Yiddish for PDF-XChange Enhanced OCR",
+      "noui": true,
+      "icon": "icons/w32png/OcrHebrewAbbyy.png",
+      "heb": true,
+      "langMode": "hebrew-only",
+      "relver": "apps-v1",
+      "note": "רק ל-PDF-XChange Editor Plus או PRO, שבהם יש זיהוי משופר (נבדק עם גרסה 11). אם אין במחשב את המנוע הזה, המתקין אומר זאת ולא משנה כלום. אחרי ההתקנה: המרה ← OCR, לבחור במנוע המשופר ובעברית או ביידיש.",
+      "noteEn": "Only for PDF-XChange Editor Plus or PRO, which have the Enhanced OCR (tested with version 11). Without that engine the installer says so and changes nothing. Afterwards: Convert > OCR, pick the Enhanced engine and Hebrew or Yiddish.",
       "silent": "/S"
     },
     {
