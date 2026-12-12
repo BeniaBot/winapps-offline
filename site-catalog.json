@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-13",
+  "updated": "2026-12-12",
   "apps": [
     {
       "he": "פנקס רשימות",
@@ -1478,7 +1478,7 @@
       "files": [
         {
           "exe": "vc_redist.x64.exe",
-          "mb": 25,
+          "mb": 24,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -1503,7 +1503,7 @@
       "files": [
         {
           "exe": "vc_redist.x86.exe",
-          "mb": 14,
+          "mb": 13,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -1798,7 +1798,7 @@
       "files": [
         {
           "exe": "NDP481-x86-x64-AllOS-ENU.exe",
-          "mb": 75,
+          "mb": 74,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -1810,7 +1810,7 @@
       "en": "NetFx48",
       "net": false,
       "w32": true,
-      "url": "https://dotnet.microsoft.com/download/dotnet-framework/net48",
+      "url": "https://go.microsoft.com/fwlink/?linkid=2088631",
       "match": "NDP48-x86-x64-AllOS-ENU.exe",
       "silent": "/q /norestart",
       "icon": "icons/w32/dotnet.svg",
@@ -1818,7 +1818,8 @@
       "desc": "רכיב מערכת של מיקרוסופט שתוכנות רבות נשענות עליו. מיועד למחשבים ישנים יותר — Windows 7 SP1 עד Windows 10, שבהם אי אפשר להתקין את 4.8.1.",
       "descEn": "A Microsoft system component many programs rely on. For older machines - Windows 7 SP1 through Windows 10 - where 4.8.1 cannot be installed.",
       "enName": ".NET Framework 4.8",
-      "noteEn": "If the shop itself will not open and shows a .NET Framework error, this is the file: double-click it in the מתקינים folder and the shop will open afterwards. On Windows 10 20H2 and newer, 4.8.1 is the better choice.",
+      "noui": true,
+      "noteEn": "If the shop itself will not open and shows a .NET Framework error, this is the file: double-click it in the \"מתקינים\" (installers) folder and the shop will open afterwards. On Windows 10 20H2 and newer, 4.8.1 is the better choice.",
       "note": "אם החנות עצמה לא נפתחת ומופיעה שגיאה על .NET Framework — זה הקובץ. לחיצה כפולה עליו בתיקיית \"מתקינים\", ואחר כך החנות תיפתח. במחשבים מ-Windows 10 20H2 ומעלה עדיף 4.8.1.",
       "cat": "רכיבי מערכת",
       "origin": "microsoft",
@@ -1875,7 +1876,7 @@
       "files": [
         {
           "exe": "windowsdesktop-runtime-8*-win-x86.exe",
-          "mb": 52,
+          "mb": 51,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -1925,7 +1926,7 @@
       "files": [
         {
           "exe": "MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
-          "mb": 247,
+          "mb": 281,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2062,7 +2063,7 @@
       "en": "PowerShell7",
       "net": false,
       "w32": true,
-      "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/PowerShell-7.6.5-win-x64.msi",
+      "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.11/PowerShell-7.6.11-win-x64.msi",
       "match": "PowerShell-*-win-x64.msi",
       "silent": "MSI:/qn /norestart",
       "repo": "PowerShell/PowerShell",
@@ -2071,11 +2072,11 @@
       "desc": "שורת הפקודה המודרנית של מיקרוסופט",
       "descEn": "Microsoft's modern command line",
       "cat": "רכיבי מערכת",
-      "relver": "v7.6.5",
+      "relver": "v7.6.11",
       "files": [
         {
           "exe": "PowerShell-*-win-x64.msi",
-          "mb": 108,
+          "mb": 113,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2101,7 +2102,7 @@
       "files": [
         {
           "exe": "dotnetfx35.exe",
-          "mb": 232,
+          "mb": 231,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2163,7 +2164,7 @@
       "en": "Vulkan",
       "net": false,
       "w32": true,
-      "url": "https://sdk.lunarg.com/sdk/download/latest/windows/vulkan-runtime.exe",
+      "url": "https://sdk.lunarg.com/sdk/download/1.4.363.0/windows/VulkanRT-X64-1.4.363.0-Installer.exe",
       "match": "VulkanRT-*-Installer.exe",
       "silent": "/S",
       "icon": "icons/w32real/Vulkan.png",
@@ -2279,7 +2280,7 @@
       "files": [
         {
           "exe": "googlechromestandaloneenterprise64.msi",
-          "mb": 158,
+          "mb": 169,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2314,7 +2315,7 @@
       "files": [
         {
           "exe": "Firefox Setup*.exe",
-          "mb": 88,
+          "mb": 93,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2342,7 +2343,7 @@
       "files": [
         {
           "exe": "MicrosoftEdgeEnterpriseX64.msi",
-          "mb": 247,
+          "mb": 282,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2355,8 +2356,8 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://www.7-zip.org/a/7z2603-x64.exe",
-      "match": "7z2603-x64.exe",
+      "url": "https://www.7-zip.org/a/7z2606-x64.exe",
+      "match": "7z*-x64.exe",
       "silent": "/S",
       "icon": "icons/w32real/SevenZip.png",
       "color": "#b97a10",
@@ -2369,7 +2370,7 @@
       "detect": "7-Zip",
       "files": [
         {
-          "exe": "7z2603-x64.exe",
+          "exe": "7z*-x64.exe",
           "mb": 2,
           "win": "all",
           "minBuild": 0,
@@ -2398,7 +2399,7 @@
         "source": "official",
         "note": "קובץ השפה הרשמי של voidtools נמצא כבר בתוך המתקין שלהם, וההתקנה הרגילה שואלת באיזו שפה — במחשב עברי היא יוצאת בעברית. הקובץ הזה מריץ את אותו מתקין בשקט ובוחר עברית מראש, כך שהתוכנה נפתחת בעברית גם במחשב שאינו בעברית.",
         "noteEn": "voidtools already ships its official language file inside its own installer, and a normal install asks which language to use - on a Hebrew machine it comes out Hebrew. This build runs that same installer silently and picks Hebrew in advance, so the program opens in Hebrew on a non-Hebrew machine too.",
-        "sha256": "e91fbcc53d996ee0017d12a9dc5e485cf67ee21c5377190909d8e8f6bf088a41"
+        "sha256": "007ff5af29a315384cd6f203af8731a3de9eaf8fb5aa34c8381fc01fe1069dea"
       },
       "icon": "icons/w32real/Everything.png",
       "color": "#d8551b",
@@ -2455,7 +2456,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://download.videolan.org/pub/videolan/vlc/3.0.23/win64/vlc-3.0.23-win64.exe",
+      "url": "https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
       "match": "vlc-*-win64.exe",
       "silent": "/S",
       "icon": "icons/w32real/VLC.png",
@@ -2483,7 +2484,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://download.documentfoundation.org/libreoffice/stable/26.2.6/win/x86_64/LibreOffice_26.2.6_Win_x86-64.msi",
+      "url": "https://download.documentfoundation.org/libreoffice/stable/26.2.7/win/x86_64/LibreOffice_26.2.7_Win_x86-64.msi",
       "match": "LibreOffice_*_Win_x86-64.msi",
       "silent": "MSI:/qn /norestart UI_LANGS=he,en_US",
       "icon": "icons/w32png/LibreOffice.png",
@@ -2506,11 +2507,11 @@
       ]
     },
     {
-      "he": "Python 3.12",
+      "he": "Python 3.14",
       "en": "Python",
       "net": false,
       "w32": true,
-      "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe",
+      "url": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe",
       "match": "python-*-amd64.exe",
       "silent": "/quiet InstallAllUsers=0 PrependPath=1 Include_test=0",
       "icon": "icons/w32real/Python.png",
@@ -2519,11 +2520,11 @@
       "descEn": "The programming language — with pip and IDLE",
       "cat": "תוכנות נפוצות",
       "langMode": "single-language",
-      "detect": "Python 3.12",
+      "detect": "Python 3.14",
       "files": [
         {
           "exe": "python-*-amd64.exe",
-          "mb": 25,
+          "mb": 32,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2560,7 +2561,7 @@
       "files": [
         {
           "exe": "VSCodeSetup-x64-*.exe",
-          "mb": 221,
+          "mb": 248,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2579,6 +2580,7 @@
       "color": "#0098ff",
       "desc": "בעברית שורת הכותרת של VS Code מתהפכת, וחלק מהכפתורים שם נבלעים מאחורי ה-X של סגירת החלון. הכלי הזה מסדר אותה. להריץ פעם אחת, אחרי שהתרגום העברי כבר מותקן.",
       "descEn": "In Hebrew, VS Code flips its title bar and some of the buttons there end up behind the window close button. This puts it right. Run it once, after the Hebrew translation is already installed.",
+      "enName": "VS Code Hebrew title-bar fix",
       "noteEn": "Worth knowing before you run it: the tool adds a file to VS Code's own folder and injects a line into it. It works, and it also makes VS Code report on later launches that its installation is corrupt - the message is misleading, nothing is broken, and it can be dismissed. If that message would bother you, skip the fix and live with the title bar. The fix only applies itself when the display language is Hebrew or Arabic; in English it touches nothing.",
       "note": "שווה לדעת לפני שמריצים: הכלי מוסיף קובץ לתיקייה של VS Code ומזריק אליו שורה. זה עובד, וזה גם גורם ל-VS Code להודיע בפתיחות הבאות שההתקנה שלו פגומה — ההודעה מטעה, שום דבר לא נשבר, ואפשר לסגור אותה. מי שההודעה מפריעה לו — עדיף לוותר על התיקון ולחיות עם שורת הכותרת. התיקון מחיל את עצמו רק כששפת הממשק עברית או ערבית; באנגלית הוא לא נוגע בכלום.",
       "cat": "תוכנות נפוצות",
@@ -2601,7 +2603,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.8/npp.8.9.8.Installer.x64.exe",
+      "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
       "match": "npp.*Installer.x64.exe",
       "silent": "/S",
       "repo": "notepad-plus-plus/notepad-plus-plus",
@@ -2614,7 +2616,7 @@
       "langHow": "ההתקנה שואלת באיזו שפה; לשנות אחר כך ב-Settings ← Preferences ← General ← Localization.",
       "langHowEn": "The installer asks which language; change it later under Settings > Preferences > General > Localization.",
       "detect": "Notepad++",
-      "relver": "v8.9.8",
+      "relver": "v8.9.9.1",
       "files": [
         {
           "exe": "npp.*Installer.x64.exe",
@@ -2630,7 +2632,7 @@
       "en": "Git",
       "net": false,
       "w32": true,
-      "url": "https://github.com/git-for-windows/git/releases/download/v2.55.0.windows.5/Git-2.55.0.5-64-bit.exe",
+      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
       "match": "Git-*-64-bit.exe",
       "silent": "/VERYSILENT /NORESTART",
       "repo": "git-for-windows/git",
@@ -2641,11 +2643,11 @@
       "cat": "תוכנות נפוצות",
       "langMode": "single-language",
       "detect": "Git",
-      "relver": "v2.55.0.windows.5",
+      "relver": "v2.56.1.windows.2",
       "files": [
         {
           "exe": "Git-*-64-bit.exe",
-          "mb": 62,
+          "mb": 72,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2684,7 +2686,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/pbatard/rufus/releases/download/v4.15/rufus-4.15.exe",
+      "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe",
       "match": "rufus-*.exe",
       "silent": "PORTABLE:",
       "repo": "pbatard/rufus",
@@ -2696,7 +2698,7 @@
       "langMode": "in-app-picker",
       "langHow": "אותו קובץ כולל אנגלית: לוחצים על סמל כדור הארץ בראש חלון Rufus ובוחרים English.",
       "langHowEn": "The same file includes English: click the globe icon at the top of the Rufus window and pick English.",
-      "relver": "v4.15",
+      "relver": "v4.16",
       "files": [
         {
           "exe": "rufus-*.exe",
@@ -2708,12 +2710,43 @@
       ]
     },
     {
+      "he": "מונה זמן שימוש",
+      "en": "UsageTimer",
+      "net": false,
+      "heb": true,
+      "w32": true,
+      "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/UsageTimer.exe",
+      "match": "UsageTimer.exe",
+      "silent": "PORTABLE:",
+      "icon": "icons/w32real/UsageTimer.png",
+      "color": "#1f6fd1",
+      "desc": "כמה זמן המחשב היה בשימוש ובאיזו תוכנה, עד המסמך והלשונית. דוח להדפסה, לאקסל או לדפדפן. קובץ נייד, בלי התקנה",
+      "descEn": "How long the computer was used and in which program, down to the document and tab. Reports to print, to Excel or to a browser. Portable, no install",
+      "enName": "Usage Timer",
+      "noteEn": "Only active use is counted; a locked screen and sleep are not. To count from start-up, turn on starting with Windows inside the program.",
+      "note": "נספר רק זמן של שימוש פעיל; מסך נעול ושינה לא נספרים. כדי שיספור מהרגע שהמחשב עולה, מפעילים בתוכנה את ההפעלה עם Windows.",
+      "cat": "תוכנות נפוצות",
+      "langMode": "hebrew-only",
+      "origin": "community",
+      "relver": "apps-v1",
+      "files": [
+        {
+          "exe": "UsageTimer.exe",
+          "mb": 1,
+          "win": "all",
+          "minBuild": 0,
+          "ver": "",
+          "sha256": "34e63adb3e28232adb4efc5561e8160f398234f3c7bed3496156ff0b5d677d9a"
+        }
+      ]
+    },
+    {
       "he": "GIMP",
       "en": "GIMP",
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.4-setup.exe",
+      "url": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.8-setup.exe",
       "match": "gimp-*-setup*.exe",
       "silent": "/VERYSILENT /NORESTART",
       "icon": "icons/w32real/GIMP.png",
@@ -2728,7 +2761,7 @@
       "files": [
         {
           "exe": "gimp-*-setup*.exe",
-          "mb": 179,
+          "mb": 177,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2741,7 +2774,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.0/audacity-win-4.0.0-x86_64.msi",
+      "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
       "match": "audacity-win-*.msi",
       "silent": "MSI:/qn /norestart",
       "repo": "audacity/audacity",
@@ -2754,11 +2787,11 @@
       "langHow": "אותו קובץ כולל אנגלית: פותחים Preferences, בוחרים English ברשימת Language, ומפעילים מחדש.",
       "langHowEn": "The same file includes English: open Preferences, pick English in the Language list, and restart it.",
       "detect": "Audacity",
-      "relver": "Audacity-4.0.0",
+      "relver": "Audacity-4.0.2",
       "files": [
         {
           "exe": "audacity-win-*.msi",
-          "mb": 47,
+          "mb": 48,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2771,7 +2804,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://files3.codecguide.com/K-Lite_Codec_Pack_1995_Standard.exe",
+      "url": "https://files3.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe",
       "match": "K-Lite_Codec_Pack_*_Standard.exe",
       "silent": "/verysilent /norestart",
       "icon": "icons/w32real/KLite.png",
@@ -2786,7 +2819,7 @@
       "files": [
         {
           "exe": "K-Lite_Codec_Pack_*_Standard.exe",
-          "mb": 40,
+          "mb": 38,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2849,7 +2882,7 @@
       "files": [
         {
           "exe": "TeamViewer_Setup*.exe",
-          "mb": 80,
+          "mb": 79,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2944,7 +2977,7 @@
       "files": [
         {
           "exe": "Thunderbird Setup*.exe",
-          "mb": 80,
+          "mb": 86,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2957,7 +2990,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/obsproject/obs-studio/releases/download/32.2.2/OBS-Studio-32.2.2-Windows-x64-Installer.exe",
+      "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
       "match": "OBS-Studio-*-Installer.exe",
       "silent": "/S",
       "repo": "obsproject/obs-studio",
@@ -2970,11 +3003,11 @@
       "langHow": "אותו קובץ כולל אנגלית: Settings ← General ← Language, לבחור English ולהפעיל מחדש.",
       "langHowEn": "The same file includes English: Settings > General > Language, pick English and restart it.",
       "detect": "OBS Studio",
-      "relver": "32.2.2",
+      "relver": "33.0.3",
       "files": [
         {
           "exe": "OBS-Studio-*-Installer.exe",
-          "mb": 155,
+          "mb": 185,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -2987,8 +3020,8 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.7.12/KeePassXC-2.7.12-Win64.msi",
-      "match": "KeePassXC-*-Win64.msi",
+      "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
+      "match": "KeePassXC-*.msi",
       "silent": "MSI:/qn /norestart",
       "repo": "keepassxreboot/keepassxc",
       "icon": "icons/w32real/KeePassXC.png",
@@ -3003,11 +3036,11 @@
       "needs": [
         "VCRedist64"
       ],
-      "relver": "2.7.12",
+      "relver": "2.8.0",
       "files": [
         {
-          "exe": "KeePassXC-*-Win64.msi",
-          "mb": 40,
+          "exe": "KeePassXC-*.msi",
+          "mb": 66,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3020,7 +3053,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.29/VeraCrypt.Setup.1.26.29.exe",
+      "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt.Setup.1.26.31.exe",
       "match": "VeraCrypt*Setup*.exe",
       "silent": "/S",
       "repo": "veracrypt/VeraCrypt",
@@ -3033,11 +3066,11 @@
       "langHow": "אותו קובץ כולל את כל השפות, וברירת המחדל היא אנגלית; מחליפים בתפריט Settings ← Language.",
       "langHowEn": "The same file includes every language, and English is the default; switch it under Settings > Language.",
       "detect": "VeraCrypt",
-      "relver": "VeraCrypt_1.26.29",
+      "relver": "VeraCrypt_1.26.31",
       "files": [
         {
           "exe": "VeraCrypt*Setup*.exe",
-          "mb": 40,
+          "mb": 42,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3049,7 +3082,7 @@
       "en": "WinDirStat",
       "net": false,
       "w32": true,
-      "url": "https://github.com/windirstat/windirstat/releases/download/release/v2.8.0/WinDirStat-x64.msi",
+      "url": "https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x64.msi",
       "match": "WinDirStat-x64.msi",
       "silent": "MSI:/qn /norestart",
       "repo": "windirstat/windirstat",
@@ -3066,7 +3099,7 @@
       "files": [
         {
           "exe": "WinDirStat-x64.msi",
-          "mb": 4,
+          "mb": 2,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3079,7 +3112,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/MustardChef/WSABuilds/releases/download/Windows_11_2407.40000.4.0_LTS_7_HOTFIX_1/WSA_2407.40000.4.0_x64_Release-Nightly-NoGApps-NoAmazon.7z",
+      "url": "https://github.com/MustardChef/WSABuilds/releases/download/Windows_11_2407.40000.4.0_LTS_8/WSA_2407.40000.4.0_x64_Release-Nightly-NoGApps-NoAmazon.7z",
       "match": "WSA_2407.40000.4.0_x64_Release-Nightly-NoGApps-NoAmazon.7z",
       "silent": "UNPACK7:Run.bat",
       "alt": {
@@ -3107,7 +3140,7 @@
       "origin": "community",
       "by": "MustardChef",
       "src": "https://github.com/MustardChef/WSABuilds",
-      "relver": "Windows_11_2407.40000.4.0_LTS_7_HOTFIX_1",
+      "relver": "Windows_11_2407.40000.4.0_LTS_8",
       "files": [
         {
           "exe": "WSA_2407.40000.4.0_x64_Release-Nightly-NoGApps-NoAmazon.7z",
@@ -3180,7 +3213,7 @@
       "files": [
         {
           "exe": "mpam-fe*.exe",
-          "mb": 212,
+          "mb": 214,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3193,7 +3226,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/kdroidFilter/Zayit/releases/download/v0.5.17/Zayit-0.5.17-windows-x64-nsis.exe",
+      "url": "https://github.com/kdroidFilter/Zayit/releases/download/v0.6.14/Zayit-0.6.14-windows-x64-nsis.exe",
       "match": "Zayit-*-windows-x64-nsis.exe",
       "silent": "/S",
       "repo": "kdroidFilter/Zayit",
@@ -3201,16 +3234,17 @@
       "color": "#6b8e23",
       "desc": "ספרייה תורנית: כ‑6,800 ספרים במחשב, עם חיפוש ומפרשים לצד הטקסט.",
       "descEn": "Torah library: ~6,800 books on your PC, with search and commentaries beside the text.",
-      "noteEn": "The app is the shelf; the books are the two downloads below (3.5 GB), in the same folder.",
-      "note": "התוכנה היא המדף; הספרים הם שתי ההורדות שמתחת (3.5 ג״ב), באותה תיקייה.",
+      "enName": "Zayit",
+      "noteEn": "The app is the shelf; the books are the three downloads below (5.2 GB), in the same folder.",
+      "note": "התוכנה היא המדף; הספרים הם שלוש ההורדות שמתחת (5.2 ג״ב), באותה תיקייה.",
       "cat": "תורה ולימוד",
       "langMode": "hebrew-only",
       "origin": "community",
-      "relver": "v0.5.17",
+      "relver": "v0.6.14",
       "files": [
         {
           "exe": "Zayit-*-windows-x64-nsis.exe",
-          "mb": 66,
+          "mb": 191,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3218,12 +3252,12 @@
       ]
     },
     {
-      "he": "מסד הספרים של זית — חלק 1 מתוך 2",
+      "he": "מסד הספרים של זית — חלק 1 מתוך 3",
       "en": "ZayitDb1",
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/kdroidFilter/SeforimLibrary/releases/download/v1-20260601094341/seforim_bundle.tar.zst.part01",
+      "url": "https://github.com/kdroidFilter/SeforimLibrary/releases/download/v3-20261012193827/seforim_bundle.tar.zst.part01",
       "match": "seforim_bundle.tar.zst.part01",
       "silent": "COPY:ספרים לזית",
       "repo": "kdroidFilter/SeforimLibrary",
@@ -3231,15 +3265,16 @@
       "color": "#4d6b1a",
       "desc": "אוצר הספרים עצמו. בלעדיו התוכנה נפתחת ריקה",
       "descEn": "The books themselves. Without this the program opens empty",
-      "noteEn": "A data file, not an installer — there is nothing to run. Part 2 is required too, in the same folder. Zayit unpacks both itself.",
-      "note": "קובץ נתונים, לא מתקין — אין מה להריץ. חובה גם את חלק 2, באותה תיקייה. זית פורסת את שניהם בעצמה.",
+      "enName": "Zayit book library — part 1 of 3",
+      "noteEn": "A data file, not an installer — there is nothing to run. Parts 2 and 3 are required too, in the same folder. Zayit unpacks them itself.",
+      "note": "קובץ נתונים, לא מתקין — אין מה להריץ. חובה גם את חלקים 2 ו-3, באותה תיקייה. זית פורסת את כולם בעצמה.",
       "cat": "תורה ולימוד",
       "langMode": "hebrew-only",
       "needs": [
         "Zayit"
       ],
       "origin": "community",
-      "relver": "v1-20260601094341",
+      "relver": "v3-20261012193827",
       "files": [
         {
           "exe": "seforim_bundle.tar.zst.part01",
@@ -3251,19 +3286,20 @@
       ]
     },
     {
-      "he": "מסד הספרים של זית — חלק 2 מתוך 2",
+      "he": "מסד הספרים של זית — חלק 2 מתוך 3",
       "en": "ZayitDb2",
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/kdroidFilter/SeforimLibrary/releases/download/v1-20260601094341/seforim_bundle.tar.zst.part02",
+      "url": "https://github.com/kdroidFilter/SeforimLibrary/releases/download/v3-20261012193827/seforim_bundle.tar.zst.part02",
       "match": "seforim_bundle.tar.zst.part02",
       "silent": "COPY:ספרים לזית",
       "repo": "kdroidFilter/SeforimLibrary",
       "icon": "icons/w32real/ZayitDb2.png",
       "color": "#4d6b1a",
-      "desc": "החצי השני של אותו קובץ. שני החלקים חייבים לשבת יחד",
-      "descEn": "The second half of the same file. Both parts must sit together",
+      "desc": "המשך אותו קובץ. כל החלקים חייבים לשבת יחד",
+      "descEn": "More of the same file. All the parts must sit together",
+      "enName": "Zayit book library — part 2 of 3",
       "noteEn": "Just drop it beside part 1, in the same folder. The program does the rest.",
       "note": "רק להניח ליד חלק 1, באותה תיקייה. את השאר התוכנה עושה לבד.",
       "cat": "תורה ולימוד",
@@ -3273,11 +3309,47 @@
         "ZayitDb1"
       ],
       "origin": "community",
-      "relver": "v1-20260601094341",
+      "relver": "v3-20261012193827",
       "files": [
         {
           "exe": "seforim_bundle.tar.zst.part02",
-          "mb": 1613,
+          "mb": 1946,
+          "win": "all",
+          "minBuild": 0,
+          "ver": ""
+        }
+      ]
+    },
+    {
+      "he": "מסד הספרים של זית — חלק 3 מתוך 3",
+      "en": "ZayitDb3",
+      "net": false,
+      "heb": true,
+      "w32": true,
+      "url": "https://github.com/kdroidFilter/SeforimLibrary/releases/download/v3-20261012193827/seforim_bundle.tar.zst.part03",
+      "match": "seforim_bundle.tar.zst.part03",
+      "silent": "COPY:ספרים לזית",
+      "repo": "kdroidFilter/SeforimLibrary",
+      "icon": "icons/w32real/ZayitDb3.png",
+      "color": "#4d6b1a",
+      "desc": "המשך אותו קובץ. כל החלקים חייבים לשבת יחד",
+      "descEn": "More of the same file. All the parts must sit together",
+      "enName": "Zayit book library — part 3 of 3",
+      "noteEn": "Just drop it beside part 1, in the same folder. The program does the rest.",
+      "note": "רק להניח ליד חלק 1, באותה תיקייה. את השאר התוכנה עושה לבד.",
+      "cat": "תורה ולימוד",
+      "langMode": "hebrew-only",
+      "needs": [
+        "Zayit",
+        "ZayitDb1",
+        "ZayitDb2"
+      ],
+      "origin": "community",
+      "relver": "v3-20261012193827",
+      "files": [
+        {
+          "exe": "seforim_bundle.tar.zst.part03",
+          "mb": 1396,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3298,6 +3370,7 @@
       "color": "#8b5a2b",
       "desc": "ספרייה תורנית שהספרים כבר בתוך המתקין — תנ״ך, ש״ס, מדרש, הלכה, שו״ת וקבלה, עם חיפוש.",
       "descEn": "Torah library with the books inside the installer — Tanach, Shas, Midrash, Halacha, Responsa, Kabbalah, with search.",
+      "enName": "Otzaria",
       "noteEn": "One download, no second step. Distributed here with the project's permission.",
       "note": "הורדה אחת, בלי שלב שני. מופצת כאן באישור הפרויקט.",
       "cat": "תורה ולימוד",
@@ -3311,7 +3384,7 @@
       "files": [
         {
           "exe": "otzaria-*-windows-full.exe",
-          "mb": 2016,
+          "mb": 1919,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3324,7 +3397,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/KleiKodesh/KleiKodeshProject/releases/download/v9.1.4/KleiKodeshSetup-v9.1.4.exe",
+      "url": "https://github.com/KleiKodesh/KleiKodeshProject/releases/download/v11.0.2/KleiKodeshSetup-v11.0.2.exe",
       "match": "KleiKodeshSetup-*.exe",
       "silent": "SHOW:",
       "alt": {
@@ -3338,6 +3411,7 @@
       "color": "#8a5a2b",
       "desc": "תוסף לוורד לעימוד ספרי קודש, ואיתו תוכנת עיון עצמאית \"כתבי הקודש\".",
       "descEn": "Word add-in for typesetting sefarim, plus a standalone reader, \"Kitvei HaKodesh\".",
+      "enName": "Klei Kodesh",
       "noteEn": "Two things in one install: a typesetting add-in for Word, and a standalone reader that opens without Word. Neither needs a book collection - and if Zayit is already installed, the reader will read its library.",
       "note": "שני דברים בהתקנה אחת: תוסף עימוד לוורד, ותוכנת עיון עצמאית שנפתחת גם בלי וורד. אף אחד מהם לא דורש ספרים — ומי שכבר התקין את זית, העיון יקרא את אוצר הספרים שלו.",
       "cat": "תורה ולימוד",
@@ -3347,11 +3421,11 @@
         "WebView2"
       ],
       "origin": "community",
-      "relver": "v9.1.4",
+      "relver": "v11.0.2",
       "files": [
         {
           "exe": "KleiKodeshSetup-*.exe",
-          "mb": 39,
+          "mb": 53,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3371,6 +3445,7 @@
       "color": "#0148a5",
       "desc": "ארון ספרים: תנ״ך עם מפרשים, ש״ס, רמב״ם, שולחן ערוך, זוהר ועוד — הכול בהתקנה אחת.",
       "descEn": "Bookshelf: Tanach with commentaries, Shas, Rambam, Shulchan Aruch, Zohar and more — one install.",
+      "enName": "Torat Emet",
       "noteEn": "Installs into Documents, for the current user only.",
       "note": "מתקינה לתיקיית המסמכים, למשתמש הנוכחי בלבד.",
       "cat": "תורה ולימוד",
@@ -3430,6 +3505,7 @@
       "color": "#1a4971",
       "desc": "ארון הספרים היהודי כפי שהקהילה מקלידה אותו: תנ״ך, משנה, תלמוד, שולחן ערוך ורמב״ם, עם חיפוש בטקסט",
       "descEn": "The Jewish bookshelf as the community types it: Tanach, Mishna, Talmud, Shulchan Aruch and Rambam, with full-text search",
+      "enName": "Hebrew Wikisource — for Kiwix",
       "noteEn": "A content file for Kiwix, not a program. And it is a community-edited text — excellent for looking things up, not a proofread edition.",
       "note": "קובץ תוכן לקיוויקס, לא תוכנה. וזה טקסט שהקהילה עורכת — מצוין לחיפוש ולעיון, לא מהדורה מוגהת.",
       "cat": "תורה ולימוד",
@@ -3461,6 +3537,7 @@
       "color": "#b8860b",
       "desc": "לוח שנה עברי: חודש על המסך, ולכל יום — זמנים, פרשה, דף יומי ויארצייטים.",
       "descEn": "Hebrew calendar: a month on screen, and per day — zmanim, parasha, daf yomi, yahrzeits.",
+      "enName": "Luach Project",
       "noteEn": "All computed locally. Last build 2024.",
       "note": "הכול מחושב במחשב. הבנייה האחרונה מ‑2024.",
       "cat": "תורה ולימוד",
@@ -3499,6 +3576,7 @@
       "color": "#7a5c3e",
       "desc": "קובצי HTML ממכון ממרא — פורסים, לוחצים, והטקסט נפתח בדפדפן. ct005 = תנ״ך עם טעמים.",
       "descEn": "HTML files from Mechon Mamre — extract, click, reads in the browser. ct005 = Tanach with cantillation.",
+      "enName": "Mechon Mamre — texts for the browser",
       "noteEn": "No install. Text follows the Rambam/Yemenite tradition.",
       "note": "בלי התקנה. הנוסח לפי מסורת הרמב״ם והתימנים.",
       "cat": "תורה ולימוד",
@@ -3537,7 +3615,7 @@
       "files": [
         {
           "exe": "Tarichon-Setup-0.8.4-Full.exe",
-          "mb": 66,
+          "mb": 62,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3550,7 +3628,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.101.2362.0/PowerToysUserSetup-0.101.2362.0-x64.exe",
+      "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3290/PowerToysUserSetup-0.102.3290.0-x64.exe",
       "match": "PowerToysUserSetup-*-x64.exe",
       "silent": "SHOW:",
       "repo": "microsoft/PowerToys",
@@ -3566,11 +3644,11 @@
       "langHow": "הממשק עוקב אחרי שפת Windows. בחלונות בעברית הוא עולה בעברית; אפשר גם לבחור שפה בהגדרות של PowerToys עצמו.",
       "detect": "PowerToys",
       "origin": "microsoft",
-      "relver": "v0.101.2362.0",
+      "relver": "v0.102.3290",
       "files": [
         {
           "exe": "PowerToysUserSetup-*-x64.exe",
-          "mb": 283,
+          "mb": 290,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3582,8 +3660,8 @@
       "en": "Screenbox",
       "net": false,
       "w32": true,
-      "url": "https://github.com/huynhsontung/Screenbox/releases/download/v0.21.0/sideload.zip",
-      "match": "sideload.zip",
+      "url": "https://github.com/huynhsontung/Screenbox/releases/download/v0.25.1/Screenbox-sideload.zip",
+      "match": "*sideload.zip",
       "silent": "SIDELOAD:Install.ps1",
       "repo": "huynhsontung/Screenbox",
       "icon": "icons/w32real/Screenbox.png",
@@ -3596,11 +3674,11 @@
       "cat": "מדיה",
       "langMode": "follows-windows",
       "origin": "community",
-      "relver": "v0.21.0",
+      "relver": "v0.25.1",
       "files": [
         {
-          "exe": "sideload.zip",
-          "mb": 338,
+          "exe": "*sideload.zip",
+          "mb": 168,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3627,7 +3705,7 @@
       "files": [
         {
           "exe": "SysinternalsSuite.zip",
-          "mb": 192,
+          "mb": 362,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3639,7 +3717,7 @@
       "en": "WinDbg",
       "net": false,
       "w32": true,
-      "url": "https://windbg.download.prss.microsoft.com/dbazure/prod/1-2606-22001-0/windbg.msixbundle",
+      "url": "https://windbg.download.prss.microsoft.com/dbazure/prod/1-2612-1001-0/windbg.msixbundle",
       "match": "windbg.msixbundle",
       "silent": "APPX:",
       "icon": "icons/WinDbg.png",
@@ -3655,7 +3733,7 @@
       "files": [
         {
           "exe": "windbg.msixbundle",
-          "mb": 1134,
+          "mb": 1174,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3668,7 +3746,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/xournalpp/xournalpp/releases/download/v1.3.7/xournalpp-1.3.7-windows-portable-AMD64.zip",
+      "url": "https://github.com/xournalpp/xournalpp/releases/download/v1.3.8/xournalpp-1.3.8-windows-portable-AMD64.zip",
       "match": "xournalpp-*-windows-portable-AMD64.zip",
       "silent": "UNPACK:xournalpp.exe",
       "repo": "xournalpp/xournalpp",
@@ -3683,7 +3761,7 @@
       "langMode": "follows-windows",
       "langHow": "הממשק עוקב אחרי שפת Windows.",
       "origin": "community",
-      "relver": "v1.3.7",
+      "relver": "v1.3.8",
       "files": [
         {
           "exe": "xournalpp-*-windows-portable-AMD64.zip",
@@ -3699,7 +3777,7 @@
       "en": "F3D",
       "net": false,
       "w32": true,
-      "url": "https://github.com/f3d-app/f3d/releases/download/v3.5.0/F3D-3.5.0-Windows-x86_64.zip",
+      "url": "https://github.com/f3d-app/f3d/releases/download/v4.0.1/F3D-4.0.1-Windows-x86_64.zip",
       "match": "F3D-*-Windows-x86_64.zip",
       "silent": "UNPACK:f3d.exe",
       "repo": "f3d-app/f3d",
@@ -3713,11 +3791,11 @@
       "cat": "יצירה ועבודה",
       "langMode": "follows-windows",
       "origin": "community",
-      "relver": "v3.5.0",
+      "relver": "v4.0.1",
       "files": [
         {
           "exe": "F3D-*-Windows-x86_64.zip",
-          "mb": 43,
+          "mb": 65,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3740,11 +3818,12 @@
       "noteEn": "Not an installer — a theme. Download and double-click, and it applies at once (the wallpaper rotates every half hour). Fully offline. Images are NASA public domain, no people.",
       "note": "לא מתקין — ערכת נושא. מורידים ולוחצים לחיצה כפולה, וההחלפה מיידית (טפט מתחלף כל חצי שעה). עובד לגמרי בלי רשת. התמונות של נאס״א, נחלת הכלל, בלי אנשים.",
       "cat": "ערכות נושא",
+      "langMode": "no-language",
       "origin": "community",
       "files": [
         {
           "exe": "Space.deskthemepack",
-          "mb": 8,
+          "mb": 6,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3767,6 +3846,7 @@
       "noteEn": "Not an installer — a theme. Download and double-click, and it applies at once (the background rotates every half hour). Fully offline. CC0 images, no people.",
       "note": "לא מתקין — ערכת נושא. מורידים ולוחצים לחיצה כפולה, וההחלפה מיידית (הרקע מתחלף כל חצי שעה). עובד לגמרי בלי רשת. תמונות CC0, בלי אנשים.",
       "cat": "ערכות נושא",
+      "langMode": "no-language",
       "origin": "community",
       "files": [
         {
@@ -3794,6 +3874,7 @@
       "noteEn": "Not an installer — a theme. Download and double-click, and it applies at once (the background rotates every half hour). Fully offline. CC0 images, no people.",
       "note": "לא מתקין — ערכת נושא. מורידים ולוחצים לחיצה כפולה, וההחלפה מיידית (הרקע מתחלף כל חצי שעה). עובד לגמרי בלי רשת. תמונות CC0, בלי אנשים.",
       "cat": "ערכות נושא",
+      "langMode": "no-language",
       "origin": "community",
       "files": [
         {
@@ -3821,6 +3902,7 @@
       "noteEn": "Not an installer — a theme. Download and double-click, and it applies at once (the background rotates every half hour). Fully offline. CC0 images, no people.",
       "note": "לא מתקין — ערכת נושא. מורידים ולוחצים לחיצה כפולה, וההחלפה מיידית (הרקע מתחלף כל חצי שעה). עובד לגמרי בלי רשת. תמונות CC0, בלי אנשים.",
       "cat": "ערכות נושא",
+      "langMode": "no-language",
       "origin": "community",
       "files": [
         {
@@ -3868,8 +3950,9 @@
       "he": "RustDesk",
       "en": "RustDesk",
       "net": false,
+      "heb": true,
       "w32": true,
-      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-x86_64.exe",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe",
       "match": "rustdesk-*-x86_64.exe",
       "silent": "--silent-install",
       "alt": {
@@ -3888,12 +3971,13 @@
       "note": "החיבור עצמו דורש רשת — זו תוכנת שליטה מרחוק. ההתקנה לא דורשת כלום.",
       "cat": "תוכנות נפוצות",
       "near": "AnyDesk",
+      "langMode": "in-app-picker",
       "origin": "community",
-      "relver": "1.4.9",
+      "relver": "1.5.5",
       "files": [
         {
           "exe": "rustdesk-*-x86_64.exe",
-          "mb": 21,
+          "mb": 25,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3937,7 +4021,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/bleachbit/bleachbit/releases/download/v6.0.4/BleachBit-6.0.4-setup.exe",
+      "url": "https://github.com/bleachbit/bleachbit/releases/download/v6.0.6/BleachBit-6.0.6-setup.exe",
       "match": "BleachBit-*-setup.exe",
       "silent": "/S",
       "alt": {
@@ -3957,11 +4041,11 @@
       "cat": "כלי טכנאי",
       "near": "Csharf",
       "origin": "community",
-      "relver": "v6.0.4",
+      "relver": "v6.0.6",
       "files": [
         {
           "exe": "BleachBit-*-setup.exe",
-          "mb": 17,
+          "mb": 14,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3979,6 +4063,7 @@
       "color": "#7c5cff",
       "desc": "תרגום עברית↔אנגלית שרץ כולו במחשב שלכם. מדביקים טקסט, מקבלים תרגום — בלי שום חיבור לרשת.",
       "descEn": "Hebrew↔English translation that runs entirely on your own machine. Paste text, get a translation, with no network connection at all.",
+      "enName": "Hebrew–English translator (offline)",
       "noteEn": "The engine and both models are packed inside - there is nothing to download after installing. These are the same models Firefox itself runs when it translates a page. The interface is in English, but it is two text boxes and two lists, and the language names in those lists are in Hebrew.",
       "note": "מנוע התרגום ושני המודלים ארוזים בפנים — אין מה להוריד אחרי ההתקנה. אלו המודלים ש-Firefox עצמו מריץ כשהוא מתרגם דף. הממשק עצמו באנגלית, אבל הוא שני חלונות טקסט ושתי רשימות, ושמות השפות ברשימות הם בעברית.",
       "cat": "תקשורת",
@@ -4011,15 +4096,14 @@
       "descEn": "A tweaks and maintenance tool for Windows — one file, no install, in Hebrew. Built here",
       "cat": "כלי טכנאי",
       "langMode": "hebrew-only",
-      "relver": "v2.0",
+      "relver": "v2.5",
       "files": [
         {
           "exe": "Csharf.bat",
           "mb": 1,
           "win": "all",
           "minBuild": 0,
-          "ver": "",
-          "sha256": "7de34f031c6717601b3d7a8a6fedf7e0edc83b1b6d22b4ce697093da2bb4fa38"
+          "ver": ""
         }
       ]
     },
@@ -4039,15 +4123,14 @@
       "langMode": "in-app-picker",
       "langHow": "התוכנה נפתחת בעברית. יש בה מתג לאנגלית, והוא מתרגם גם את הדוחות ואת הגיליון להדפסה.",
       "langHowEn": "It opens in Hebrew. A switch inside turns the whole window - and the reports - to English.",
-      "relver": "v0.9.0",
+      "relver": "v0.9.8",
       "files": [
         {
           "exe": "TikNick-Setup.exe",
-          "mb": 17,
+          "mb": 21,
           "win": "all",
           "minBuild": 0,
-          "ver": "",
-          "sha256": "482b19d46f157a6b3f5707762957d5a8dbabd52862966d47b953cfeef2c1dc4b"
+          "ver": ""
         }
       ]
     },
@@ -4065,41 +4148,39 @@
       "descEn": "2048 upgraded, with hidden helper keys nobody can spot from the outside. Built here",
       "cat": "נוספות",
       "langMode": "in-app-picker",
-      "relver": "v0.17.0",
+      "relver": "v1.9.3",
       "files": [
         {
           "exe": "2049_Setup.exe",
-          "mb": 30,
+          "mb": 19,
           "win": "all",
           "minBuild": 0,
-          "ver": "",
-          "sha256": "11baa84982666239658bd070b76c2a4b89da4d3677a10614ca689fafcf23d51a"
+          "ver": ""
         }
       ]
     },
     {
-      "he": "אולפן הכתוביות",
-      "en": "SubtitleStudio",
+      "he": "Subtext",
+      "en": "Subtext",
       "net": false,
       "custom": true,
       "heb": true,
       "silent": "PORTABLE:",
-      "repo": "BeniaBot/subtitle-studio",
-      "icon": "icons/w32png/SubtitleStudio.png",
+      "repo": "BeniaBot/subtext",
+      "icon": "icons/w32png/Subtext.png",
       "color": "#f5a524",
-      "desc": "להוסיף כתוביות לסרט, לתקן כתוביות שלא מסונכרנות ולצרוב אותן פנימה. קובץ אחד, בלי התקנה. פותח כאן",
-      "descEn": "Add subtitles to a film, fix ones that drift, and burn them in. One file, no install. Built here",
+      "desc": "כתוביות לסרטים: לכתוב, לתמלל, לתרגם, לסנכרן ולצרוב. קובץ אחד, בלי התקנה. פותח כאן",
+      "descEn": "Film subtitles: write, transcribe, translate, sync and burn in. One file, no install. Built here",
       "cat": "מדיה",
-      "langMode": "hebrew-only",
-      "relver": "v0.5.2",
+      "langMode": "in-app-picker",
+      "relver": "v0.9.0",
       "files": [
         {
-          "exe": "SubtitleStudio.exe",
-          "mb": 37,
+          "exe": "Subtext.exe",
+          "mb": 29,
           "win": "all",
           "minBuild": 0,
-          "ver": "",
-          "sha256": "fc3d774927079e38f804516b8853057642b3c330c9ac73884fb82ecc2d1cda93"
+          "ver": ""
         }
       ]
     },
@@ -4124,8 +4205,7 @@
           "mb": 1,
           "win": "all",
           "minBuild": 0,
-          "ver": "",
-          "sha256": "6e9bf94761ef5088ac3c165b47c8b157d852bda52f97ded906697f295314f0f3"
+          "ver": ""
         }
       ]
     },
@@ -4169,15 +4249,66 @@
       "langMode": "in-app-picker",
       "langHow": "בהגדרות, בלשונית \"התוכנה\", יש שורה \"שפת הממשק\" עם שני כפתורים: עברית ואנגלית. הכול עובר מיד, כולל כיוון הכתיבה.",
       "langHowEn": "In Settings, under the \"Program\" tab, \"Interface language\" offers Hebrew and English. Everything switches at once, including the writing direction.",
-      "relver": "v1",
+      "relver": "v1.1",
       "files": [
         {
           "exe": "ELIZA.exe",
           "mb": 5,
           "win": "all",
           "minBuild": 0,
-          "ver": "",
-          "sha256": "3af76be8917c8e5c598fd2076ad855bfa6649cba134d844cb8f5f44c77b43c10"
+          "ver": ""
+        }
+      ]
+    },
+    {
+      "he": "נקודDot",
+      "en": "NekuDot",
+      "net": false,
+      "custom": true,
+      "heb": true,
+      "silent": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART",
+      "repo": "BeniaBot/nekudot",
+      "icon": "icons/w32png/NekuDot.png",
+      "color": "#0E284E",
+      "desc": "ניקוד עברי בוורד, בחלון משלו ובכל תוכנה. מה שוודאי מתנקד לבד, ובמילה שאפשר לקרוא בכמה דרכים — שואל. בלי אינטרנט, והטקסט לא יוצא מהמחשב. פותח כאן",
+      "descEn": "Hebrew nikud (vowel points) in Word, in its own window and in any program. What is certain is pointed at once; where a word can be read several ways, it asks. No internet, and the text never leaves the PC. Built here",
+      "noteEn": "The full edition, with the pointing engine inside - right for a PC with no internet. Windows 10 and 11, 64-bit.",
+      "note": "הגרסה המלאה, עם מנוע הניקוד בפנים — מתאימה למחשב בלי אינטרנט. Windows 10 ו-11, 64 ביט.",
+      "cat": "יצירה ועבודה",
+      "langMode": "in-app-picker",
+      "relver": "v0.8.6",
+      "files": [
+        {
+          "exe": "NekuDot-Full.exe",
+          "mb": 217,
+          "win": "all",
+          "minBuild": 0,
+          "ver": ""
+        }
+      ]
+    },
+    {
+      "he": "Orbitap",
+      "en": "Orbitap",
+      "net": false,
+      "custom": true,
+      "heb": true,
+      "silent": "OPEN:",
+      "repo": "BeniaBot/orbitap",
+      "icon": "icons/w32png/Orbitap.png",
+      "color": "#141a33",
+      "desc": "משחק לחיצה אחת בחלל: החללית מקיפה כוכב, ולחיצה משגרת אותה בקו ישר אל הכוכב הבא — לפני שהכוכב שלה מתפרק. קובץ אחד שנפתח בדפדפן. פותח כאן",
+      "descEn": "A one-button space game: the ship circles a planet, and a tap fires it in a straight line to the next one - before its own planet falls apart. One file that opens in a browser. Built here",
+      "cat": "נוספות",
+      "langMode": "hebrew-only",
+      "relver": "v1.0.0",
+      "files": [
+        {
+          "exe": "orbitap.html",
+          "mb": 1,
+          "win": "all",
+          "minBuild": 0,
+          "ver": ""
         }
       ]
     }

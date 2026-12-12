@@ -68,7 +68,9 @@ jobs:
             rel=$(gh api "repos/$repo/releases/latest" 2>/dev/null || echo '')
             [ -z "$rel" ] && { echo "no release for $repo"; continue; }
             tag=$(echo "$rel" | jq -r '.tag_name')
-            url=$(echo "$rel" | jq -r --arg w "$want" '.assets[] | select(.name==$w) | .url')
+            # a name with * in it is a pattern: NekuDot puts its version in every file name
+            re="^$(printf '%s' "$want" | sed 's/[.]/\\./g; s/[*]/.*/g')$"
+            url=$(echo "$rel" | jq -r --arg re "$re" '[.assets[] | select(.name | test($re))][0].url')
             if [ -z "$url" ] || [ "$url" = "null" ]; then echo "no asset $want in $repo $tag"; continue; fi
             # same tag as last time, and the file is actually sitting in our release: nothing to do
             had=$(jq -r --arg r "$repo" '.[$r].version // ""' "$prev" 2>/dev/null || echo '')
@@ -91,12 +93,14 @@ jobs:
             first=0
             printf '  "%s": { "version": "%s", "asset": "%s", "bytes": %s }' "$repo" "$tag" "$as" "$sz" >> mirror.new
           done <<'LIST'
-          BeniaBot/subtitle-studio:SubtitleStudio.exe:SubtitleStudio.exe
+          BeniaBot/subtext:Subtext.exe:Subtext.exe
           BeniaBot/tiknick:TikNick-Setup.exe:TikNick-Setup.exe
           BeniaBot/2049:2049_Setup.exe:2049_Setup.exe
           BeniaBot/Csharf:Csharf.bat:Csharf.bat
           BeniaBot/wolf-sheep-cabbage:WolfSheepCabbage.html:WolfSheepCabbage.html
           BeniaBot/eliza:ELIZA.exe:ELIZA.exe
+          BeniaBot/nekudot:NekuDot-*-Full.exe:NekuDot-Full.exe
+          BeniaBot/orbitap:orbitap.html:orbitap.html
           LIST
           printf '\n}\n' >> mirror.new
           mv mirror.new mirror.json
