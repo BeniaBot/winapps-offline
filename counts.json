@@ -21,13 +21,13 @@
  },
  "disc-kit.zip": {
   "carry": 1,
-  "seen": 10,
-  "total": 11
+  "seen": 16,
+  "total": 17
  },
  "disc-runtime.zip": {
   "carry": 0,
-  "seen": 13,
-  "total": 13
+  "seen": 18,
+  "total": 18
  },
  "ELIZA.exe": {
   "carry": 1,
@@ -35,9 +35,29 @@
   "total": 46
  },
  "IsoBuilder.exe": {
-  "carry": 25,
-  "seen": 36,
-  "total": 61
+  "carry": 61,
+  "seen": 1,
+  "total": 62
+ },
+ "NekuDot-Full.exe": {
+  "carry": 0,
+  "seen": 1,
+  "total": 1
+ },
+ "OCR-Hebrew-Yiddish-ABBYY.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "OCR-Hebrew-Yiddish.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "orbitap.html": {
+  "carry": 0,
+  "seen": 1,
+  "total": 1
  },
  "Setup-3DViewer-Original.exe": {
   "carry": 6,
@@ -61,8 +81,8 @@
  },
  "Setup-AV1Extension.exe": {
   "carry": 5,
-  "seen": 48,
-  "total": 53
+  "seen": 49,
+  "total": 54
  },
  "Setup-BingSearch.exe": {
   "carry": 1,
@@ -81,8 +101,8 @@
  },
  "Setup-Calculator.exe": {
   "carry": 6,
-  "seen": 48,
-  "total": 54
+  "seen": 49,
+  "total": 55
  },
  "Setup-Camera.exe": {
   "carry": 4,
@@ -161,8 +181,8 @@
  },
  "Setup-HEVCExtension-Win10.exe": {
   "carry": 1,
-  "seen": 23,
-  "total": 24
+  "seen": 24,
+  "total": 25
  },
  "Setup-HEVCExtension-Win11.exe": {
   "carry": 2,
@@ -191,8 +211,8 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 39,
-  "total": 155
+  "seen": 45,
+  "total": 161
  },
  "Setup-MediaPlayer.exe": {
   "carry": 1,
@@ -211,8 +231,8 @@
  },
  "Setup-MixedReality.exe": {
   "carry": 2,
-  "seen": 35,
-  "total": 37
+  "seen": 36,
+  "total": 38
  },
  "Setup-MoviesTV.exe": {
   "carry": 3,
@@ -226,13 +246,13 @@
  },
  "Setup-Notepad-Win11.exe": {
   "carry": 5,
-  "seen": 84,
-  "total": 89
+  "seen": 85,
+  "total": 90
  },
  "Setup-OfficeHub.exe": {
   "carry": 4,
-  "seen": 43,
-  "total": 47
+  "seen": 44,
+  "total": 48
  },
  "Setup-OneNote.exe": {
   "carry": 5,
@@ -241,8 +261,8 @@
  },
  "Setup-Paint-Win11.exe": {
   "carry": 5,
-  "seen": 41,
-  "total": 46
+  "seen": 43,
+  "total": 48
  },
  "Setup-Paint3D-Original.exe": {
   "carry": 0,
@@ -256,8 +276,8 @@
  },
  "Setup-PCManager-Hebrew.exe": {
   "carry": 1,
-  "seen": 19,
-  "total": 20
+  "seen": 21,
+  "total": 22
  },
  "Setup-PCManager.exe": {
   "carry": 6,
@@ -281,8 +301,8 @@
  },
  "Setup-Photos.exe": {
   "carry": 4,
-  "seen": 69,
-  "total": 73
+  "seen": 71,
+  "total": 75
  },
  "Setup-PowerBI-Original.exe": {
   "carry": 6,
@@ -321,8 +341,8 @@
  },
  "Setup-RawExtension-Win11.exe": {
   "carry": 4,
-  "seen": 48,
-  "total": 52
+  "seen": 49,
+  "total": 53
  },
  "Setup-RemoteDesktop.exe": {
   "carry": 1,
@@ -331,13 +351,13 @@
  },
  "Setup-SnippingTool-Win10.exe": {
   "carry": 3,
-  "seen": 28,
-  "total": 31
+  "seen": 29,
+  "total": 32
  },
  "Setup-SnippingTool-Win11.exe": {
   "carry": 0,
-  "seen": 51,
-  "total": 51
+  "seen": 53,
+  "total": 53
  },
  "Setup-SoundRecorder-Win10.exe": {
   "carry": 2,
@@ -389,6 +409,26 @@
   "seen": 36,
   "total": 40
  },
+ "Setup-Theme-Forest.exe": {
+  "carry": 0,
+  "seen": 1,
+  "total": 1
+ },
+ "Setup-Theme-Mountains.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Theme-Space.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Theme-Water.exe": {
+  "carry": 0,
+  "seen": 1,
+  "total": 1
+ },
  "Setup-ToDo.exe": {
   "carry": 1,
   "seen": 67,
@@ -396,8 +436,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 85,
-  "total": 90
+  "seen": 86,
+  "total": 91
  },
  "Setup-Translator-Original.exe": {
   "carry": 6,
@@ -411,8 +451,8 @@
  },
  "Setup-VP9Extension.exe": {
   "carry": 5,
-  "seen": 50,
-  "total": 55
+  "seen": 51,
+  "total": 56
  },
  "Setup-Weather.exe": {
   "carry": 1,
@@ -421,8 +461,8 @@
  },
  "Setup-WebpExtension.exe": {
   "carry": 6,
-  "seen": 55,
-  "total": 61
+  "seen": 56,
+  "total": 62
  },
  "Setup-Whiteboard.exe": {
   "carry": 1,
@@ -459,6 +499,11 @@
   "seen": 7,
   "total": 7
  },
+ "Subtext.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "SubtitleStudio.exe": {
   "carry": 2,
   "seen": 23,
@@ -476,58 +521,58 @@
  },
  "UsageTimer.exe": {
   "carry": 0,
-  "seen": 0,
-  "total": 0
+  "seen": 3,
+  "total": 3
  },
  "VC2005-x64.exe": {
   "carry": 0,
-  "seen": 41,
-  "total": 41
+  "seen": 43,
+  "total": 43
  },
  "VC2005-x86.exe": {
   "carry": 0,
-  "seen": 34,
-  "total": 34
+  "seen": 36,
+  "total": 36
  },
  "VC2008-x64.exe": {
   "carry": 0,
-  "seen": 37,
-  "total": 37
+  "seen": 39,
+  "total": 39
  },
  "VC2008-x86.exe": {
   "carry": 0,
-  "seen": 36,
-  "total": 36
+  "seen": 38,
+  "total": 38
  },
  "VC2010-x64.exe": {
   "carry": 0,
-  "seen": 37,
-  "total": 37
+  "seen": 39,
+  "total": 39
  },
  "VC2010-x86.exe": {
   "carry": 0,
-  "seen": 37,
-  "total": 37
+  "seen": 39,
+  "total": 39
  },
  "VC2012-x64.exe": {
   "carry": 0,
-  "seen": 37,
-  "total": 37
+  "seen": 39,
+  "total": 39
  },
  "VC2012-x86.exe": {
   "carry": 0,
-  "seen": 36,
-  "total": 36
+  "seen": 38,
+  "total": 38
  },
  "VC2013-x64.exe": {
   "carry": 0,
-  "seen": 37,
-  "total": 37
+  "seen": 39,
+  "total": 39
  },
  "VC2013-x86.exe": {
   "carry": 0,
-  "seen": 35,
-  "total": 35
+  "seen": 37,
+  "total": 37
  },
  "Widgets.NF.Setup.2.1.2.exe": {
   "carry": 0,
