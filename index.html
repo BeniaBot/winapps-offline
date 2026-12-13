@@ -1997,6 +1997,30 @@ function starLine(a) {
    our own release. */
 const SITE = 'https://beniabot.github.io/winapps-offline/';
 const fromUs = a => !a.url || a.url.indexOf(REL) === 0 || a.url.indexOf(SITE) === 0;
+/* A file that was split or renamed keeps its history on the card. GitHub's counter lives on the
+   file name, so Setup-Photos.exe's downloads stayed with that name when the card moved to
+   -Win10/-Win11, and SubtitleStudio.exe's when the program became Subtext.exe. The old name is
+   counted only while no card offers it any more. */
+const DL_RENAMED = { 'Subtext.exe': ['SubtitleStudio.exe'] };
+let DL_CURRENT = null;
+function oldCounts(names) {
+  if (!DL_CURRENT) {
+    DL_CURRENT = new Set();
+    (DATA.apps || []).forEach(a => {
+      (a.files || []).forEach(f => DL_CURRENT.add(f.exe));
+      if (a.xlat) DL_CURRENT.add(a.xlat.exe);
+    });
+  }
+  const olds = new Set();
+  names.forEach(n => {
+    const m = /^(.*)-Win1[01]\.exe$/.exec(n || '');
+    if (m) olds.add(m[1] + '.exe');
+    (DL_RENAMED[n] || []).forEach(o => olds.add(o));
+  });
+  let n = 0;
+  olds.forEach(o => { if (!DL_CURRENT.has(o) && DLC && o in DLC) n += DLC[o]; });
+  return n;
+}
 function downloadsFor(a) {
   // an in-house app is served from THIS project's release, mirrored there automatically, so
   // GitHub's number for it counts downloads from this site and nothing else
@@ -2006,8 +2030,8 @@ function downloadsFor(a) {
     // this site" label would be a lie. A tracked 0 means "served from its own repo, not really
     // counted here" - return null so the card shows that honestly instead of a bald "0".
     const f = (a.files || [])[0];
-    const n = (DLC && f && f.exe in DLC) ? DLC[f.exe] : null;
-    return (n && n > 0) ? n : null;
+    const n = ((DLC && f && f.exe in DLC) ? DLC[f.exe] : 0) + (f ? oldCounts([f.exe]) : 0);
+    return n > 0 ? n : null;
   }
   /* The gate is whether the VENDOR serves the file, not whether it is a vendor program. Those are
      the same thing right up until this shop carries somebody s program itself - CAPS FIX, whose
@@ -2018,6 +2042,8 @@ function downloadsFor(a) {
   let n = 0, seen = false;
   (a.files || []).forEach(f => { if (f.exe in DLC) { n += DLC[f.exe]; seen = true; } });
   if (a.xlat && a.xlat.exe in DLC) { n += DLC[a.xlat.exe]; seen = true; }
+  const old = oldCounts((a.files || []).map(f => f.exe));
+  if (old > 0) { n += old; seen = true; }
   return seen ? n : null;
 }
 
