@@ -1,8 +1,8 @@
 {
  "2049_Setup.exe": {
   "carry": 25,
-  "seen": 0,
-  "total": 25
+  "seen": 1,
+  "total": 26
  },
  "AnyDesk-5.2.1.exe": {
   "carry": 0,
@@ -31,8 +31,8 @@
  },
  "ELIZA.exe": {
   "carry": 1,
-  "seen": 46,
-  "total": 47
+  "seen": 47,
+  "total": 48
  },
  "IsoBuilder.exe": {
   "carry": 61,
@@ -64,10 +64,20 @@
   "seen": 8,
   "total": 14
  },
+ "Setup-3DViewer-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-3DViewer.exe": {
   "carry": 3,
   "seen": 45,
   "total": 48
+ },
+ "Setup-3DViewer.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-AnyDesk-5.2.exe": {
   "carry": 1,
@@ -79,135 +89,300 @@
   "seen": 47,
   "total": 49
  },
+ "Setup-AppInstaller.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-AV1Extension.exe": {
   "carry": 5,
   "seen": 51,
   "total": 56
+ },
+ "Setup-AV1Extension.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-BingSearch-Win10.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-BingSearch-Win11.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-BingSearch.exe": {
   "carry": 1,
   "seen": 28,
   "total": 29
  },
+ "Setup-BingSearch.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Builder3D-Original.exe": {
   "carry": 6,
   "seen": 9,
   "total": 15
+ },
+ "Setup-Builder3D-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Builder3D.exe": {
   "carry": 4,
   "seen": 43,
   "total": 47
  },
+ "Setup-Builder3D.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Calculator.exe": {
   "carry": 6,
   "seen": 49,
   "total": 55
+ },
+ "Setup-Calculator.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Camera.exe": {
   "carry": 4,
   "seen": 46,
   "total": 50
  },
+ "Setup-Camera.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Clipchamp.exe": {
   "carry": 8,
   "seen": 55,
   "total": 63
+ },
+ "Setup-Clipchamp.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Clock.exe": {
   "carry": 3,
   "seen": 46,
   "total": 49
  },
+ "Setup-Clock.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Copilot.exe": {
   "carry": 1,
   "seen": 30,
   "total": 31
+ },
+ "Setup-Copilot.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-CrossDevice-Win10.exe": {
   "carry": 0,
   "seen": 18,
   "total": 18
  },
+ "Setup-CrossDevice-Win10.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-CrossDevice-Win11.exe": {
   "carry": 1,
   "seen": 28,
   "total": 29
+ },
+ "Setup-CrossDevice-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-DevHomeGitHub.exe": {
   "carry": 3,
   "seen": 34,
   "total": 37
  },
+ "Setup-DevHomeGitHub.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Everything-Hebrew.exe": {
   "carry": 0,
   "seen": 8,
   "total": 8
+ },
+ "Setup-Everything-Hebrew.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Family.exe": {
   "carry": 2,
   "seen": 29,
   "total": 31
  },
+ "Setup-Family.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-FeedbackHub.exe": {
   "carry": 0,
   "seen": 28,
   "total": 28
+ },
+ "Setup-FeedbackHub.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-FileRecovery.exe": {
   "carry": 16,
   "seen": 62,
   "total": 78
  },
+ "Setup-FileRecovery.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-GamingServices.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-GetHelp-Win10.exe": {
   "carry": 0,
   "seen": 16,
   "total": 16
+ },
+ "Setup-GetHelp-Win10.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-GetHelp-Win11.exe": {
   "carry": 1,
   "seen": 32,
   "total": 33
  },
+ "Setup-GetHelp-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Hebrew.exe": {
   "carry": 0,
-  "seen": 47,
-  "total": 47
+  "seen": 50,
+  "total": 50
  },
  "Setup-HEIFExtension.exe": {
   "carry": 4,
   "seen": 45,
   "total": 49
  },
+ "Setup-HEIFExtension.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-HEVCExtension-Win10.exe": {
   "carry": 1,
   "seen": 25,
   "total": 26
+ },
+ "Setup-HEVCExtension-Win10.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-HEVCExtension-Win11.exe": {
   "carry": 2,
   "seen": 45,
   "total": 47
  },
+ "Setup-HEVCExtension-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Jigsaw-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Jigsaw.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Journal-Original.exe": {
   "carry": 7,
   "seen": 8,
   "total": 15
+ },
+ "Setup-Journal-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Journal.exe": {
   "carry": 2,
   "seen": 43,
   "total": 45
  },
+ "Setup-Journal.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Mahjong-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Mahjong.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Mail.exe": {
   "carry": 1,
   "seen": 35,
   "total": 36
  },
+ "Setup-Mail.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Maps-Original.exe": {
   "carry": 0,
   "seen": 6,
   "total": 6
+ },
+ "Setup-Maps-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Maps.exe": {
   "carry": 116,
@@ -219,60 +394,130 @@
   "seen": 52,
   "total": 53
  },
+ "Setup-MediaPlayer.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Messaging-Win10.exe": {
   "carry": 1,
   "seen": 16,
   "total": 17
+ },
+ "Setup-Messaging-Win10.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Messaging-Win11.exe": {
   "carry": 1,
   "seen": 27,
   "total": 28
  },
+ "Setup-Messaging-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Minesweeper-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Minesweeper.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-MixedReality.exe": {
   "carry": 2,
   "seen": 36,
   "total": 38
+ },
+ "Setup-MixedReality.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-MoviesTV.exe": {
   "carry": 3,
   "seen": 56,
   "total": 59
  },
+ "Setup-MoviesTV.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-News.exe": {
   "carry": 0,
   "seen": 35,
   "total": 35
+ },
+ "Setup-News.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Notepad-Win11.exe": {
   "carry": 5,
   "seen": 85,
   "total": 90
  },
+ "Setup-Notepad-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-OfficeHub.exe": {
   "carry": 4,
   "seen": 44,
   "total": 48
+ },
+ "Setup-OfficeHub.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-OneNote.exe": {
   "carry": 5,
   "seen": 43,
   "total": 48
  },
+ "Setup-OneNote.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Paint-Win11.exe": {
   "carry": 5,
   "seen": 43,
   "total": 48
+ },
+ "Setup-Paint-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Paint3D-Original.exe": {
   "carry": 0,
   "seen": 10,
   "total": 10
  },
+ "Setup-Paint3D-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Paint3D.exe": {
   "carry": 13,
   "seen": 43,
   "total": 56
+ },
+ "Setup-Paint3D.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-PCManager-Hebrew.exe": {
   "carry": 27,
@@ -284,20 +529,50 @@
   "seen": 47,
   "total": 53
  },
+ "Setup-PCManager.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-People.exe": {
   "carry": 1,
   "seen": 35,
   "total": 36
+ },
+ "Setup-People.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-PhoneLink-Win10.exe": {
   "carry": 0,
   "seen": 17,
   "total": 17
  },
+ "Setup-PhoneLink-Win10.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-PhoneLink-Win11.exe": {
   "carry": 1,
   "seen": 29,
   "total": 30
+ },
+ "Setup-PhoneLink-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Photos-Win10.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Photos-Win11.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Photos.exe": {
   "carry": 4,
@@ -309,90 +584,195 @@
   "seen": 10,
   "total": 16
  },
+ "Setup-PowerBI-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-PowerBI.exe": {
   "carry": 1,
   "seen": 39,
   "total": 40
+ },
+ "Setup-PowerBI.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-PowerShell.exe": {
   "carry": 2,
   "seen": 36,
   "total": 38
  },
+ "Setup-PowerShell.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Print3D-Original.exe": {
   "carry": 6,
   "seen": 9,
   "total": 15
+ },
+ "Setup-Print3D-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Print3D.exe": {
   "carry": 4,
   "seen": 39,
   "total": 43
  },
+ "Setup-Print3D.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-QuickAssist.exe": {
   "carry": 0,
   "seen": 28,
   "total": 28
+ },
+ "Setup-QuickAssist.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-RawExtension-Win10.exe": {
   "carry": 2,
   "seen": 24,
   "total": 26
  },
+ "Setup-RawExtension-Win10.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-RawExtension-Win11.exe": {
   "carry": 4,
   "seen": 51,
   "total": 55
+ },
+ "Setup-RawExtension-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-RemoteDesktop.exe": {
   "carry": 1,
   "seen": 32,
   "total": 33
  },
+ "Setup-RemoteDesktop.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-SnippingTool-Win10.exe": {
   "carry": 3,
   "seen": 30,
   "total": 33
+ },
+ "Setup-SnippingTool-Win10.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-SnippingTool-Win11.exe": {
   "carry": 0,
   "seen": 54,
   "total": 54
  },
+ "Setup-SnippingTool-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Solitaire.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-SoundRecorder-Win10.exe": {
   "carry": 2,
   "seen": 21,
   "total": 23
+ },
+ "Setup-SoundRecorder-Win10.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-SoundRecorder-Win11.exe": {
   "carry": 1,
   "seen": 39,
   "total": 40
  },
+ "Setup-SoundRecorder-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-StickyNotes.exe": {
   "carry": 7,
   "seen": 55,
   "total": 62
+ },
+ "Setup-StickyNotes.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Store.exe": {
   "carry": 0,
   "seen": 54,
   "total": 54
  },
+ "Setup-Store.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-StorePurchase.exe": {
   "carry": 1,
   "seen": 33,
   "total": 34
+ },
+ "Setup-StorePurchase.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Sudoku-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-Sudoku.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Sway-Original.exe": {
   "carry": 6,
   "seen": 10,
   "total": 16
  },
+ "Setup-Sway-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Sway.exe": {
   "carry": 1,
   "seen": 38,
   "total": 39
+ },
+ "Setup-Sway.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Sysinternals.exe": {
   "carry": 4,
@@ -404,10 +784,20 @@
   "seen": 43,
   "total": 46
  },
+ "Setup-Terminal.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-TerminalPreview.exe": {
   "carry": 4,
   "seen": 36,
   "total": 40
+ },
+ "Setup-TerminalPreview.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
@@ -431,8 +821,13 @@
  },
  "Setup-ToDo.exe": {
   "carry": 1,
-  "seen": 67,
-  "total": 68
+  "seen": 68,
+  "total": 69
+ },
+ "Setup-ToDo.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Translate.exe": {
   "carry": 5,
@@ -444,25 +839,60 @@
   "seen": 16,
   "total": 22
  },
+ "Setup-Translator-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Translator.exe": {
   "carry": 9,
   "seen": 49,
   "total": 58
+ },
+ "Setup-Translator.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-TreasureHunt-Original.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-TreasureHunt.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-VP9Extension.exe": {
   "carry": 5,
   "seen": 53,
   "total": 58
  },
+ "Setup-VP9Extension.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Weather.exe": {
   "carry": 1,
   "seen": 49,
   "total": 50
  },
+ "Setup-Weather.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-WebpExtension.exe": {
   "carry": 6,
   "seen": 58,
   "total": 64
+ },
+ "Setup-WebpExtension.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-Whiteboard.exe": {
   "carry": 1,
@@ -473,6 +903,11 @@
   "carry": 4,
   "seen": 37,
   "total": 41
+ },
+ "Setup-Widgets-Win11.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "Setup-WinDbg.exe": {
   "carry": 1,
@@ -489,10 +924,50 @@
   "seen": 33,
   "total": 35
  },
+ "Setup-WSL.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-XboxApp.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-XboxGameBar.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-XboxGameOverlay.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-XboxIdentity.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-XboxSpeech.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "Setup-XboxTCUI.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "SilentInstall.exe": {
   "carry": 0,
   "seen": 34,
   "total": 34
+ },
+ "SilentInstall.exe.uploading": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "StoreShell.exe": {
   "carry": 0,
@@ -586,8 +1061,8 @@
  },
  "WINAPPS-W10-CORE.iso": {
   "carry": 10,
-  "seen": 16,
-  "total": 26
+  "seen": 20,
+  "total": 30
  },
  "WINAPPS-W11-CORE.iso": {
   "carry": 33,
@@ -596,8 +1071,8 @@
  },
  "WolfSheepCabbage.html": {
   "carry": 12,
-  "seen": 33,
-  "total": 45
+  "seen": 34,
+  "total": 46
  },
  "#87b32f25445b2575": {
   "carry": 0,
@@ -661,8 +1136,8 @@
  },
  "#d198ccdc97a3bad3": {
   "carry": 0,
-  "seen": 9,
-  "total": 9
+  "seen": 10,
+  "total": 10
  },
  "#049cc765963c3c17": {
   "carry": 0,
