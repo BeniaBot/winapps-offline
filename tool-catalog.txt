@@ -1,9 +1,9 @@
 app	Notepad	פנקס רשימות	Microsoft.WindowsNotepad_8wekyb3d8bbwe	Microsoft.WindowsNotepad	0	עורך טקסט פשוט
-flavor	Notepad	w11	Microsoft.WindowsNotepad_11.2607.14.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2607.14.0	22000	19.2
-dep	Notepad	w11	x64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+flavor	Notepad	w11	Microsoft.WindowsNotepad_11.2609.11.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2609.11.0	22000	18.9
+dep	Notepad	w11	x64	Microsoft.WindowsAppRuntime.2	2.3.1.0
 dep	Notepad	w11	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Notepad	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	Notepad	w11	arm64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+dep	Notepad	w11	arm64	Microsoft.WindowsAppRuntime.2	2.3.1.0
 dep	Notepad	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Notepad	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 app	Calculator	מחשבון	Microsoft.WindowsCalculator_8wekyb3d8bbwe	Microsoft.WindowsCalculator	0	מחשבון רגיל, מדעי והמרות יחידות
@@ -40,11 +40,11 @@ dep	Calculator	w11	arm64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
 dep	Calculator	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Calculator	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 app	Paint	צייר	Microsoft.Paint_8wekyb3d8bbwe	Microsoft.Paint	0	עורך תמונות בסיסי
-flavor	Paint	w11	Microsoft.Paint_11.2605.81.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2605.81.0	22000	722.3
-dep	Paint	w11	x64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+flavor	Paint	w11	Microsoft.Paint_11.2609.441.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2609.441.0	22000	736.6
+dep	Paint	w11	x64	Microsoft.WindowsAppRuntime.2	2.3.1.0
 dep	Paint	w11	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Paint	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	Paint	w11	arm64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+dep	Paint	w11	arm64	Microsoft.WindowsAppRuntime.2	2.3.1.0
 dep	Paint	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Paint	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 app	SnippingTool	כלי החיתוך	Microsoft.ScreenSketch_8wekyb3d8bbwe	Microsoft.ScreenSketch	0	צילום מסך וחיתוך
@@ -55,28 +55,28 @@ dep	SnippingTool	w10	x86	Microsoft.UI.Xaml.2.4	2.42005.18002.0
 dep	SnippingTool	w10	x86	Microsoft.VCLibs.140.00	14.0.30035.0
 dep	SnippingTool	w10	arm64	Microsoft.UI.Xaml.2.4	2.42005.18002.0
 dep	SnippingTool	w10	arm64	Microsoft.VCLibs.140.00	14.0.30035.0
-flavor	SnippingTool	w11	Microsoft.ScreenSketch_2022.2605.37.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2605.37.0	22000	822.5
+flavor	SnippingTool	w11	Microsoft.ScreenSketch_2022.2610.23.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2610.23.0	22000	822
 dep	SnippingTool	w11	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	SnippingTool	w11	x64	Microsoft.UI.Xaml.2.8	8.2501.31001.0
-dep	SnippingTool	w11	x64	Microsoft.WindowsAppRuntime.1.8	8000.675.1142.0
+dep	SnippingTool	w11	x64	Microsoft.WindowsAppRuntime.2	2.2.0.0
 dep	SnippingTool	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	SnippingTool	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	SnippingTool	w11	arm64	Microsoft.UI.Xaml.2.8	8.2501.31001.0
-dep	SnippingTool	w11	arm64	Microsoft.WindowsAppRuntime.1.8	8000.675.1142.0
+dep	SnippingTool	w11	arm64	Microsoft.WindowsAppRuntime.2	2.2.0.0
 dep	SnippingTool	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 app	Photos	תמונות	Microsoft.Windows.Photos_8wekyb3d8bbwe	Microsoft.Windows.Photos	0	צפייה בתמונות ועריכה קלה
-flavor	Photos	w10	Microsoft.Windows.Photos_2026.11060.2004.0_neutral_~_8wekyb3d8bbwe.msixbundle	2026.11060.2004.0	19044	1115.5
-dep	Photos	w10	x64	Microsoft.WindowsAppRuntime.2	2.0.1.0
+flavor	Photos	w10	Microsoft.Windows.Photos_2026.11090.22001.0_neutral_~_8wekyb3d8bbwe.msixbundle	2026.11090.22001.0	19044	1117.7
+dep	Photos	w10	x64	Microsoft.WindowsAppRuntime.2	2.1.3.0
 dep	Photos	w10	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Photos	w10	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	Photos	w10	arm64	Microsoft.WindowsAppRuntime.2	2.0.1.0
+dep	Photos	w10	arm64	Microsoft.WindowsAppRuntime.2	2.1.3.0
 dep	Photos	w10	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Photos	w10	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-flavor	Photos	w11	Microsoft.Windows.Photos_2026.11060.2004.0_neutral_~_8wekyb3d8bbwe.msixbundle	2026.11060.2004.0	19044	1115.5
-dep	Photos	w11	x64	Microsoft.WindowsAppRuntime.2	2.0.1.0
+flavor	Photos	w11	Microsoft.Windows.Photos_2608.1401.21.0_neutral_~_8wekyb3d8bbwe.msixbundle	2608.1401.21.0	22000	871.7
+dep	Photos	w11	x64	Microsoft.WindowsAppRuntime.2	2.3.1.0
 dep	Photos	w11	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Photos	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	Photos	w11	arm64	Microsoft.WindowsAppRuntime.2	2.0.1.0
+dep	Photos	w11	arm64	Microsoft.WindowsAppRuntime.2	2.3.1.0
 dep	Photos	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Photos	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 app	SoundRecorder	רשמקול	Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe	Microsoft.WindowsSoundRecorder	0	הקלטת קול
@@ -87,7 +87,7 @@ dep	SoundRecorder	w10	x86	Microsoft.UI.Xaml.2.3	2.32002.13001.0
 dep	SoundRecorder	w10	x86	Microsoft.VCLibs.140.00	14.0.29231.0
 dep	SoundRecorder	w10	arm64	Microsoft.UI.Xaml.2.3	2.32002.13001.0
 dep	SoundRecorder	w10	arm64	Microsoft.VCLibs.140.00	14.0.29231.0
-flavor	SoundRecorder	w11	Microsoft.WindowsSoundRecorder_2021.2607.1.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2607.1.0	22000	10
+flavor	SoundRecorder	w11	Microsoft.WindowsSoundRecorder_2021.2610.2.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2610.2.0	22000	10
 dep	SoundRecorder	w11	x64	Microsoft.UI.Xaml.2.8	8.2212.15002.0
 dep	SoundRecorder	w11	x64	Microsoft.NET.Native.Framework.2.2	2.2.29512.0
 dep	SoundRecorder	w11	x64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
@@ -99,7 +99,7 @@ dep	SoundRecorder	w11	arm64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
 dep	SoundRecorder	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	SoundRecorder	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 app	Camera	מצלמה	Microsoft.WindowsCamera_8wekyb3d8bbwe	Microsoft.WindowsCamera	0	צילום ממצלמת המחשב
-flavor	Camera	w10	Microsoft.WindowsCamera_2022.2607.1.0_neutral_~_8wekyb3d8bbwe.msixbundle	2026.2607.1.0	19041	24.3
+flavor	Camera	w10	Microsoft.WindowsCamera_2022.2610.4.0_neutral_~_8wekyb3d8bbwe.msixbundle	2026.2610.4.0	19041	24.5
 dep	Camera	w10	x64	Microsoft.UI.Xaml.2.8	8.2208.12001.0
 dep	Camera	w10	x64	Microsoft.NET.Native.Framework.2.2	2.2.29512.0
 dep	Camera	w10	x64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
@@ -112,7 +112,7 @@ dep	Camera	w10	arm64	Microsoft.UI.Xaml.2.8	8.2208.12001.0
 dep	Camera	w10	arm64	Microsoft.NET.Native.Framework.2.2	2.2.29512.0
 dep	Camera	w10	arm64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
 dep	Camera	w10	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
-flavor	Camera	w11	Microsoft.WindowsCamera_2022.2607.1.0_neutral_~_8wekyb3d8bbwe.msixbundle	2026.2607.1.0	19041	24.3
+flavor	Camera	w11	Microsoft.WindowsCamera_2022.2610.4.0_neutral_~_8wekyb3d8bbwe.msixbundle	2026.2610.4.0	19041	24.5
 dep	Camera	w11	x64	Microsoft.UI.Xaml.2.8	8.2208.12001.0
 dep	Camera	w11	x64	Microsoft.NET.Native.Framework.2.2	2.2.29512.0
 dep	Camera	w11	x64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
@@ -126,7 +126,7 @@ dep	Camera	w11	arm64	Microsoft.NET.Native.Framework.2.2	2.2.29512.0
 dep	Camera	w11	arm64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
 dep	Camera	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 app	Clock	שעון והתראות	Microsoft.WindowsAlarms_8wekyb3d8bbwe	Microsoft.WindowsAlarms	0	שעון, טיימר, סטופר והתראות
-flavor	Clock	w10	Microsoft.WindowsAlarms_2021.2607.6.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2607.6.0	18362	31.6
+flavor	Clock	w10	Microsoft.WindowsAlarms_2021.2610.8.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2610.8.0	18362	31.6
 dep	Clock	w10	x64	Microsoft.UI.Xaml.2.8	8.2501.31001.0
 dep	Clock	w10	x64	Microsoft.NET.Native.Framework.2.2	2.2.29512.0
 dep	Clock	w10	x64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
@@ -145,7 +145,7 @@ dep	Clock	w10	arm64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
 dep	Clock	w10	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Clock	w10	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	Clock	w10	arm64	Microsoft.WindowsAppRuntime.1.8	8000.806.2252.0
-flavor	Clock	w11	Microsoft.WindowsAlarms_2021.2607.6.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2607.6.0	18362	31.6
+flavor	Clock	w11	Microsoft.WindowsAlarms_2021.2610.8.0_neutral_~_8wekyb3d8bbwe.msixbundle	11.2610.8.0	18362	31.6
 dep	Clock	w11	x64	Microsoft.UI.Xaml.2.8	8.2501.31001.0
 dep	Clock	w11	x64	Microsoft.NET.Native.Framework.2.2	2.2.29512.0
 dep	Clock	w11	x64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
@@ -186,40 +186,46 @@ dep	StickyNotes	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	StickyNotes	w11	arm64	Microsoft.NET.Native.Framework.2.2	2.2.27912.0
 dep	StickyNotes	w11	arm64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
 app	Terminal	Windows Terminal	Microsoft.WindowsTerminal_8wekyb3d8bbwe	Microsoft.WindowsTerminal	0	מסוף מודרני לשורת הפקודה
-flavor	Terminal	w10	Microsoft.WindowsTerminal_3001.24.11911.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.24.11911.0	19041	21.3
+flavor	Terminal	w10	Microsoft.WindowsTerminal_3001.25.3131.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.25.3131.0	19041	22.7
 dep	Terminal	w10	x64	Microsoft.UI.Xaml.2.8	8.2305.5001.0
 dep	Terminal	w10	x86	Microsoft.UI.Xaml.2.8	8.2305.5001.0
 dep	Terminal	w10	arm64	Microsoft.UI.Xaml.2.8	8.2305.5001.0
-flavor	Terminal	w11	Microsoft.WindowsTerminal_3001.24.11911.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.24.11911.0	19041	21.3
+flavor	Terminal	w11	Microsoft.WindowsTerminal_3001.25.3131.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.25.3131.0	19041	22.7
 dep	Terminal	w11	x64	Microsoft.UI.Xaml.2.8	8.2305.5001.0
 dep	Terminal	w11	x86	Microsoft.UI.Xaml.2.8	8.2305.5001.0
 dep	Terminal	w11	arm64	Microsoft.UI.Xaml.2.8	8.2305.5001.0
 app	MediaPlayer	נגן מדיה	Microsoft.ZuneMusic_8wekyb3d8bbwe	Microsoft.ZuneMusic	0	נגינת מוזיקה ווידאו
-flavor	MediaPlayer	w10	Microsoft.ZuneMusic_2019.22031.10096.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.22031.10096.0	18362	39.5
+flavor	MediaPlayer	w10	Microsoft.ZuneMusic_2019.22031.10091.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.22031.10091.0	18362	39.5
 dep	MediaPlayer	w10	x86	Microsoft.VCLibs.140.00	14.0.0.0
 dep	MediaPlayer	w10	x86	Microsoft.UI.Xaml.2.4	2.42005.18002.0
 dep	MediaPlayer	w10	x64	Microsoft.VCLibs.140.00	14.0.0.0
 dep	MediaPlayer	w10	x64	Microsoft.UI.Xaml.2.4	2.42005.18002.0
-flavor	MediaPlayer	w11	Microsoft.ZuneMusic_2019.22031.10096.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.22031.10096.0	18362	39.5
+flavor	MediaPlayer	w11	Microsoft.ZuneMusic_2019.22031.10091.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.22031.10091.0	18362	39.5
 dep	MediaPlayer	w11	x86	Microsoft.VCLibs.140.00	14.0.0.0
 dep	MediaPlayer	w11	x86	Microsoft.UI.Xaml.2.4	2.42005.18002.0
 dep	MediaPlayer	w11	x64	Microsoft.VCLibs.140.00	14.0.0.0
 dep	MediaPlayer	w11	x64	Microsoft.UI.Xaml.2.4	2.42005.18002.0
 app	MoviesTV	סרטים וטלוויזיה	Microsoft.ZuneVideo_8wekyb3d8bbwe	Microsoft.ZuneVideo	0	נגן וידאו
-flavor	MoviesTV	w10	Microsoft.ZuneVideo_2019.26061.10056.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.26061.10056.0	19042	39.7
+flavor	MoviesTV	w10	Microsoft.ZuneVideo_2019.26061.10051.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.26061.10051.0	19042	39.7
 dep	MoviesTV	w10	x64	Microsoft.VCLibs.140.00	14.0.0.0
 dep	MoviesTV	w10	x64	Microsoft.UI.Xaml.2.8	8.0.0.0
+dep	MoviesTV	w10	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.30704.0
 dep	MoviesTV	w10	x86	Microsoft.VCLibs.140.00	14.0.0.0
 dep	MoviesTV	w10	x86	Microsoft.UI.Xaml.2.8	8.0.0.0
+dep	MoviesTV	w10	x86	Microsoft.VCLibs.140.00.UWPDesktop	14.0.30704.0
 dep	MoviesTV	w10	arm64	Microsoft.VCLibs.140.00	14.0.0.0
 dep	MoviesTV	w10	arm64	Microsoft.UI.Xaml.2.8	8.0.0.0
-flavor	MoviesTV	w11	Microsoft.ZuneVideo_2019.26061.10056.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.26061.10056.0	19042	39.7
+dep	MoviesTV	w10	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.30704.0
+flavor	MoviesTV	w11	Microsoft.ZuneVideo_2019.26061.10051.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.26061.10051.0	19042	39.7
 dep	MoviesTV	w11	x64	Microsoft.VCLibs.140.00	14.0.0.0
 dep	MoviesTV	w11	x64	Microsoft.UI.Xaml.2.8	8.0.0.0
+dep	MoviesTV	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.30704.0
 dep	MoviesTV	w11	x86	Microsoft.VCLibs.140.00	14.0.0.0
 dep	MoviesTV	w11	x86	Microsoft.UI.Xaml.2.8	8.0.0.0
+dep	MoviesTV	w11	x86	Microsoft.VCLibs.140.00.UWPDesktop	14.0.30704.0
 dep	MoviesTV	w11	arm64	Microsoft.VCLibs.140.00	14.0.0.0
 dep	MoviesTV	w11	arm64	Microsoft.UI.Xaml.2.8	8.0.0.0
+dep	MoviesTV	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.30704.0
 app	Paint3D	Paint 3D	Microsoft.MSPaint_8wekyb3d8bbwe	Microsoft.MSPaint	0	עריכה תלת-ממדית (המוצר הופסק אך עובד)
 flavor	Paint3D	w10	Microsoft.MSPaint_2024.2410.13017.0_neutral_~_8wekyb3d8bbwe.appxbundle	6.2410.13017.0	16299	64.4
 dep	Paint3D	w10	x86	Microsoft.UI.Xaml.2.0	2.1810.18003.0
@@ -285,7 +291,7 @@ dep	RemoteDesktop	w11	x86	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	RemoteDesktop	w11	arm64	Microsoft.NET.Native.Framework.2.2	2.2.27912.0
 dep	RemoteDesktop	w11	arm64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
 dep	RemoteDesktop	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
-app	Maps	מפות	Microsoft.WindowsMaps_8wekyb3d8bbwe	Microsoft.WindowsMaps	0	מפות של Windows עם מפת ישראל מוטמעת מראש — עובדת לגמרי בלי אינטרנט
+app	Maps	מפות	Microsoft.WindowsMaps_8wekyb3d8bbwe	Microsoft.WindowsMaps	0	מפות של Windows, החבילה המקורית של מיקרוסופט, עם מפת ישראל בתוך המתקין
 flavor	Maps	w10	Microsoft.WindowsMaps_2021.2104.2.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.2104.2.0	17134	42.6
 dep	Maps	w10	x64	Microsoft.UI.Xaml.2.3	2.32002.13001.0
 dep	Maps	w10	x64	Microsoft.NET.Native.Framework.2.2	2.2.27912.0
@@ -386,7 +392,7 @@ dep	GetHelp	w10	x86	Microsoft.WindowsAppRuntime.1.7	7000.425.634.0
 dep	GetHelp	w10	x86	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	GetHelp	w10	arm64	Microsoft.WindowsAppRuntime.1.7	7000.425.634.0
 dep	GetHelp	w10	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-flavor	GetHelp	w11	Microsoft.GetHelp_10.2409.42162.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.2409.42162.0	22000	296.1
+flavor	GetHelp	w11	Microsoft.GetHelp_10.2409.42652.0_neutral_~_8wekyb3d8bbwe.appxbundle	10.2409.42652.0	22000	295.9
 dep	GetHelp	w11	x64	Microsoft.WindowsAppRuntime.1.7	7000.425.634.0
 dep	GetHelp	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	GetHelp	w11	x86	Microsoft.WindowsAppRuntime.1.7	7000.425.634.0
@@ -427,7 +433,7 @@ dep	FeedbackHub	w11	arm64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
 dep	FeedbackHub	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	FeedbackHub	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 app	ToDo	To Do	Microsoft.Todos_8wekyb3d8bbwe	Microsoft.Todos	0	רשימות משימות
-flavor	ToDo	w10	Microsoft.Todos_2.176.7601.0_neutral_~_8wekyb3d8bbwe.msixbundle	2.176.7601.0	17763	86.8
+flavor	ToDo	w10	Microsoft.Todos_2.182.9283.0_neutral_~_8wekyb3d8bbwe.msixbundle	2.182.9283.0	17763	86.8
 dep	ToDo	w10	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	ToDo	w10	x64	Microsoft.UI.Xaml.2.8	8.2306.22001.0
 dep	ToDo	w10	x64	Microsoft.NET.Native.Framework.2.2	2.2.27912.0
@@ -443,7 +449,7 @@ dep	ToDo	w10	arm64	Microsoft.UI.Xaml.2.8	8.2306.22001.0
 dep	ToDo	w10	arm64	Microsoft.NET.Native.Framework.2.2	2.2.27912.0
 dep	ToDo	w10	arm64	Microsoft.NET.Native.Runtime.2.2	2.2.27328.0
 dep	ToDo	w10	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-flavor	ToDo	w11	Microsoft.Todos_2.176.7601.0_neutral_~_8wekyb3d8bbwe.msixbundle	2.176.7601.0	17763	86.8
+flavor	ToDo	w11	Microsoft.Todos_2.182.9283.0_neutral_~_8wekyb3d8bbwe.msixbundle	2.182.9283.0	17763	86.8
 dep	ToDo	w11	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	ToDo	w11	x64	Microsoft.UI.Xaml.2.8	8.2306.22001.0
 dep	ToDo	w11	x64	Microsoft.NET.Native.Framework.2.2	2.2.27912.0
@@ -503,29 +509,29 @@ flavor	OneNote	w11	Microsoft.Office.OneNote_16001.14326.22594.0_neutral_~_8wekyb
 dep	OneNote	w11	x86	Microsoft.VCLibs.140.00	14.0.27810.0
 dep	OneNote	w11	x64	Microsoft.VCLibs.140.00	14.0.27810.0
 app	OfficeHub	Office	Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe	Microsoft.MicrosoftOfficeHub	1	מסך הבית של Microsoft 365
-flavor	OfficeHub	w10	Microsoft.MicrosoftOfficeHub_2026.824.1736.0_neutral_~_8wekyb3d8bbwe.msixbundle	19.2608.54041.0	18362	284.9
-flavor	OfficeHub	w11	Microsoft.MicrosoftOfficeHub_2026.824.1736.0_neutral_~_8wekyb3d8bbwe.msixbundle	19.2608.54041.0	18362	284.9
+flavor	OfficeHub	w10	Microsoft.MicrosoftOfficeHub_2026.1122.1454.0_neutral_~_8wekyb3d8bbwe.msixbundle	19.2611.52011.0	18362	282
+flavor	OfficeHub	w11	Microsoft.MicrosoftOfficeHub_2026.1122.1454.0_neutral_~_8wekyb3d8bbwe.msixbundle	19.2611.52011.0	18362	282
 app	Clipchamp	Clipchamp	Clipchamp.Clipchamp_yxz26nhyzhsrt	Clipchamp.Clipchamp	1	עריכת וידאו
-flavor	Clipchamp	w10	Clipchamp.Clipchamp_4.5.10920.0_neutral_~_yxz26nhyzhsrt.msixbundle	4.5.10920.0	18362	60.1
+flavor	Clipchamp	w10	Clipchamp.Clipchamp_4.7.10220.0_neutral_~_yxz26nhyzhsrt.msixbundle	4.7.10220.0	18362	56.5
 dep	Clipchamp	w10	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	Clipchamp	w10	x64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+dep	Clipchamp	w10	x64	Microsoft.WindowsAppRuntime.2	2.3.1.0
 dep	Clipchamp	w10	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Clipchamp	w10	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	Clipchamp	w10	arm64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+dep	Clipchamp	w10	arm64	Microsoft.WindowsAppRuntime.2	2.3.1.0
 dep	Clipchamp	w10	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
-flavor	Clipchamp	w11	Clipchamp.Clipchamp_4.5.10920.0_neutral_~_yxz26nhyzhsrt.msixbundle	4.5.10920.0	18362	60.1
+flavor	Clipchamp	w11	Clipchamp.Clipchamp_4.7.10220.0_neutral_~_yxz26nhyzhsrt.msixbundle	4.7.10220.0	18362	56.5
 dep	Clipchamp	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	Clipchamp	w11	x64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+dep	Clipchamp	w11	x64	Microsoft.WindowsAppRuntime.2	2.3.1.0
 dep	Clipchamp	w11	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Clipchamp	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	Clipchamp	w11	arm64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+dep	Clipchamp	w11	arm64	Microsoft.WindowsAppRuntime.2	2.3.1.0
 dep	Clipchamp	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 app	QuickAssist	סיוע מהיר	MicrosoftCorporationII.QuickAssist_8wekyb3d8bbwe	MicrosoftCorporationII.QuickAssist	1	שליטה מרחוק לקבלת עזרה
-flavor	QuickAssist	w10	MicrosoftCorporationII.QuickAssist_2.0.57.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.0.57.0	19041	3.9
+flavor	QuickAssist	w10	MicrosoftCorporationII.QuickAssist_2.0.69.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.0.69.0	19041	4.8
 dep	QuickAssist	w10	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	QuickAssist	w10	x86	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	QuickAssist	w10	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-flavor	QuickAssist	w11	MicrosoftCorporationII.QuickAssist_2.0.57.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.0.57.0	19041	3.9
+flavor	QuickAssist	w11	MicrosoftCorporationII.QuickAssist_2.0.69.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.0.69.0	19041	4.8
 dep	QuickAssist	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	QuickAssist	w11	x86	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	QuickAssist	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
@@ -539,20 +545,20 @@ dep	PhoneLink	w10	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.29231.0
 dep	PhoneLink	w10	x64	Microsoft.VCLibs.140.00	14.0.29231.0
 dep	PhoneLink	w10	x64	Microsoft.NET.Native.Framework.2.2	2.2.29512.0
 dep	PhoneLink	w10	x64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
-flavor	PhoneLink	w11	Microsoft.YourPhone_1.26071.164.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.26071.164.0	22631	311.6
-dep	PhoneLink	w11	x64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+flavor	PhoneLink	w11	Microsoft.YourPhone_1.26102.185.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.26102.185.0	22631	162.1
+dep	PhoneLink	w11	x64	Microsoft.WindowsAppRuntime.2	2.4.0.0
 dep	PhoneLink	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	PhoneLink	w11	arm64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+dep	PhoneLink	w11	arm64	Microsoft.WindowsAppRuntime.2	2.4.0.0
 dep	PhoneLink	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 app	Store	חנות Microsoft	Microsoft.WindowsStore_8wekyb3d8bbwe	Microsoft.WindowsStore	1	חנות האפליקציות עצמה
-flavor	Store	w10	Microsoft.WindowsStore_22607.1401.7.0_neutral_~_8wekyb3d8bbwe.msixbundle	22607.1401.7.0	18362	125.5
+flavor	Store	w10	Microsoft.WindowsStore_22611.1401.8.0_neutral_~_8wekyb3d8bbwe.msixbundle	22611.1401.8.0	18362	108.5
 dep	Store	w10	x64	Microsoft.UI.Xaml.2.8	8.2501.31001.0
 dep	Store	w10	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Store	w10	x86	Microsoft.UI.Xaml.2.8	8.2501.31001.0
 dep	Store	w10	x86	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Store	w10	arm64	Microsoft.UI.Xaml.2.8	8.2501.31001.0
 dep	Store	w10	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
-flavor	Store	w11	Microsoft.WindowsStore_22607.1401.7.0_neutral_~_8wekyb3d8bbwe.msixbundle	22607.1401.7.0	18362	125.5
+flavor	Store	w11	Microsoft.WindowsStore_22611.1401.8.0_neutral_~_8wekyb3d8bbwe.msixbundle	22611.1401.8.0	18362	108.5
 dep	Store	w11	x64	Microsoft.UI.Xaml.2.8	8.2501.31001.0
 dep	Store	w11	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	Store	w11	x86	Microsoft.UI.Xaml.2.8	8.2501.31001.0
@@ -595,14 +601,14 @@ dep	Family	w11	arm64	Microsoft.WindowsAppRuntime.1.1	1003.565.600.0
 dep	Family	w11	arm64	Microsoft.VCLibs.140.00	14.0.30704.0
 dep	Family	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.30704.0
 app	BingSearch	חיפוש Bing	Microsoft.BingSearch_8wekyb3d8bbwe	Microsoft.BingSearch	1	חיפוש Bing בשורת המשימות
-flavor	BingSearch	w10	Microsoft.BingSearch_2022.1.40.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.1.40.0	17763	1.2
-dep	BingSearch	w10	x64	Microsoft.VCLibs.140.00	14.0.27323.0
-dep	BingSearch	w10	arm64	Microsoft.VCLibs.140.00	14.0.27323.0
-flavor	BingSearch	w11	Microsoft.BingSearch_2022.1.40.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.1.40.0	17763	1.2
-dep	BingSearch	w11	x64	Microsoft.VCLibs.140.00	14.0.27323.0
-dep	BingSearch	w11	arm64	Microsoft.VCLibs.140.00	14.0.27323.0
+flavor	BingSearch	w10	Microsoft.BingSearch_2022.2.162.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.2.162.0	17763	13.2
+dep	BingSearch	w10	x64	Microsoft.WindowsAppRuntime.1.8	8000.642.119.0
+dep	BingSearch	w10	arm64	Microsoft.WindowsAppRuntime.1.8	8000.642.119.0
+flavor	BingSearch	w11	Microsoft.BingSearch_2022.2.177.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.2.177.0	26100	18.8
+dep	BingSearch	w11	x64	Microsoft.WindowsAppRuntime.1.8	8000.642.119.0
+dep	BingSearch	w11	arm64	Microsoft.WindowsAppRuntime.1.8	8000.642.119.0
 app	Widgets	ווידג'טים	MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy	MicrosoftWindows.Client.WebExperience	1	לוח הווידג'טים
-flavor	Widgets	w11	MicrosoftWindows.Client.WebExperience_526.21100.40.0_neutral_~_cw5n1h2txyewy.appxbundle	526.21100.40.0	22000	89.1
+flavor	Widgets	w11	MicrosoftWindows.Client.WebExperience_526.28801.60.0_neutral_~_cw5n1h2txyewy.appxbundle	526.28801.60.0	22000	89.8
 dep	Widgets	w11	x64	Microsoft.VCLibs.140.00	14.0.26706.0
 dep	Widgets	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.0.0
 dep	Widgets	w11	x64	Microsoft.WindowsAppRuntime.2	2.0.1.0
@@ -610,28 +616,28 @@ dep	Widgets	w11	arm64	Microsoft.VCLibs.140.00	14.0.26706.0
 dep	Widgets	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.0.0
 dep	Widgets	w11	arm64	Microsoft.WindowsAppRuntime.2	2.0.1.0
 app	HEIFExtension	הרחבת HEIF (תמונות iPhone)	Microsoft.HEIFImageExtension_8wekyb3d8bbwe	Microsoft.HEIFImageExtension	0	פותח תמונות HEIC של אייפון
-flavor	HEIFExtension	w10	Microsoft.HEIFImageExtension_1.2.48.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.48.0	17763	19.7
-flavor	HEIFExtension	w11	Microsoft.HEIFImageExtension_1.2.48.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.48.0	17763	19.7
+flavor	HEIFExtension	w10	Microsoft.HEIFImageExtension_1.2.70.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.70.0	17763	21.2
+flavor	HEIFExtension	w11	Microsoft.HEIFImageExtension_1.2.70.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.70.0	17763	21.2
 app	WebpExtension	הרחבת WebP	Microsoft.WebpImageExtension_8wekyb3d8bbwe	Microsoft.WebpImageExtension	0	פותח תמונות WebP
-flavor	WebpExtension	w10	Microsoft.WebpImageExtension_1.2.31.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.31.0	17763	1.5
-flavor	WebpExtension	w11	Microsoft.WebpImageExtension_1.2.31.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.31.0	17763	1.5
+flavor	WebpExtension	w10	Microsoft.WebpImageExtension_1.2.47.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.47.0	17763	1.6
+flavor	WebpExtension	w11	Microsoft.WebpImageExtension_1.2.47.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.47.0	17763	1.6
 app	RawExtension	הרחבת RAW (מצלמות)	Microsoft.RawImageExtension_8wekyb3d8bbwe	Microsoft.RawImageExtension	0	פותח קבצי RAW ממצלמות
-flavor	RawExtension	w10	Microsoft.RawImageExtension_2.4.24.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.4.24.0	18362	2.7
+flavor	RawExtension	w10	Microsoft.RawImageExtension_2.4.50.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.4.50.0	18362	2.7
 dep	RawExtension	w10	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	RawExtension	w10	x86	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	RawExtension	w10	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
-flavor	RawExtension	w11	Microsoft.RawImageExtension_2.5.24.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.5.24.0	22621	3.3
+flavor	RawExtension	w11	Microsoft.RawImageExtension_2.5.49.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.5.49.0	22621	3.4
 app	VP9Extension	הרחבת וידאו VP9	Microsoft.VP9VideoExtensions_8wekyb3d8bbwe	Microsoft.VP9VideoExtensions	0	מנגן וידאו VP9
-flavor	VP9Extension	w10	Microsoft.VP9VideoExtensions_1.2.20.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.20.0	17763	7.4
-flavor	VP9Extension	w11	Microsoft.VP9VideoExtensions_1.2.20.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.20.0	17763	7.4
+flavor	VP9Extension	w10	Microsoft.VP9VideoExtensions_1.2.48.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.48.0	17763	7.5
+flavor	VP9Extension	w11	Microsoft.VP9VideoExtensions_1.2.48.0_neutral_~_8wekyb3d8bbwe.appxbundle	1.2.48.0	17763	7.5
 app	AV1Extension	הרחבת וידאו AV1	Microsoft.AV1VideoExtension_8wekyb3d8bbwe	Microsoft.AV1VideoExtension	0	מנגן וידאו AV1
-flavor	AV1Extension	w10	Microsoft.AV1VideoExtension_2.0.30.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.0.30.0	17763	5.3
-flavor	AV1Extension	w11	Microsoft.AV1VideoExtension_2.0.30.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.0.30.0	17763	5.3
+flavor	AV1Extension	w10	Microsoft.AV1VideoExtension_2.0.35.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.0.35.0	17763	5.4
+flavor	AV1Extension	w11	Microsoft.AV1VideoExtension_2.0.35.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.0.35.0	17763	5.4
 app	HEVCExtension	הרחבת HEVC מיצרן	Microsoft.HEVCVideoExtension_8wekyb3d8bbwe	Microsoft.HEVCVideoExtension	0	מנגן וידאו HEVC / H.265
-flavor	HEVCExtension	w10	Microsoft.HEVCVideoExtension_2.4.109.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.4.109.0	16299	8
-flavor	HEVCExtension	w11	Microsoft.HEVCVideoExtension_2.5.33.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.5.33.0	26200	10.6
+flavor	HEVCExtension	w10	Microsoft.HEVCVideoExtension_2.4.171.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.4.171.0	16299	8
+flavor	HEVCExtension	w11	Microsoft.HEVCVideoExtension_2.5.55.0_neutral_~_8wekyb3d8bbwe.appxbundle	2.5.55.0	26200	10.8
 app	AppInstaller	מתקין אפליקציות / winget	Microsoft.DesktopAppInstaller_8wekyb3d8bbwe	Microsoft.DesktopAppInstaller	0	מתקין חבילות ושורת הפקודה winget
-flavor	AppInstaller	w10	Microsoft.DesktopAppInstaller_2026.728.1707.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.29.290.0	17763	206.7
+flavor	AppInstaller	w10	Microsoft.DesktopAppInstaller_2026.1205.334.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.30.320.0	17763	209
 dep	AppInstaller	w10	x64	Microsoft.WindowsAppRuntime.1.8	8000.616.304.0
 dep	AppInstaller	w10	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	AppInstaller	w10	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
@@ -641,7 +647,7 @@ dep	AppInstaller	w10	x86	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	AppInstaller	w10	arm64	Microsoft.WindowsAppRuntime.1.8	8000.616.304.0
 dep	AppInstaller	w10	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	AppInstaller	w10	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-flavor	AppInstaller	w11	Microsoft.DesktopAppInstaller_2026.728.1707.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.29.290.0	17763	206.7
+flavor	AppInstaller	w11	Microsoft.DesktopAppInstaller_2026.1205.334.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.30.320.0	17763	209
 dep	AppInstaller	w11	x64	Microsoft.WindowsAppRuntime.1.8	8000.616.304.0
 dep	AppInstaller	w11	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	AppInstaller	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
@@ -651,15 +657,12 @@ dep	AppInstaller	w11	x86	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	AppInstaller	w11	arm64	Microsoft.WindowsAppRuntime.1.8	8000.616.304.0
 dep	AppInstaller	w11	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	AppInstaller	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-app	Sysinternals	Sysinternals Suite	Microsoft.SysinternalsSuite_8wekyb3d8bbwe	Microsoft.SysinternalsSuite	0	ארגז הכלים של Sysinternals
-flavor	Sysinternals	w10	Microsoft.SysinternalsSuite_2026.8.1.0_neutral_~_8wekyb3d8bbwe.msixbundle	2026.8.1.0	18362	286.7
-flavor	Sysinternals	w11	Microsoft.SysinternalsSuite_2026.8.1.0_neutral_~_8wekyb3d8bbwe.msixbundle	2026.8.1.0	18362	286.7
 app	TerminalPreview	Windows Terminal Preview	Microsoft.WindowsTerminalPreview_8wekyb3d8bbwe	Microsoft.WindowsTerminalPreview	0	גרסת התצוגה המקדימה של Terminal
-flavor	TerminalPreview	w10	Microsoft.WindowsTerminalPreview_3001.25.1912.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.25.1912.0	19041	22.9
+flavor	TerminalPreview	w10	Microsoft.WindowsTerminalPreview_3001.26.3133.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.26.3133.0	19041	23.4
 dep	TerminalPreview	w10	x64	Microsoft.UI.Xaml.2.8	8.2305.5001.0
 dep	TerminalPreview	w10	x86	Microsoft.UI.Xaml.2.8	8.2305.5001.0
 dep	TerminalPreview	w10	arm64	Microsoft.UI.Xaml.2.8	8.2305.5001.0
-flavor	TerminalPreview	w11	Microsoft.WindowsTerminalPreview_3001.25.1912.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.25.1912.0	19041	22.9
+flavor	TerminalPreview	w11	Microsoft.WindowsTerminalPreview_3001.26.3133.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.26.3133.0	19041	23.4
 dep	TerminalPreview	w11	x64	Microsoft.UI.Xaml.2.8	8.2305.5001.0
 dep	TerminalPreview	w11	x86	Microsoft.UI.Xaml.2.8	8.2305.5001.0
 dep	TerminalPreview	w11	arm64	Microsoft.UI.Xaml.2.8	8.2305.5001.0
@@ -673,11 +676,8 @@ dep	FileRecovery	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.29016.0
 dep	FileRecovery	w11	x86	Microsoft.VCLibs.140.00.UWPDesktop	14.0.29016.0
 dep	FileRecovery	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.29016.0
 app	WSL	Windows Subsystem for Linux	MicrosoftCorporationII.WindowsSubsystemForLinux_8wekyb3d8bbwe	MicrosoftCorporationII.WindowsSubsystemForLinux	0	תת-מערכת Linux ל-Windows
-flavor	WSL	w10	MicrosoftCorporationII.WindowsSubsystemForLinux_2.7.12.0_neutral_~_8wekyb3d8bbwe.msixbundle	2.7.12.0	19041	495
-flavor	WSL	w11	MicrosoftCorporationII.WindowsSubsystemForLinux_2.7.12.0_neutral_~_8wekyb3d8bbwe.msixbundle	2.7.12.0	19041	495
-app	Whiteboard	Whiteboard	Microsoft.Whiteboard_8wekyb3d8bbwe	Microsoft.Whiteboard	1	לוח שיתופי לכתיבה וציור
-flavor	Whiteboard	w10	Microsoft.Whiteboard_56.20201.588.0_neutral_~_8wekyb3d8bbwe.appxbundle	56.20201.588.0	15063	783.4
-flavor	Whiteboard	w11	Microsoft.Whiteboard_56.20201.588.0_neutral_~_8wekyb3d8bbwe.appxbundle	56.20201.588.0	15063	783.4
+flavor	WSL	w10	MicrosoftCorporationII.WindowsSubsystemForLinux_3.0.1.0_neutral_~_8wekyb3d8bbwe.msixbundle	3.0.1.0	19041	679.5
+flavor	WSL	w11	MicrosoftCorporationII.WindowsSubsystemForLinux_3.0.1.0_neutral_~_8wekyb3d8bbwe.msixbundle	3.0.1.0	19041	679.5
 app	Journal	Journal	Microsoft.MicrosoftJournal_8wekyb3d8bbwe	Microsoft.MicrosoftJournal	0	כתיבה בעט על מסך מגע
 flavor	Journal	w10	Microsoft.MicrosoftJournal_1.25336.1113.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.25336.1113.0	19042	491.4
 dep	Journal	w10	x64	Microsoft.UI.Xaml.2.8	8.2310.30001.0
@@ -759,7 +759,7 @@ dep	Builder3D	w11	x86	Microsoft.UI.Xaml.2.0	2.1810.18003.0
 dep	Builder3D	w11	x86	Microsoft.VCLibs.140.00	14.0.30704.0
 dep	Builder3D	w11	arm64	Microsoft.UI.Xaml.2.0	2.1810.18003.0
 dep	Builder3D	w11	arm64	Microsoft.VCLibs.140.00	14.0.30704.0
-app	Translator	מתרגם Bing	Microsoft.BingTranslator_8wekyb3d8bbwe	Microsoft.BingTranslator	1	תרגום טקסט ודיבור
+app	Translator	מתרגם Bing	Microsoft.BingTranslator_8wekyb3d8bbwe	Microsoft.BingTranslator	1	תרגום מול שרתי מיקרוסופט — דורש אינטרנט, ולא מתרגם במחשב מנותק
 flavor	Translator	w10	Microsoft.BingTranslator_5.6.0.0_neutral_~_8wekyb3d8bbwe.appxbundle	5.6.0.0	16299	118.9
 dep	Translator	w10	x86	Microsoft.UI.Xaml.2.1	2.11906.6001.0
 dep	Translator	w10	x86	Microsoft.NET.Native.Framework.2.2	2.2.27405.0
@@ -779,14 +779,14 @@ dep	Translator	w11	x64	Microsoft.NET.Native.Framework.2.2	2.2.27405.0
 dep	Translator	w11	x64	Microsoft.NET.Native.Runtime.2.2	2.2.27328.0
 dep	Translator	w11	x64	Microsoft.VCLibs.140.00	14.0.27323.0
 app	StorePurchase	רכישות מהחנות	Microsoft.StorePurchaseApp_8wekyb3d8bbwe	Microsoft.StorePurchaseApp	1	רכישות מחנות Microsoft
-flavor	StorePurchase	w10	Microsoft.StorePurchaseApp_22607.1401.4.0_neutral_~_8wekyb3d8bbwe.msixbundle	22607.1401.4.0	18362	80.8
+flavor	StorePurchase	w10	Microsoft.StorePurchaseApp_22610.1401.2.0_neutral_~_8wekyb3d8bbwe.msixbundle	22610.1401.2.0	18362	80.2
 dep	StorePurchase	w10	x64	Microsoft.UI.Xaml.2.8	8.2501.31001.0
 dep	StorePurchase	w10	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	StorePurchase	w10	x86	Microsoft.UI.Xaml.2.8	8.2501.31001.0
 dep	StorePurchase	w10	x86	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	StorePurchase	w10	arm64	Microsoft.UI.Xaml.2.8	8.2501.31001.0
 dep	StorePurchase	w10	arm64	Microsoft.VCLibs.140.00	14.0.33519.0
-flavor	StorePurchase	w11	Microsoft.StorePurchaseApp_22607.1401.4.0_neutral_~_8wekyb3d8bbwe.msixbundle	22607.1401.4.0	18362	80.8
+flavor	StorePurchase	w11	Microsoft.StorePurchaseApp_22610.1401.2.0_neutral_~_8wekyb3d8bbwe.msixbundle	22610.1401.2.0	18362	80.2
 dep	StorePurchase	w11	x64	Microsoft.UI.Xaml.2.8	8.2501.31001.0
 dep	StorePurchase	w11	x64	Microsoft.VCLibs.140.00	14.0.33519.0
 dep	StorePurchase	w11	x86	Microsoft.UI.Xaml.2.8	8.2501.31001.0
@@ -801,11 +801,11 @@ dep	CrossDevice	w10	x86	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	CrossDevice	w10	x86	Microsoft.WindowsAppRuntime.1.7	7000.498.2246.0
 dep	CrossDevice	w10	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
 dep	CrossDevice	w10	arm64	Microsoft.WindowsAppRuntime.1.7	7000.498.2246.0
-flavor	CrossDevice	w11	MicrosoftWindows.CrossDevice_1.26071.84.0_neutral_~_cw5n1h2txyewy.appxbundle	1.26071.84.0	22631	101.5
+flavor	CrossDevice	w11	MicrosoftWindows.CrossDevice_1.26102.73.0_neutral_~_cw5n1h2txyewy.appxbundle	1.26102.73.0	22631	97.2
 dep	CrossDevice	w11	x64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	CrossDevice	w11	x64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+dep	CrossDevice	w11	x64	Microsoft.WindowsAppRuntime.2	2.4.0.0
 dep	CrossDevice	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.33728.0
-dep	CrossDevice	w11	arm64	Microsoft.WindowsAppRuntime.2	2.1.3.0
+dep	CrossDevice	w11	arm64	Microsoft.WindowsAppRuntime.2	2.4.0.0
 app	Messaging	הודעות	Microsoft.Messaging_8wekyb3d8bbwe	Microsoft.Messaging	1	הודעות
 flavor	Messaging	w10	Microsoft.Messaging_2024.210.351.0_neutral_~_8wekyb3d8bbwe.appxbundle	4.1901.60404.0	18985	33.5
 dep	Messaging	w10	x64	Microsoft.VCLibs.140.00	14.0.30035.0
@@ -840,18 +840,15 @@ dep	Messaging	w11	arm64	Microsoft.NET.Native.Framework.2.2	2.2.29512.0
 dep	Messaging	w11	arm64	Microsoft.NET.Native.Runtime.2.2	2.2.28604.0
 dep	Messaging	w11	arm64	Microsoft.VCLibs.140.00.UWPDesktop	14.0.30035.0
 app	PCManager	PC Manager	Microsoft.MicrosoftPCManager_8wekyb3d8bbwe	Microsoft.MicrosoftPCManager	0	ניקוי ותחזוקת המחשב
-flavor	PCManager	w10	Microsoft.MicrosoftPCManager_3.22.4.0_neutral_~_8wekyb3d8bbwe.msixbundle	3.22.4.0	19042	188.2
-dep	PCManager	w10	x64	Microsoft.WindowsAppRuntime.1.5	5001.119.156.0
-dep	PCManager	w10	arm64	Microsoft.WindowsAppRuntime.1.5	5001.119.156.0
-flavor	PCManager	w11	Microsoft.MicrosoftPCManager_3.22.4.0_neutral_~_8wekyb3d8bbwe.msixbundle	3.22.4.0	19042	188.2
-dep	PCManager	w11	x64	Microsoft.WindowsAppRuntime.1.5	5001.119.156.0
-dep	PCManager	w11	arm64	Microsoft.WindowsAppRuntime.1.5	5001.119.156.0
+flavor	PCManager	w10	Microsoft.MicrosoftPCManager_3.23.5.0_neutral_~_8wekyb3d8bbwe.msixbundle	3.23.5.0	19042	189
+dep	PCManager	w10	x64	Microsoft.WindowsAppRuntime.2	2.2.0.0
+dep	PCManager	w10	arm64	Microsoft.WindowsAppRuntime.2	2.2.0.0
+flavor	PCManager	w11	Microsoft.MicrosoftPCManager_3.23.5.0_neutral_~_8wekyb3d8bbwe.msixbundle	3.23.5.0	19042	189
+dep	PCManager	w11	x64	Microsoft.WindowsAppRuntime.2	2.2.0.0
+dep	PCManager	w11	arm64	Microsoft.WindowsAppRuntime.2	2.2.0.0
 app	PowerShell	PowerShell	Microsoft.PowerShell_8wekyb3d8bbwe	Microsoft.PowerShell	0	PowerShell 7 — מעטפת מתקדמת
-flavor	PowerShell	w10	Microsoft.PowerShell_2026.811.2337.0_neutral_~_8wekyb3d8bbwe.msixbundle	7.6.5.0	17763	324.2
-flavor	PowerShell	w11	Microsoft.PowerShell_2026.811.2337.0_neutral_~_8wekyb3d8bbwe.msixbundle	7.6.5.0	17763	324.2
-app	WinDbg	WinDbg	Microsoft.WinDbg_8wekyb3d8bbwe	Microsoft.WinDbg	0	מנפה שגיאות של מיקרוסופט
-flavor	WinDbg	w10	Microsoft.WinDbg_1.2606.22001.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.2606.22001.0	17763	1133.7
-flavor	WinDbg	w11	Microsoft.WinDbg_1.2606.22001.0_neutral_~_8wekyb3d8bbwe.msixbundle	1.2606.22001.0	17763	1133.7
+flavor	PowerShell	w10	Microsoft.PowerShell_2026.1204.1957.0_neutral_~_8wekyb3d8bbwe.msixbundle	7.7.1.0	17763	352.4
+flavor	PowerShell	w11	Microsoft.PowerShell_2026.1204.1957.0_neutral_~_8wekyb3d8bbwe.msixbundle	7.7.1.0	17763	352.4
 app	DevHomeGitHub	Dev Home (GitHub)	Microsoft.Windows.DevHomeGitHubExtension_8wekyb3d8bbwe	Microsoft.Windows.DevHomeGitHubExtension	1	הרחבת GitHub ל-Dev Home
 flavor	DevHomeGitHub	w10	Microsoft.Windows.DevHomeGitHubExtension_0.1800.625.0_neutral_~_8wekyb3d8bbwe.msixbundle	0.1800.625.0	19041	95
 dep	DevHomeGitHub	w10	x64	Microsoft.WindowsAppRuntime.1.5	5001.58.448.0
@@ -861,6 +858,3 @@ flavor	DevHomeGitHub	w11	Microsoft.Windows.DevHomeGitHubExtension_0.1800.625.0_n
 dep	DevHomeGitHub	w11	x64	Microsoft.WindowsAppRuntime.1.5	5001.58.448.0
 dep	DevHomeGitHub	w11	x86	Microsoft.WindowsAppRuntime.1.5	5001.58.448.0
 dep	DevHomeGitHub	w11	arm64	Microsoft.WindowsAppRuntime.1.5	5001.58.448.0
-custom	Csharf	Csharf	0	כלי טוויקים ותחזוקה ל-Windows — קובץ אחד, בלי התקנה, בעברית. פותח כאן	https://github.com/BeniaBot/Csharf/releases/latest/download/Csharf.bat	appx	1	0		
-custom	TikNick	Tik-Nick	0	ניהול ומעקב אחר ניקים בפורומים, בעברית. הכול נשמר במחשב שלכם — פרטיות מלאה. פותח כאן	https://github.com/BeniaBot/tiknick/releases/latest/download/TikNick-Setup.exe	appx	17	0		
-custom	Game2049	2049	0	‏2048 בגרסה משודרגת, עם מקשי עזרה נסתרים שאי אפשר לזהות מבחוץ. פותח כאן	https://github.com/BeniaBot/2049/releases/latest/download/2049_Setup.exe	appx	30	0		

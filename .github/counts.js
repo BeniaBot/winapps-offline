@@ -24,6 +24,10 @@ const key = n => '#' + crypto.createHash('sha256').update(n).digest('hex').slice
 
 const out = {};
 for (const a of now) {
+  // publish-staged.ps1 uploads a replacement as "<name>.uploading" and renames it at the swap,
+  // so the count travels with it. Counted under that temporary name it would also print the names
+  // of the hidden aisle into this public file - unlist.js only knows the real names.
+  if (a.name.endsWith('.uploading')) continue;
   const p = prev[a.name] || prev[key(a.name)] || { carry: 0, seen: 0 };
   const carry = a.count < p.seen ? p.carry + p.seen : p.carry;
   out[a.name] = { carry: carry, seen: a.count, total: carry + a.count };

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "apps": [
     {
       "he": "פנקס רשימות",
@@ -16,11 +16,11 @@
       "files": [
         {
           "exe": "Setup-Notepad-Win11.exe",
-          "mb": 128,
+          "mb": 127,
           "win": "11",
           "minBuild": 22000,
-          "ver": "11.2607.14.0",
-          "sha256": "5d8ac8b6ccfb8c04e6bff6b3032e601af85c2885961e06d60f4c5153a390c7a5"
+          "ver": "11.2609.11.0",
+          "sha256": "6d8e1793fb85395089704a91d6e78195c962fe628f6f94fe6d95c9f097769ebd"
         }
       ]
     },
@@ -43,7 +43,7 @@
           "win": "all",
           "minBuild": 19041,
           "ver": "11.2607.0.0",
-          "sha256": "e7618e0390037d5d0151b68286fce379d5d57ae5990fbe47fc76cb63b23ab573"
+          "sha256": "6687d429484f302e80796221e9897c27c0c686951ce39a8ac1d393123f1c5513"
         }
       ]
     },
@@ -62,11 +62,11 @@
       "files": [
         {
           "exe": "Setup-Paint-Win11.exe",
-          "mb": 831,
+          "mb": 845,
           "win": "11",
           "minBuild": 22000,
-          "ver": "11.2605.81.0",
-          "sha256": "3a88dc1e09132460c3ee187e83a8367348627117686252175ffd975eafaf35ee"
+          "ver": "11.2609.441.0",
+          "sha256": "84354b57923b777ad720bf04e5b9999f31a2b93281f22ab9970f0e145d4047fd"
         }
       ]
     },
@@ -89,15 +89,15 @@
           "win": "10",
           "minBuild": 17763,
           "ver": "10.2008.3001.0",
-          "sha256": "025da30309852e5aba276838a83c722e3acd33ef69dd66ad746500fc3fb29bef"
+          "sha256": "f9cad10789195f4b071c7947addcc86ff2a99b7b7bd5706e9e502afa9b571e67"
         },
         {
           "exe": "Setup-SnippingTool-Win11.exe",
-          "mb": 932,
+          "mb": 940,
           "win": "11",
           "minBuild": 22000,
-          "ver": "11.2605.37.0",
-          "sha256": "6bae2c26b8b3822ee43b21b27a06b75c6dbc88d02275c2f416dfb3d45b370b72"
+          "ver": "11.2610.23.0",
+          "sha256": "1efc65313800f9d03c374ff8a123346758b5dbbcfea3578a7042f4a95bba8e3a"
         }
       ]
     },
@@ -115,12 +115,20 @@
       "cat": "מדיה",
       "files": [
         {
-          "exe": "Setup-Photos.exe",
-          "mb": 1224,
-          "win": "all",
+          "exe": "Setup-Photos-Win10.exe",
+          "mb": 1226,
+          "win": "10",
           "minBuild": 19044,
-          "ver": "2026.11060.2004.0",
-          "sha256": "c76e7326591b185f2fb04b32467ef0f9938ac2ed08eaeb4e4763339ce22cb4ad"
+          "ver": "2026.11090.22001.0",
+          "sha256": "3f03a24a317a08fc2b9b70590bd03d18f951fdb061f16dc2d6e11a59b83985a2"
+        },
+        {
+          "exe": "Setup-Photos-Win11.exe",
+          "mb": 980,
+          "win": "11",
+          "minBuild": 22000,
+          "ver": "2608.1401.21.0",
+          "sha256": "263ec959c1ab2c19b8b7b708ab97c53b94eb1d4c8183821c67cbaae1b26b8c22"
         }
       ]
     },
@@ -139,19 +147,19 @@
       "files": [
         {
           "exe": "Setup-SoundRecorder-Win10.exe",
-          "mb": 21,
+          "mb": 22,
           "win": "10",
           "minBuild": 17134,
           "ver": "10.2103.28.0",
-          "sha256": "799a597dfa91d69911e54bcc803e79880ce30637e122710f1e2b5af4d32c73b3"
+          "sha256": "24f8972fdf2f8ca45beeb9eb4f0b2644f5a40f1783b92dce5f9ad98d1188d5c3"
         },
         {
           "exe": "Setup-SoundRecorder-Win11.exe",
           "mb": 50,
           "win": "11",
           "minBuild": 22000,
-          "ver": "11.2607.1.0",
-          "sha256": "37739f544b4e62c40e1d6d517e051831a668644e120bd0bc32401742f6c8d978"
+          "ver": "11.2610.2.0",
+          "sha256": "ed9fe49f1504347393cf14f9e7f93e684f1f0d97f4060efbb29265be36c9d49d"
         }
       ]
     },
@@ -173,8 +181,8 @@
           "mb": 57,
           "win": "all",
           "minBuild": 19041,
-          "ver": "2026.2607.1.0",
-          "sha256": "9a782ffb049f6544799520a629965094c03968e6c04299139011372fb6fabf5d"
+          "ver": "2026.2610.4.0",
+          "sha256": "89eb41ca7617d4d8b396c56d519139611cc4797031e983fbc56a2730f0021c25"
         }
       ]
     },
@@ -196,8 +204,8 @@
           "mb": 188,
           "win": "all",
           "minBuild": 18362,
-          "ver": "11.2607.6.0",
-          "sha256": "fe86a443770c721d34d4d194c49577ca67f3cdab8481b40f3c6b9efdd8d4774c"
+          "ver": "11.2610.8.0",
+          "sha256": "bf16f5b6efa99dda9d6a2279a7bd3e0e068bd08702efda4c7fbf1b6f2ef39b79"
         }
       ]
     },
@@ -220,7 +228,7 @@
           "win": "all",
           "minBuild": 18362,
           "ver": "6.1.4.0",
-          "sha256": "4edf446f2777d7d9ff2aa3606ef8e555ee999bd66eab74c9f45d8f340cf2ff52"
+          "sha256": "fa1e515dc8ec10f77f868735b9d94e6d03de4a35598109044cad88ca23c108b7"
         }
       ]
     },
@@ -239,11 +247,11 @@
       "files": [
         {
           "exe": "Setup-Terminal.exe",
-          "mb": 36,
+          "mb": 38,
           "win": "all",
           "minBuild": 19041,
-          "ver": "1.24.11911.0",
-          "sha256": "585e00b07ec0178856c39cae2faa8dca39984c1b0ef34d015b1048f9344a9006"
+          "ver": "1.25.3131.0",
+          "sha256": "8bc8a3f088c2dce30da32961de0ca67efb8361f6b0945affb3ce0e48a2cf3777"
         }
       ]
     },
@@ -262,11 +270,11 @@
       "files": [
         {
           "exe": "Setup-MediaPlayer.exe",
-          "mb": 48,
+          "mb": 49,
           "win": "all",
           "minBuild": 18362,
           "ver": "10.22031.10091.0",
-          "sha256": "cc5090a358a231098055df236492b03773239bc8e5a2c638609d615475d40920"
+          "sha256": "a128de5e5f9171dceecdd3876bd75b73305dee29d024bc43fb487a9a0e1634c3"
         }
       ]
     },
@@ -290,7 +298,7 @@
           "win": "all",
           "minBuild": 19042,
           "ver": "10.26061.10051.0",
-          "sha256": "10771844c68e08d3caa7c638f9b2ed5d1c58d3e7a88917bbf3456ff2a0f9fc59"
+          "sha256": "8e7a0b58fa7f93953e9b5da70d79933fbea168b47efdea3b3730013678e88586"
         }
       ]
     },
@@ -314,7 +322,7 @@
           "win": "all",
           "minBuild": 16299,
           "ver": "6.2410.13017.0",
-          "sha256": "8ed5cd54691c46ab0b46ee6f68e59e7ec54e50d813c7ecd0d21286d7befe9671"
+          "sha256": "85620fd08300f664fef98a0d2f5a0534e034bdfbfe065d8a82e9428b32e0b324"
         }
       ],
       "resigned": true,
@@ -323,7 +331,7 @@
         "label": "המקורי של מיקרוסופט",
         "labelEn": "Microsoft's original",
         "mb": 70,
-        "sha256": "fa798b2c3a307fa85325fd9c5e27e6971bf17659d2ff507c7617a6634a29d376"
+        "sha256": "37b38e8fb346567c6cd23f0abc1e8edb7131e88882708666208f2c40067afcd3"
       }
     },
     {
@@ -346,7 +354,7 @@
           "win": "all",
           "minBuild": 16299,
           "ver": "7.2602.8012.0",
-          "sha256": "61ed10b88d962dbc86682ab56a03296296dd7254db006b3a90e16c7345e69f59"
+          "sha256": "560efad934ff7572a4a7809f6f64d802da24c0a933f83662ef241e38eaa46c9e"
         }
       ],
       "resigned": true,
@@ -355,7 +363,7 @@
         "label": "המקורי של מיקרוסופט",
         "labelEn": "Microsoft's original",
         "mb": 166,
-        "sha256": "8155b29b1791ba0e8973f1d15146baf6997c4ba4ca8eba799c297b32a59b0f4a"
+        "sha256": "106bbcb7d2179ecde76e82e98ac897caa94ad6fb1ca73f8dc1ffeab051a7cb54"
       }
     },
     {
@@ -376,7 +384,7 @@
           "win": "all",
           "minBuild": 16299,
           "ver": "10.2.4012.0",
-          "sha256": "5deea567800cfe2a79b6bba24f72cac55b20379a7d534e51e19a6ab8df8a63f2"
+          "sha256": "72653fbee766cdcc2341f8b8f728310448d459f17725fff31e034b1a4ec93b92"
         }
       ]
     },
@@ -423,8 +431,8 @@
           "mb": 142,
           "win": "all",
           "minBuild": 17763,
-          "ver": "2.176.7601.0",
-          "sha256": "af8b2ab2dba3f1ada637ff81d1f8e406589d3ae8b48b3b16003a662ae0c82944"
+          "ver": "2.182.9283.0",
+          "sha256": "702a87907a8ccfc73ac03827718e47e6dd3d82cf9a5465194f4efedfdd56a16b"
         }
       ]
     },
@@ -447,7 +455,7 @@
           "win": "all",
           "minBuild": 17134,
           "ver": "10.2202.100.0",
-          "sha256": "6641bb453d6d7d147057b5114c6edb11b400f106d7fc0719e595f1cef30a5d11"
+          "sha256": "da5584b960e07adbb66004633fa2d66f4945c591b0d13631db6dddeeb0b714cf"
         }
       ]
     },
@@ -466,11 +474,11 @@
       "files": [
         {
           "exe": "Setup-OneNote.exe",
-          "mb": 251,
+          "mb": 252,
           "win": "all",
           "minBuild": 15063,
           "ver": "16001.14326.22594.0",
-          "sha256": "6a62a488fb651153df57cffbb9a7757200ac1d42987f08ecddffdd6af88c9313"
+          "sha256": "33c5702fa398ae545491a129985d46ce6234c868f6b526f9fab554747bfc9b2c"
         }
       ]
     },
@@ -493,7 +501,7 @@
           "win": "all",
           "minBuild": 17688,
           "ver": "2000.21051.1282.0",
-          "sha256": "58d38a5f4177e8d719a55fd0e7e2c924f7708884145826e1e1eb65c8dfe7a9d7"
+          "sha256": "79ba56bad24878117d80d6193b3adcb22a94705b42d93faebbdf178a39f64330"
         }
       ]
     },
@@ -515,11 +523,11 @@
       "files": [
         {
           "exe": "Setup-HEIFExtension.exe",
-          "mb": 21,
+          "mb": 22,
           "win": "all",
           "minBuild": 17763,
-          "ver": "1.2.48.0",
-          "sha256": "c31cd0a6cea28cc301b22491db47fa2da9580421f529662ca612346996535110"
+          "ver": "1.2.70.0",
+          "sha256": "7160472c6bafe5ef3211449f2d82b7fc6a24a4aa63051c288dae3ad41f9ad29f"
         }
       ]
     },
@@ -541,11 +549,11 @@
       "files": [
         {
           "exe": "Setup-WebpExtension.exe",
-          "mb": 2,
+          "mb": 3,
           "win": "all",
           "minBuild": 17763,
-          "ver": "1.2.31.0",
-          "sha256": "b281e2c217e8901d21cfc4a41cf948483f1d6a23abdd8ca3938e1bf343e25b2b"
+          "ver": "1.2.47.0",
+          "sha256": "af410463d461305d1fffad9c5b50dcfa2433be57a0d44db96a2d9cbec3f1ec60"
         }
       ]
     },
@@ -570,16 +578,16 @@
           "mb": 7,
           "win": "10",
           "minBuild": 18362,
-          "ver": "2.4.24.0",
-          "sha256": "43489277b5de295d78b69a0c1c431fd0a9e5ae0d0fcbf295b324429de6185228"
+          "ver": "2.4.50.0",
+          "sha256": "1b11df353a024765acaed67b69e1f8e3ccfc6cb9fb749c1c2cf101f72ed2d6b1"
         },
         {
           "exe": "Setup-RawExtension-Win11.exe",
           "mb": 4,
           "win": "11",
           "minBuild": 22621,
-          "ver": "2.5.24.0",
-          "sha256": "49a166ca02768623bd9957bbd383974c8f574218a48a1316287cf3f3f2430c88"
+          "ver": "2.5.49.0",
+          "sha256": "1fd3e3ca19976fd749737eb1e29e5e50070cdbea17a6e684d4031c8e2723ff5a"
         }
       ]
     },
@@ -604,8 +612,8 @@
           "mb": 8,
           "win": "all",
           "minBuild": 17763,
-          "ver": "1.2.20.0",
-          "sha256": "d7c91e53a57997276a9ba61382e231359b28c8f146949ef79bb2dabdf67e066a"
+          "ver": "1.2.48.0",
+          "sha256": "7de2f46646251851daeb2429f2ff46daf8bbba8960be8bab8edbe3cc7187d017"
         }
       ]
     },
@@ -629,8 +637,8 @@
           "mb": 6,
           "win": "all",
           "minBuild": 17763,
-          "ver": "2.0.30.0",
-          "sha256": "b883ce1b96b9c12c5d2ae557c1414cf27a3b99224b3235dbadd6494286389883"
+          "ver": "2.0.35.0",
+          "sha256": "bafbea56d5e852449185cc121d1859e46de21f57a137570c37b00ea641cb8d4d"
         }
       ]
     },
@@ -655,16 +663,16 @@
           "mb": 9,
           "win": "10",
           "minBuild": 16299,
-          "ver": "2.4.109.0",
-          "sha256": "40b6171b10e928da3d577e4bdcc3e30a1eb3bdc8c073c25dda0eb71f8e551755"
+          "ver": "2.4.171.0",
+          "sha256": "432a648e53c646ea25ca62ba83a81559ca7b1c3ec8d5d245330c88536d414290"
         },
         {
           "exe": "Setup-HEVCExtension-Win11.exe",
-          "mb": 11,
+          "mb": 12,
           "win": "11",
           "minBuild": 26200,
-          "ver": "2.5.33.0",
-          "sha256": "73ae20a42e37426b8561550ef669224307886d0f08a3829ce3735c89a987604a"
+          "ver": "2.5.55.0",
+          "sha256": "cf830894dc45ed9cf85f479b55ceb08a7a111b7cf2b1b8c6e6b4e3d13155a7a2"
         }
       ]
     },
@@ -685,11 +693,11 @@
       "files": [
         {
           "exe": "Setup-AppInstaller.exe",
-          "mb": 334,
+          "mb": 337,
           "win": "all",
           "minBuild": 17763,
-          "ver": "1.29.290.0",
-          "sha256": "05b2175357832b0af0478e3d6d475be7c80c3bcec5c37aae167f94cd28b22148"
+          "ver": "1.30.320.0",
+          "sha256": "3402cef064fa835bb029fe03e8923c0324edbc6cda600b8d386ce467e9f7132b"
         }
       ]
     },
@@ -711,8 +719,8 @@
           "mb": 38,
           "win": "all",
           "minBuild": 19041,
-          "ver": "1.25.1912.0",
-          "sha256": "1d8e70187e21177afca6cdb2dc22a86a0ee93ef292e7dbf4d9f7276307272f0f"
+          "ver": "1.26.3133.0",
+          "sha256": "f94e73d931af50d9f248813da5d4cd66e696374a615c6b992d5139ecb1452a69"
         }
       ]
     },
@@ -758,11 +766,11 @@
       "files": [
         {
           "exe": "Setup-WSL.exe",
-          "mb": 496,
+          "mb": 680,
           "win": "all",
           "minBuild": 19041,
-          "ver": "2.7.12.0",
-          "sha256": "9948da8440b1e0c16dee5d1b30480b982d6bb861f3f9a15a48930001f0bd4df5"
+          "ver": "3.0.1.0",
+          "sha256": "d3529c3c486a602261930df4ed35c00003eaba36833b936237af4920bd0b6c26"
         }
       ]
     },
@@ -784,7 +792,7 @@
           "win": "all",
           "minBuild": 19042,
           "ver": "1.25336.1113.0",
-          "sha256": "6d57bc814db3542dbc974c74aafed85f3d788a70c04dc958f5f1e5218573ca02"
+          "sha256": "8271b8875c55986529b80afe0c4d9b9b1eb1d1cbc69ef6e820a14e7a2c204179"
         }
       ],
       "resigned": true,
@@ -793,7 +801,7 @@
         "label": "המקורי של מיקרוסופט",
         "labelEn": "Microsoft's original",
         "mb": 532,
-        "sha256": "4bb973bbf5c458e65c0ebfd463dc9cac10f6ed2a7505e3e1bad8d945c2b1ae01"
+        "sha256": "3e655753c0fb5b05c1a48b949ff618abef3480c3f2050fc733d40334bb922ce6"
       }
     },
     {
@@ -816,7 +824,7 @@
           "win": "all",
           "minBuild": 16299,
           "ver": "3.3.791.0",
-          "sha256": "7ceab226b41dab5106f83da1d45c12628faf59eb00f9b1d4239be2323abcfee6"
+          "sha256": "2dee76c22d96546724993faee5766820a5821ca49e562f6e54c90ca2f24be27e"
         }
       ],
       "resigned": true,
@@ -825,7 +833,7 @@
         "label": "המקורי של מיקרוסופט",
         "labelEn": "Microsoft's original",
         "mb": 25,
-        "sha256": "59d1e3a1b54513bf41a9b81f8b2ca34f56aae70ae859c93bbdbdce3586275070"
+        "sha256": "d2181b7954b0be37ecad867e3c3e275e75bb3f9419bdfd579c388dd9dc12e09e"
       }
     },
     {
@@ -847,7 +855,7 @@
           "win": "all",
           "minBuild": 15063,
           "ver": "20.0.4.0",
-          "sha256": "6c6906092d7e4c926bc073072360dbf409210ee72f57a7d4e97449e3b8ae2800"
+          "sha256": "e68f0b2a546313c0f9475043c6eeaa5f74655d2e5d5586a010b871489bdd1d9c"
         }
       ],
       "resigned": true,
@@ -856,7 +864,7 @@
         "label": "המקורי של מיקרוסופט",
         "labelEn": "Microsoft's original",
         "mb": 71,
-        "sha256": "5261d75ffb01b220722b4a89871c4ec60bfa3ba2ff5c883361d973dc831792fe"
+        "sha256": "9c7f496fb4c726e79af391b9deae5a5127cffe729a1427a68a64c47948fcaa75"
       }
     },
     {
@@ -884,11 +892,11 @@
       "files": [
         {
           "exe": "Setup-PCManager.exe",
-          "mb": 230,
+          "mb": 179,
           "win": "all",
           "minBuild": 19042,
-          "ver": "3.22.4.0",
-          "sha256": "6121ef4853e78ac6232d8e51bd030610173a2dae6d9408f8b029026be804656d"
+          "ver": "3.23.5.0",
+          "sha256": "44f6896a7f901452ce93c5927a0c0a420be73318db3049a3b5f25d3b534b2825"
         }
       ]
     },
@@ -905,11 +913,11 @@
       "files": [
         {
           "exe": "Setup-PowerShell.exe",
-          "mb": 325,
+          "mb": 353,
           "win": "all",
           "minBuild": 17763,
-          "ver": "7.6.5.0",
-          "sha256": "66377b4fa406995b9d958967b113548bba154c758b0c52896097f9601d4abb71"
+          "ver": "7.7.1.0",
+          "sha256": "dd428958b5ce3811bd3e4056b4b75a9fdee442ef155440e447d5413a0d4e62bd"
         }
       ]
     },
@@ -932,7 +940,7 @@
           "win": "all",
           "minBuild": 17763,
           "ver": "4.54.63045.0",
-          "sha256": "e2ee820ee2b5d5d2bc29cbbedc10d49efb917091756deedf0ef5c0f98aa4cab4"
+          "sha256": "b1d02969566784dfbe4714847a6bb4ec82501de8d1739027c5d5ec5893056662"
         }
       ]
     },
@@ -955,7 +963,7 @@
           "win": "all",
           "minBuild": 18362,
           "ver": "4.56.21872.0",
-          "sha256": "9a56a1afbe99d2561ac22eb478ee21f6f603621b0c9b719152d025b30331cfa7"
+          "sha256": "d4bf211c8099ffe53a06e76cf0fbfc065d67e87f41f2fd20f05310d63d8e1baf"
         }
       ]
     },
@@ -978,15 +986,15 @@
           "win": "10",
           "minBuild": 17763,
           "ver": "10.2409.41132.0",
-          "sha256": "6a2ae7fab952a54220ae1f7022b640d84303cb978aa56fbc9d69d3f6f1b12706"
+          "sha256": "8eec9f0443132098dba86bd366a9e529ae1c37ea6149893ac9e1cd056414ece9"
         },
         {
           "exe": "Setup-GetHelp-Win11.exe",
           "mb": 386,
           "win": "11",
           "minBuild": 22000,
-          "ver": "10.2409.42162.0",
-          "sha256": "65cca4c401b7d4786afa1d5aa2ef2e33351566275983e393f134190fe7e69571"
+          "ver": "10.2409.42652.0",
+          "sha256": "41f4bc386b7e6fb9f465b18ec774b3fd63c8ec5a51a90da6237f4169a42947c7"
         }
       ]
     },
@@ -1009,7 +1017,7 @@
           "win": "all",
           "minBuild": 18362,
           "ver": "1.2608.17301.0",
-          "sha256": "157876d42042a0d74df88635825ef0fd7892c34e62743572012c07f6fc381753"
+          "sha256": "9e52343e36bae55d8127bd669bbbf2e03482e0c0ce524fa20800ab9b86410cb0"
         }
       ]
     },
@@ -1032,7 +1040,7 @@
           "win": "all",
           "minBuild": 16299,
           "ver": "16005.14326.22342.0",
-          "sha256": "82d86dec5445ef5d46c53601525d7b524b206a6e700f4ca5891362f918a251f8"
+          "sha256": "d2d58e2d0641b46456f59df5f236fd7eb1bc07529f58c1c6f22d848d3956ff41"
         }
       ]
     },
@@ -1051,11 +1059,11 @@
       "files": [
         {
           "exe": "Setup-OfficeHub.exe",
-          "mb": 286,
+          "mb": 283,
           "win": "all",
           "minBuild": 18362,
-          "ver": "19.2608.54041.0",
-          "sha256": "76e489440beabaf9b922ca1861dcf3d78c21da1bcf9d8e3f9db5f73bb05c9e27"
+          "ver": "19.2611.52011.0",
+          "sha256": "ad3c4c118d049850ed5aeaa508c1a3ab9b18f7d84a1b9a947e0f2841b7440f53"
         }
       ]
     },
@@ -1074,11 +1082,11 @@
       "files": [
         {
           "exe": "Setup-Clipchamp.exe",
-          "mb": 168,
+          "mb": 165,
           "win": "all",
           "minBuild": 18362,
-          "ver": "4.5.10920.0",
-          "sha256": "5bf5a5c27c4f466c261685ed975b5d350a9d4550d40956a5129a3a286667597c"
+          "ver": "4.7.10220.0",
+          "sha256": "1f5e19dd1d2a38819460fae0588fdcdcc73c3d6bc2e29c8cf17901fbe7e621b9"
         }
       ]
     },
@@ -1097,11 +1105,11 @@
       "files": [
         {
           "exe": "Setup-QuickAssist.exe",
-          "mb": 28,
+          "mb": 29,
           "win": "all",
           "minBuild": 19041,
-          "ver": "2.0.57.0",
-          "sha256": "e9bba914184619a9366ce1d936a3d30d32aeb77aa58f9a967a65982d34fb2f5f"
+          "ver": "2.0.69.0",
+          "sha256": "5bb910c3a877fb1daa34a69b10a1ae0244cf9320a769e896f9d008b586aa47bb"
         }
       ]
     },
@@ -1124,15 +1132,15 @@
           "win": "10",
           "minBuild": 17134,
           "ver": "1.21062.152.0",
-          "sha256": "5b4c2e0c7980aad82ecd33a6cef0c43cfff7bf1f616ce126d454b5d66c7b23b4"
+          "sha256": "6de31240e0f926b6d43d0da5e6c5c99ebe1fbac8c82ef9cfaa8365bc922ff9f1"
         },
         {
           "exe": "Setup-PhoneLink-Win11.exe",
-          "mb": 418,
+          "mb": 268,
           "win": "11",
           "minBuild": 22631,
-          "ver": "1.26071.164.0",
-          "sha256": "b07f2309393d0f56e3f21b81118ec320c374e8574afb6fd929a5f01d5de6fc88"
+          "ver": "1.26102.185.0",
+          "sha256": "8021ce8e43f6bf5ffef7b1dff66431056bb4ff9b793dd771e4f7ad6385cc4479"
         }
       ]
     },
@@ -1150,11 +1158,11 @@
       "files": [
         {
           "exe": "Setup-Store.exe",
-          "mb": 143,
+          "mb": 126,
           "win": "all",
           "minBuild": 18362,
-          "ver": "22607.1401.7.0",
-          "sha256": "2e7dfa52d1eaf9a06e9d9e278ea99df12e746c38ab63de9ff8f29918a091d9cd"
+          "ver": "22611.1401.8.0",
+          "sha256": "d4ed353038fc08c801f08c95ac315d08aa1377f09afb42a987014e44c2cf1daa"
         }
       ]
     },
@@ -1176,7 +1184,7 @@
           "win": "all",
           "minBuild": 19041,
           "ver": "1.25121.84.0",
-          "sha256": "5dc53eccd57226b717b9433d4c125e797f43e926562907689513fb5e69a6d239"
+          "sha256": "4a052d32cd4adc0e7f7d0b0573e4559c614fb9557c1fca1811c00d33185808af"
         }
       ]
     },
@@ -1198,7 +1206,7 @@
           "win": "all",
           "minBuild": 17763,
           "ver": "0.2.40.0",
-          "sha256": "745e592fa80aa05b2243b286ae2318ff96eb1a0ed855d040f16e8f3690bcee39"
+          "sha256": "8e8aa41b2ffc5437d4e060574eb55d4ab0774ac9041967c991a3a3bb84885a91"
         }
       ]
     },
@@ -1216,12 +1224,20 @@
       "cat": "חשבון ומערכת",
       "files": [
         {
-          "exe": "Setup-BingSearch.exe",
-          "mb": 4,
-          "win": "all",
+          "exe": "Setup-BingSearch-Win10.exe",
+          "mb": 94,
+          "win": "10",
           "minBuild": 17763,
-          "ver": "1.1.40.0",
-          "sha256": "2573613242e84b518637955db1665f444d2aa3c93523abef255137bf9bec5299"
+          "ver": "1.2.162.0",
+          "sha256": "b7fcf31a80ccd23f8b8de444d0acee212fd8a6980a93716426a06fb163e73fdb"
+        },
+        {
+          "exe": "Setup-BingSearch-Win11.exe",
+          "mb": 100,
+          "win": "11",
+          "minBuild": 26100,
+          "ver": "1.2.177.0",
+          "sha256": "d41f1d5a4e8181030b12150afe9d13867175833a139d2a2f46d1ac4b20cdc872"
         }
       ]
     },
@@ -1252,11 +1268,11 @@
       "files": [
         {
           "exe": "Setup-Widgets-Win11.exe",
-          "mb": 197,
+          "mb": 198,
           "win": "11",
           "minBuild": 22000,
-          "ver": "526.21100.40.0",
-          "sha256": "6752a6f5156ce9237204706616cd49b72a0076ced3ce938011087036432f25b0"
+          "ver": "526.28801.60.0",
+          "sha256": "c50b6e99c8c03281a7efbc70d65b81440bdd70be7fa6ce591b42913346cb5b1a"
         }
       ]
     },
@@ -1278,7 +1294,7 @@
           "win": "all",
           "minBuild": 17763,
           "ver": "3223.30905.55001.0",
-          "sha256": "8a94962b654b494b576cbac14c6a05472d772fc2a69441fa79dd5204c52d01a1"
+          "sha256": "181b70119f742a0aab4b01f13b30d8b45130ff1a9c2cc2d590d9cd7332a1b38e"
         }
       ],
       "resigned": true,
@@ -1287,7 +1303,7 @@
         "label": "המקורי של מיקרוסופט",
         "labelEn": "Microsoft's original",
         "mb": 140,
-        "sha256": "8a09f48c8985e072624c03f5fc282db08d784ae5dea9c197458973fc5a83b364"
+        "sha256": "9e4a5d5e8eeb415ac926460ed0c881fa81d78f764dcb269a8a51b7f6166e9d10"
       }
     },
     {
@@ -1309,7 +1325,7 @@
           "win": "all",
           "minBuild": 10586,
           "ver": "18.2003.51105.0",
-          "sha256": "441c60bc0d4a431deed374977abb487b02101fe1385045cd796118b4fcc3e5df"
+          "sha256": "86062dfd86c2fc645bff685fac27e01d44df30e7725643ec58e3205b77832796"
         }
       ],
       "resigned": true,
@@ -1318,7 +1334,7 @@
         "label": "המקורי של מיקרוסופט",
         "labelEn": "Microsoft's original",
         "mb": 14,
-        "sha256": "4e427145d4af5d76b14c2ec9cb427c18552c8a6326a9f1d230c8fa4b78239b30"
+        "sha256": "a75ee13247dd732d0a92d0438d874564f12aa46dda249891442bd92ea63865ad"
       }
     },
     {
@@ -1341,7 +1357,7 @@
           "win": "all",
           "minBuild": 16299,
           "ver": "5.6.0.0",
-          "sha256": "8d06b0aaabd32d130f0093a151ef37c608b2d9ec7f9c1186ee210bc13f8d6f2c"
+          "sha256": "f028ae0f19235f358f69e1ae1c5daf661acb43c883018c78cbc5aea477953dd1"
         }
       ],
       "resigned": true,
@@ -1350,7 +1366,7 @@
         "label": "המקורי של מיקרוסופט",
         "labelEn": "Microsoft's original",
         "mb": 136,
-        "sha256": "c6e6172f21d551aa4300e7ea2816515f5252eec19cad3c416eedc02bf16352e3"
+        "sha256": "dcef3181c3db135f396848c74afd6b35d902cd7c7456ce243887d4f720d65fd3"
       }
     },
     {
@@ -1368,11 +1384,11 @@
       "files": [
         {
           "exe": "Setup-StorePurchase.exe",
-          "mb": 99,
+          "mb": 98,
           "win": "all",
           "minBuild": 18362,
-          "ver": "22607.1401.4.0",
-          "sha256": "70ee518a31719509f133a0a4e70cb972c58d5fd307c3b9dda8d5dd9192a95944"
+          "ver": "22610.1401.2.0",
+          "sha256": "f31e21e1bc00c61df6e57527297b8db7607864f73e4b425924f6ec35ba950c42"
         }
       ]
     },
@@ -1395,15 +1411,15 @@
           "win": "10",
           "minBuild": 19045,
           "ver": "1.25072.59.0",
-          "sha256": "a73acc5420ea52d378b9eb8670170ebd0c84360b386393a6532b4b8467561547"
+          "sha256": "ed06309b2be0e4007fb64386723847728bca11e87bb1c33e839f31f4b385a655"
         },
         {
           "exe": "Setup-CrossDevice-Win11.exe",
-          "mb": 208,
+          "mb": 203,
           "win": "11",
           "minBuild": 22631,
-          "ver": "1.26071.84.0",
-          "sha256": "c8929777854dca2dc743dc767d86b9ba7aebf19b81eff6b26e40b238accb3eed"
+          "ver": "1.26102.73.0",
+          "sha256": "997473639fc4a99b6db8abd21257461e5ff97034068f84ab8f75c1dd4de2766d"
         }
       ]
     },
@@ -1425,7 +1441,7 @@
           "win": "10",
           "minBuild": 18985,
           "ver": "4.1901.60404.0",
-          "sha256": "0b0f603a422194f482697f3420fbb59a578c721afbb6719cbc7529c975b9a709"
+          "sha256": "399d8af1b1154327fc1dc623823d9307118c885e2b5819a6d8b0ef8c7db1086b"
         },
         {
           "exe": "Setup-Messaging-Win11.exe",
@@ -1433,7 +1449,7 @@
           "win": "11",
           "minBuild": 22000,
           "ver": "5.1901.60431.0",
-          "sha256": "37396b7979278d098c3001a6d7820b56bd21e3682948270895451a40eb06bdae"
+          "sha256": "17cd50650441e94dcb5fc5c701c62bd2c2ad5ccf108e77b34d1118c047f62228"
         }
       ]
     },
@@ -1456,7 +1472,7 @@
           "win": "all",
           "minBuild": 19041,
           "ver": "0.1800.625.0",
-          "sha256": "55e54d6878b76e70c78e44e219ac060ad3363f784d7c247d63c60b014b6bd503"
+          "sha256": "77494e63660cb7a3e9a513cb9b3faced7229b0ab508a98c592123dd1abc3af92"
         }
       ]
     },
@@ -2399,7 +2415,7 @@
         "source": "official",
         "note": "קובץ השפה הרשמי של voidtools נמצא כבר בתוך המתקין שלהם, וההתקנה הרגילה שואלת באיזו שפה — במחשב עברי היא יוצאת בעברית. הקובץ הזה מריץ את אותו מתקין בשקט ובוחר עברית מראש, כך שהתוכנה נפתחת בעברית גם במחשב שאינו בעברית.",
         "noteEn": "voidtools already ships its official language file inside its own installer, and a normal install asks which language to use - on a Hebrew machine it comes out Hebrew. This build runs that same installer silently and picks Hebrew in advance, so the program opens in Hebrew on a non-Hebrew machine too.",
-        "sha256": "007ff5af29a315384cd6f203af8731a3de9eaf8fb5aa34c8381fc01fe1069dea"
+        "sha256": "e910dd4813c46c51ee9becb8570323fe434b62dd70667c26d898d0aca69898d7"
       },
       "icon": "icons/w32real/Everything.png",
       "color": "#d8551b",
