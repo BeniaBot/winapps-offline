@@ -5,6 +5,6 @@
   "BeniaBot/Csharf": { "version": "v2.5", "asset": "Csharf.bat", "bytes": 105271 },
   "BeniaBot/wolf-sheep-cabbage": { "version": "v1.1", "asset": "WolfSheepCabbage.html", "bytes": 624597 },
   "BeniaBot/eliza": { "version": "v1.1", "asset": "ELIZA.exe", "bytes": 5345792 },
-  "BeniaBot/nekudot": { "version": "v0.8.6", "asset": "NekuDot-Full.exe", "bytes": 227568767 },
+  "BeniaBot/nekudot": { "version": "v0.9.0", "asset": "NekuDot-Full.exe", "bytes": 227578693 },
   "BeniaBot/orbitap": { "version": "v1.0.0", "asset": "orbitap.html", "bytes": 134743 }
 }
