@@ -1,10 +1,15 @@
 {
-  "BeniaBot/subtext": { "version": "v0.9.0", "asset": "Subtext.exe", "bytes": 30419351 },
-  "BeniaBot/tiknick": { "version": "v0.9.8", "asset": "TikNick-Setup.exe", "bytes": 21582583 },
-  "BeniaBot/2049": { "version": "v1.9.3", "asset": "2049_Setup.exe", "bytes": 19413084 },
-  "BeniaBot/Csharf": { "version": "v2.5", "asset": "Csharf.bat", "bytes": 105271 },
-  "BeniaBot/wolf-sheep-cabbage": { "version": "v1.1", "asset": "WolfSheepCabbage.html", "bytes": 624597 },
-  "BeniaBot/eliza": { "version": "v1.1", "asset": "ELIZA.exe", "bytes": 5345792 },
-  "BeniaBot/nekudot": { "version": "v0.9.0", "asset": "NekuDot-Full.exe", "bytes": 227578693 },
-  "BeniaBot/orbitap": { "version": "v1.0.0", "asset": "orbitap.html", "bytes": 134743 }
+  "BeniaBot/subtext|Subtext.exe": { "version": "v0.9.0", "asset": "Subtext.exe", "bytes": 30419351 },
+  "BeniaBot/tiknick|TikNick-Setup.exe": { "version": "v0.9.8", "asset": "TikNick-Setup.exe", "bytes": 21582583 },
+  "BeniaBot/2049|2049_Setup.exe": { "version": "v1.9.3", "asset": "2049_Setup.exe", "bytes": 19413084 },
+  "BeniaBot/Csharf|Csharf.bat": { "version": "v2.5", "asset": "Csharf.bat", "bytes": 105271 },
+  "BeniaBot/wolf-sheep-cabbage|WolfSheepCabbage.html": { "version": "v1.1", "asset": "WolfSheepCabbage.html", "bytes": 624597 },
+  "BeniaBot/eliza|ELIZA.exe": { "version": "v1.1", "asset": "ELIZA.exe", "bytes": 5345792 },
+  "BeniaBot/nekudot|NekuDot-Full.exe": { "version": "v0.9.0", "asset": "NekuDot-Full.exe", "bytes": 227578693 },
+  "BeniaBot/nekudot|NekuDot-Setup.exe": { "version": "v0.9.0", "asset": "NekuDot-Setup.exe", "bytes": 7155231 },
+  "BeniaBot/nekudot|NekuDot-Model.exe": { "version": "v0.9.0", "asset": "NekuDot-Model.exe", "bytes": 222587824 },
+  "BeniaBot/nekudot|NekuDot-Portable.zip": { "version": "v0.9.0", "asset": "NekuDot-Portable.zip", "bytes": 5900581 },
+  "BeniaBot/nekudot|NekuDot-Portable-Full.zip": { "version": "v0.9.0", "asset": "NekuDot-Portable-Full.zip", "bytes": 232783259 },
+  "BeniaBot/nekudot|NekuDot-Win7.exe": { "version": "win7-0.9.0", "asset": "NekuDot-Win7.exe", "bytes": 128382643 },
+  "BeniaBot/orbitap|orbitap.html": { "version": "v1.0.0", "asset": "orbitap.html", "bytes": 134743 }
 }
