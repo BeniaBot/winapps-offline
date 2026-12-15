@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "apps": [
     {
       "he": "פנקס רשימות",
@@ -6449,6 +6449,35 @@
       "silent": "-auto"
     },
     {
+      "he": "Video2Audio",
+      "en": "Video2Audio",
+      "net": false,
+      "w32": true,
+      "cat": "מדיה",
+      "desc": "ממיר וידאו לשמע — MP3 או WAV, גם הרבה קבצים בבת אחת, וגם בקליק ימני על הקובץ. בעברית, ו-ffmpeg כבר בפנים.",
+      "color": "#e0569b",
+      "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/Video2Audio-setup.exe",
+      "match": "Video2Audio-setup.exe",
+      "files": [
+        {
+          "exe": "Video2Audio-setup.exe",
+          "mb": 3,
+          "win": "all",
+          "minBuild": 0,
+          "ver": ""
+        }
+      ],
+      "descEn": "Turns video into audio - MP3 or WAV, many files at once, also from a right-click on the file. In Hebrew, with ffmpeg built in.",
+      "enName": "Video2Audio",
+      "heb": true,
+      "repo": "egozkokus/Video2Audio",
+      "relver": "apps-v1",
+      "origin": "community",
+      "note": "בווינדוס 11 הפקודה \"המר באמצעות Video2Audio...\" נמצאת בקליק ימני תחת \"הצג אפשרויות נוספות\". התוכנה לא משנה את הנגן שפותח קבצי וידאו.",
+      "noteEn": "On Windows 11 the \"Convert with Video2Audio...\" command sits under \"Show more options\" in the right-click menu. It does not change which player opens video files.",
+      "silent": "/S"
+    },
+    {
       "he": "Csharf",
       "en": "Csharf",
       "net": false,
@@ -6627,6 +6656,7 @@
       "descEn": "The first chatbot in history, from 1966, as a Windows program - and in Hebrew. One file, no install, no network. Built here",
       "enName": "Eliza",
       "color": "#4bb3a0",
+      "icon": "icons/w32png/Eliza.png",
       "heb": true,
       "langMode": "in-app-picker",
       "langHow": "בהגדרות, בלשונית \"התוכנה\", יש שורה \"שפת הממשק\" עם שני כפתורים: עברית ואנגלית. הכול עובר מיד, כולל כיוון הכתיבה.",
@@ -6661,8 +6691,40 @@
       "note": "הגרסה המלאה, עם מנוע הניקוד בפנים — מתאימה למחשב בלי אינטרנט. Windows 10 ו-11, 64 ביט.",
       "noteEn": "The full edition, with the pointing engine inside - right for a PC with no internet. Windows 10 and 11, 64-bit.",
       "cat": "יצירה ועבודה",
+      "alt": {
+        "label": "הרגילה — קטנה, המנוע המלא יורד מתוכה כשרוצים",
+        "labelEn": "Standard - small; the full engine downloads from inside it when wanted",
+        "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/NekuDot-Setup.exe",
+        "mb": 7
+      },
+      "more": [
+        {
+          "label": "המנוע המלא לבד — להוספה לרגילה במחשב בלי אינטרנט",
+          "labelEn": "The full engine alone - to add to the standard one offline",
+          "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/NekuDot-Model.exe",
+          "mb": 212
+        },
+        {
+          "label": "ניידת — בלי התקנה ובלי הרשאות מנהל (בלי התוסף לוורד)",
+          "labelEn": "Portable - no install, no admin rights (no Word add-in)",
+          "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/NekuDot-Portable.zip",
+          "mb": 6
+        },
+        {
+          "label": "ניידת מלאה — הניידת עם המנוע המלא",
+          "labelEn": "Portable, full - the portable one with the full engine",
+          "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/NekuDot-Portable-Full.zip",
+          "mb": 222
+        },
+        {
+          "label": "ווינדוס 7 ו-8, וגם ווינדוס 10 של 32 ביט",
+          "labelEn": "Windows 7 and 8, and 32-bit Windows 10",
+          "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/NekuDot-Win7.exe",
+          "mb": 122
+        }
+      ],
       "repo": "BeniaBot/nekudot",
-      "relver": "v0.8.6",
+      "relver": "v0.9.0",
       "silent": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
     },
     {

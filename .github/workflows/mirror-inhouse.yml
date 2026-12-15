@@ -62,10 +62,19 @@ jobs:
           [ -f "$prev" ] || prev=/dev/null
           echo '{' > mirror.new
           first=1
-          # repo:asset-to-take:name-to-publish-it-under
-          while IFS=: read -r repo want as; do
+          # repo:asset-to-take:name-to-publish-it-under[:tag-prefix]
+          # One repository may give several files (NekuDot ships six editions), so each copy is
+          # remembered under "repo|name", not under the repository alone. A tag prefix picks the
+          # newest release whose tag starts with it instead of "latest" - NekuDot's Windows 7
+          # edition is a release of its own beside the main one.
+          while IFS=: read -r repo want as tp; do
             [ -z "$repo" ] && continue
-            rel=$(gh api "repos/$repo/releases/latest" 2>/dev/null || echo '')
+            key="$repo|$as"
+            if [ -n "${tp:-}" ]; then
+              rel=$(gh api "repos/$repo/releases?per_page=30" 2>/dev/null | jq -c --arg p "$tp" '[.[] | select(.draft | not) | select(.tag_name | startswith($p))][0] // empty' || echo '')
+            else
+              rel=$(gh api "repos/$repo/releases/latest" 2>/dev/null || echo '')
+            fi
             [ -z "$rel" ] && { echo "no release for $repo"; continue; }
             tag=$(echo "$rel" | jq -r '.tag_name')
             # a name with * in it is a pattern: NekuDot puts its version in every file name
@@ -73,15 +82,17 @@ jobs:
             url=$(echo "$rel" | jq -r --arg re "$re" '[.assets[] | select(.name | test($re))][0].url')
             if [ -z "$url" ] || [ "$url" = "null" ]; then echo "no asset $want in $repo $tag"; continue; fi
             # same tag as last time, and the file is actually sitting in our release: nothing to do
-            had=$(jq -r --arg r "$repo" '.[$r].version // ""' "$prev" 2>/dev/null || echo '')
-            hadsz=$(jq -r --arg r "$repo" '.[$r].bytes // ""' "$prev" 2>/dev/null || echo '')
+            # the old file kept one entry per repository; read it too, or the first run after the
+            # change would fetch and re-upload every copy and reset every download counter
+            had=$(jq -r --arg k "$key" --arg r "$repo" --arg a "$as" '.[$k].version // (if (.[$r].asset? // "") == $a then .[$r].version else "" end) // ""' "$prev" 2>/dev/null || echo '')
+            hadsz=$(jq -r --arg k "$key" --arg r "$repo" --arg a "$as" '.[$k].bytes // (if (.[$r].asset? // "") == $a then .[$r].bytes else "" end) // ""' "$prev" 2>/dev/null || echo '')
             live=$(gh release view apps-v1 --repo "$GITHUB_REPOSITORY" --json assets \
                      -q "[.assets[] | select(.name==\"$as\")] | length" 2>/dev/null || echo 0)
             if [ "$had" = "$tag" ] && [ -n "$had" ] && [ "$live" != "0" ]; then
               echo "$repo still on $tag -> $as unchanged, left alone (counter keeps running)"
               [ $first -eq 0 ] && echo ',' >> mirror.new
               first=0
-              printf '  "%s": { "version": "%s", "asset": "%s", "bytes": %s }' "$repo" "$tag" "$as" "${hadsz:-0}" >> mirror.new
+              printf '  "%s": { "version": "%s", "asset": "%s", "bytes": %s }' "$key" "$tag" "$as" "${hadsz:-0}" >> mirror.new
               continue
             fi
             curl -sL -H "Accept: application/octet-stream" -H "Authorization: Bearer $GH_TOKEN" "$url" -o "out/$as"
@@ -91,7 +102,7 @@ jobs:
             echo "$repo $tag -> $as ($sz bytes)"
             [ $first -eq 0 ] && echo ',' >> mirror.new
             first=0
-            printf '  "%s": { "version": "%s", "asset": "%s", "bytes": %s }' "$repo" "$tag" "$as" "$sz" >> mirror.new
+            printf '  "%s": { "version": "%s", "asset": "%s", "bytes": %s }' "$key" "$tag" "$as" "$sz" >> mirror.new
           done <<'LIST'
           BeniaBot/subtext:Subtext.exe:Subtext.exe
           BeniaBot/tiknick:TikNick-Setup.exe:TikNick-Setup.exe
@@ -100,6 +111,11 @@ jobs:
           BeniaBot/wolf-sheep-cabbage:WolfSheepCabbage.html:WolfSheepCabbage.html
           BeniaBot/eliza:ELIZA.exe:ELIZA.exe
           BeniaBot/nekudot:NekuDot-*-Full.exe:NekuDot-Full.exe
+          BeniaBot/nekudot:NekuDot-*-Setup.exe:NekuDot-Setup.exe
+          BeniaBot/nekudot:NekuDot-*-Model.exe:NekuDot-Model.exe
+          BeniaBot/nekudot:NekuDot-*-Portable.zip:NekuDot-Portable.zip
+          BeniaBot/nekudot:NekuDot-*-Portable-Full.zip:NekuDot-Portable-Full.zip
+          BeniaBot/nekudot:NekuDot-*-Win7.exe:NekuDot-Win7.exe:win7-
           BeniaBot/orbitap:orbitap.html:orbitap.html
           LIST
           printf '\n}\n' >> mirror.new
