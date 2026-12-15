@@ -21,13 +21,13 @@
  },
  "disc-kit.zip": {
   "carry": 1,
-  "seen": 16,
-  "total": 17
+  "seen": 27,
+  "total": 28
  },
  "disc-runtime.zip": {
   "carry": 0,
-  "seen": 18,
-  "total": 18
+  "seen": 29,
+  "total": 29
  },
  "ELIZA.exe": {
   "carry": 1,
@@ -36,28 +36,28 @@
  },
  "IsoBuilder.exe": {
   "carry": 61,
-  "seen": 2,
-  "total": 63
+  "seen": 6,
+  "total": 67
  },
  "NekuDot-Full.exe": {
   "carry": 0,
-  "seen": 2,
-  "total": 2
+  "seen": 7,
+  "total": 7
  },
  "OCR-Hebrew-Yiddish-ABBYY.exe": {
   "carry": 0,
-  "seen": 1,
-  "total": 1
+  "seen": 6,
+  "total": 6
  },
  "OCR-Hebrew-Yiddish.exe": {
   "carry": 0,
-  "seen": 0,
-  "total": 0
+  "seen": 5,
+  "total": 5
  },
  "orbitap.html": {
   "carry": 0,
-  "seen": 2,
-  "total": 2
+  "seen": 7,
+  "total": 7
  },
  "Setup-3DViewer-Original.exe": {
   "carry": 14,
@@ -121,8 +121,8 @@
  },
  "Setup-Clipchamp.exe": {
   "carry": 63,
-  "seen": 0,
-  "total": 63
+  "seen": 1,
+  "total": 64
  },
  "Setup-Clock.exe": {
   "carry": 49,
@@ -151,8 +151,8 @@
  },
  "Setup-Everything-Hebrew.exe": {
   "carry": 8,
-  "seen": 0,
-  "total": 8
+  "seen": 1,
+  "total": 9
  },
  "Setup-Family.exe": {
   "carry": 31,
@@ -181,8 +181,8 @@
  },
  "Setup-Hebrew.exe": {
   "carry": 0,
-  "seen": 50,
-  "total": 50
+  "seen": 52,
+  "total": 52
  },
  "Setup-HEIFExtension.exe": {
   "carry": 49,
@@ -431,23 +431,23 @@
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
-  "seen": 2,
-  "total": 2
+  "seen": 8,
+  "total": 8
  },
  "Setup-Theme-Mountains.exe": {
   "carry": 0,
-  "seen": 1,
-  "total": 1
+  "seen": 6,
+  "total": 6
  },
  "Setup-Theme-Space.exe": {
   "carry": 0,
-  "seen": 2,
-  "total": 2
+  "seen": 7,
+  "total": 7
  },
  "Setup-Theme-Water.exe": {
   "carry": 0,
-  "seen": 2,
-  "total": 2
+  "seen": 7,
+  "total": 7
  },
  "Setup-ToDo.exe": {
   "carry": 69,
@@ -456,8 +456,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 87,
-  "total": 92
+  "seen": 89,
+  "total": 94
  },
  "Setup-Translator-Original.exe": {
   "carry": 22,
@@ -471,8 +471,8 @@
  },
  "Setup-VP9Extension.exe": {
   "carry": 58,
-  "seen": 0,
-  "total": 58
+  "seen": 1,
+  "total": 59
  },
  "Setup-Weather.exe": {
   "carry": 50,
@@ -521,13 +521,13 @@
  },
  "Subtext.exe": {
   "carry": 0,
-  "seen": 1,
-  "total": 1
+  "seen": 6,
+  "total": 6
  },
  "SubtitleStudio.exe": {
   "carry": 2,
-  "seen": 23,
-  "total": 25
+  "seen": 24,
+  "total": 26
  },
  "System-Components-All.exe": {
   "carry": 0,
@@ -541,8 +541,8 @@
  },
  "UsageTimer.exe": {
   "carry": 0,
-  "seen": 3,
-  "total": 3
+  "seen": 7,
+  "total": 7
  },
  "VC2005-x64.exe": {
   "carry": 0,
@@ -606,18 +606,18 @@
  },
  "WINAPPS-W10-CORE.iso": {
   "carry": 10,
-  "seen": 20,
-  "total": 30
+  "seen": 27,
+  "total": 37
  },
  "WINAPPS-W11-CORE.iso": {
   "carry": 33,
-  "seen": 43,
-  "total": 76
+  "seen": 52,
+  "total": 85
  },
  "WolfSheepCabbage.html": {
   "carry": 12,
-  "seen": 34,
-  "total": 46
+  "seen": 35,
+  "total": 47
  },
  "#87b32f25445b2575": {
   "carry": 8,
