@@ -2068,8 +2068,11 @@ function markPopular() {
   if (scored.length < 25) { POPULAR = null; return; }
   scored.sort((x, y) => y.n - x.n);
   const mid = scored[Math.floor(scored.length / 2)].n;
-  const floor = Math.max(10, mid * 3);
-  const winners = scored.filter(x => x.n >= floor).slice(0, 6);
+  /* Three times the middle left one card marked (Maps) once the field grew: the median is now
+     in the thirties, and the whole top of the shop sits at twice that. 1.75x and eight cards
+     marks the leaders without handing it to the crowd behind them. */
+  const floor = Math.max(10, mid * 1.75);
+  const winners = scored.filter(x => x.n >= floor).slice(0, 8);
   POPULAR = null;
   if (!winners.length) return;
   POPULAR = {};

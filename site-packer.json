@@ -5732,7 +5732,7 @@
       "cat": "תורה ולימוד",
       "desc": "תוסף לוורד לעימוד ספרי קודש, ואיתו תוכנת עיון עצמאית \"כתבי הקודש\".",
       "color": "#8a5a2b",
-      "url": "https://github.com/KleiKodesh/KleiKodeshProject/releases/download/v11.0.2/KleiKodeshSetup-v11.0.2.exe",
+      "url": "https://github.com/KleiKodesh/KleiKodeshProject/releases/download/v11.1.1/KleiKodeshSetup-v11.1.1.exe",
       "match": "KleiKodeshSetup-*.exe",
       "files": [
         {
@@ -5749,7 +5749,7 @@
       "heb": true,
       "langMode": "hebrew-only",
       "repo": "KleiKodesh/KleiKodeshProject",
-      "relver": "v11.0.2",
+      "relver": "v11.1.1",
       "needs": [
         "NetFx481",
         "WebView2"

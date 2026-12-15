@@ -3475,7 +3475,7 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/KleiKodesh/KleiKodeshProject/releases/download/v11.0.2/KleiKodeshSetup-v11.0.2.exe",
+      "url": "https://github.com/KleiKodesh/KleiKodeshProject/releases/download/v11.1.1/KleiKodeshSetup-v11.1.1.exe",
       "match": "KleiKodeshSetup-*.exe",
       "silent": "SHOW:",
       "alt": {
@@ -3499,7 +3499,7 @@
         "WebView2"
       ],
       "origin": "community",
-      "relver": "v11.0.2",
+      "relver": "v11.1.1",
       "files": [
         {
           "exe": "KleiKodeshSetup-*.exe",
