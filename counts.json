@@ -11,23 +11,23 @@
  },
  "CapsFix-5.exe": {
   "carry": 0,
-  "seen": 28,
-  "total": 28
+  "seen": 29,
+  "total": 29
  },
  "Csharf.bat": {
   "carry": 15,
-  "seen": 12,
-  "total": 27
+  "seen": 13,
+  "total": 28
  },
  "disc-kit.zip": {
   "carry": 1,
-  "seen": 27,
-  "total": 28
+  "seen": 30,
+  "total": 31
  },
  "disc-runtime.zip": {
   "carry": 0,
-  "seen": 29,
-  "total": 29
+  "seen": 32,
+  "total": 32
  },
  "ELIZA.exe": {
   "carry": 1,
@@ -43,6 +43,31 @@
   "carry": 7,
   "seen": 0,
   "total": 7
+ },
+ "NekuDot-Model.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "NekuDot-Portable-Full.zip": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "NekuDot-Portable.zip": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "NekuDot-Setup.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
+ "NekuDot-Win7.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
  },
  "OCR-Hebrew-Yiddish-ABBYY.exe": {
   "carry": 0,
@@ -261,8 +286,8 @@
  },
  "Setup-OfficeHub.exe": {
   "carry": 48,
-  "seen": 0,
-  "total": 48
+  "seen": 1,
+  "total": 49
  },
  "Setup-OneNote.exe": {
   "carry": 48,
@@ -366,8 +391,8 @@
  },
  "Setup-RemoteDesktop.exe": {
   "carry": 33,
-  "seen": 0,
-  "total": 33
+  "seen": 1,
+  "total": 34
  },
  "Setup-SnippingTool-Win10.exe": {
   "carry": 33,
@@ -411,8 +436,8 @@
  },
  "Setup-Sway.exe": {
   "carry": 39,
-  "seen": 0,
-  "total": 39
+  "seen": 1,
+  "total": 40
  },
  "Setup-Sysinternals.exe": {
   "carry": 4,
@@ -431,13 +456,13 @@
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
-  "seen": 9,
-  "total": 9
+  "seen": 10,
+  "total": 10
  },
  "Setup-Theme-Mountains.exe": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "Setup-Theme-Space.exe": {
   "carry": 0,
@@ -446,8 +471,8 @@
  },
  "Setup-Theme-Water.exe": {
   "carry": 0,
-  "seen": 8,
-  "total": 8
+  "seen": 9,
+  "total": 9
  },
  "Setup-ToDo.exe": {
   "carry": 69,
@@ -526,8 +551,8 @@
  },
  "SubtitleStudio.exe": {
   "carry": 2,
-  "seen": 24,
-  "total": 26
+  "seen": 27,
+  "total": 29
  },
  "System-Components-All.exe": {
   "carry": 0,
@@ -616,8 +641,8 @@
  },
  "WolfSheepCabbage.html": {
   "carry": 12,
-  "seen": 35,
-  "total": 47
+  "seen": 36,
+  "total": 48
  },
  "#87b32f25445b2575": {
   "carry": 8,
