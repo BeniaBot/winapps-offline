@@ -498,8 +498,19 @@
   .bar2 { position: sticky; top: 58px; z-index: 30; padding: 12px 0;
           background: rgba(15,20,32,.94); }
   :root.light .bar2 { background: rgba(238,241,246,.96); }
-  .bar2 .row { display: flex; gap: 8px; align-items: center; overflow-x: auto; scrollbar-width: none; }
-  .bar2 .row::-webkit-scrollbar { display: none; }
+  /* The row is twice as wide as a laptop screen, and with its scrollbar hidden a mouse had no way
+     to the categories at the far end ("אי אפשר לגרור", from a report). A thin bar in the page's
+     own tint, brighter on hover; the script below adds drag and wheel. */
+  .bar2 .row { display: flex; gap: 8px; align-items: center; overflow-x: auto;
+               scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.14) transparent; padding-bottom: 4px; }
+  .bar2 .row:hover { scrollbar-color: rgba(255,255,255,.32) transparent; }
+  :root.light .bar2 .row { scrollbar-color: rgba(0,0,0,.16) transparent; }
+  :root.light .bar2 .row:hover { scrollbar-color: rgba(0,0,0,.34) transparent; }
+  .bar2 .row::-webkit-scrollbar { height: 5px; }
+  .bar2 .row::-webkit-scrollbar-thumb { background: rgba(255,255,255,.14); border-radius: 9px; }
+  .bar2 .row:hover::-webkit-scrollbar-thumb { background: rgba(255,255,255,.32); }
+  :root.light .bar2 .row::-webkit-scrollbar-thumb { background: rgba(0,0,0,.16); }
+  .bar2 .row.dragging { cursor: grabbing; user-select: none; }
   .chip { white-space: nowrap; font-size: .88rem; font-weight: 500; color: var(--muted);
           background: var(--tile); border: 1px solid var(--stroke); border-radius: 999px;
           padding: 6px 16px; cursor: pointer; }
@@ -1598,6 +1609,7 @@ const EN = {
   'אין מונה — הקובץ יורד מהאתר של היצרן ולא דרכנו':
     'No counter — this file downloads from the maker\'s own site, not through us',
   'פופולרי': 'Popular',
+  'אפשר לצרף כאן רק את קובץ הטקסט שהכלי יוצר. תמונה אי אפשר לשלוח מכאן - כתבו במילים מה רואים על המסך.': 'Only the text file the tool makes can be attached here. A picture cannot be sent from here - describe in words what is on the screen.',
   'מהנפוצות להורדה כאן': 'Among the most downloaded here',
   'לתרומה לפרוייקט': 'Contribute to the project',
   '🙏 תודה — אבל באמת אין צורך': '🙏 Thank you — but there is really no need',
@@ -2981,11 +2993,23 @@ let REPORT = null;
   file.onchange = () => {
     const f = file.files && file.files[0];
     if (!f) return;
+    /* Only the tool's text report can travel: the relay takes text, not files. A screenshot was
+       attached once, read as text and mailed as a page of binary garbage - and the sender was
+       told "✓ צורף". Refuse anything that is not text, and say what to do instead. */
+    const notText = () => {
+      REPORT = null; file.value = '';
+      hint.style.color = 'var(--err)';
+      hint.textContent = T('אפשר לצרף כאן רק את קובץ הטקסט שהכלי יוצר. תמונה אי אפשר לשלוח מכאן - כתבו במילים מה רואים על המסך.');
+    };
+    if (/^(image|video|audio)\//.test(f.type || '') || /\.(png|jpe?g|gif|bmp|webp|heic|pdf|zip|exe)$/i.test(f.name)) { notText(); return; }
     // a whole log would be refused by the relay; the tail is where the failure is anyway
     const CAP = 60000;
     const r = new FileReader();
     r.onload = () => {
       let t = String(r.result || '');
+      // a binary file read as text: NUL bytes, or a lot of replacement characters
+      const junk = (t.slice(0, 4000).match(/[\u0000\uFFFD]/g) || []).length;
+      if (junk > 20) { notText(); return; }
       const cut = t.length > CAP;
       if (cut) t = t.slice(-CAP);
       REPORT = { name: f.name, text: t, cut: cut };
@@ -3150,6 +3174,37 @@ askBtn.onclick = () => {
 
 const topBtn = document.getElementById('top-btn');
 topBtn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+/* The category row: drag it with the mouse, and let an ordinary wheel move it sideways. A drag
+   longer than a few pixels swallows the click that ends it, so letting go never opens a category. */
+document.querySelectorAll('.bar2 .row').forEach(row => {
+  let down = null, moved = false;
+  row.addEventListener('pointerdown', e => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    down = { x: e.clientX, left: row.scrollLeft }; moved = false;
+  });
+  addEventListener('pointermove', e => {
+    if (!down) return;
+    const dx = e.clientX - down.x;
+    if (!moved && Math.abs(dx) < 6) return;
+    moved = true; row.classList.add('dragging');
+    row.scrollLeft = down.left - dx;
+  });
+  addEventListener('pointerup', () => {
+    if (!down) return;
+    down = null; row.classList.remove('dragging');
+    if (!moved) return;
+    // a drag that ends outside the row fires no click there; never leave the trap set for a real one
+    const eat = ev => { ev.stopPropagation(); ev.preventDefault(); };
+    row.addEventListener('click', eat, { capture: true, once: true });
+    setTimeout(() => row.removeEventListener('click', eat, { capture: true }), 0);
+  });
+  row.addEventListener('wheel', e => {
+    if (row.scrollWidth <= row.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    const before = row.scrollLeft;
+    row.scrollLeft -= e.deltaY;   // RTL: down moves on toward the far (left) end
+    if (row.scrollLeft !== before) e.preventDefault();
+  }, { passive: false });
+});
 addEventListener('scroll', () => topBtn.classList.toggle('show', scrollY > 900), { passive: true });
 
 /* the URL a given download button really points at - the one place that decides it,
