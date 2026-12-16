@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "apps": [
     {
       "he": "פנקס רשימות",
@@ -4210,6 +4210,9 @@
       "noteEn": "On Windows 11 the \"Convert with Video2Audio...\" command sits under \"Show more options\" in the right-click menu. It does not change which player opens video files.",
       "note": "בווינדוס 11 הפקודה \"המר באמצעות Video2Audio...\" נמצאת בקליק ימני תחת \"הצג אפשרויות נוספות\". התוכנה לא משנה את הנגן שפותח קבצי וידאו.",
       "cat": "מדיה",
+      "needs": [
+        "WebView2"
+      ],
       "origin": "community",
       "relver": "apps-v1",
       "files": [
@@ -4253,7 +4256,7 @@
       "net": false,
       "custom": true,
       "heb": true,
-      "silent": "/VERYSILENT /NORESTART",
+      "silent": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART",
       "repo": "BeniaBot/tiknick",
       "icon": "icons/w32png/TikNick.png",
       "color": "#f59e0b",
@@ -4280,7 +4283,7 @@
       "net": false,
       "custom": true,
       "heb": true,
-      "silent": "/VERYSILENT /NORESTART",
+      "silent": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART",
       "repo": "BeniaBot/2049",
       "icon": "icons/w32png/Game2049.png",
       "color": "#edc22e",

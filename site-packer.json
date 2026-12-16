@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "apps": [
     {
       "he": "פנקס רשימות",
@@ -6472,6 +6472,9 @@
       "heb": true,
       "repo": "egozkokus/Video2Audio",
       "relver": "apps-v1",
+      "needs": [
+        "WebView2"
+      ],
       "origin": "community",
       "note": "בווינדוס 11 הפקודה \"המר באמצעות Video2Audio...\" נמצאת בקליק ימני תחת \"הצג אפשרויות נוספות\". התוכנה לא משנה את הנגן שפותח קבצי וידאו.",
       "noteEn": "On Windows 11 the \"Convert with Video2Audio...\" command sits under \"Show more options\" in the right-click menu. It does not change which player opens video files.",
@@ -6529,7 +6532,7 @@
       "cat": "תקשורת",
       "repo": "BeniaBot/tiknick",
       "relver": "v0.9.8",
-      "silent": "/VERYSILENT /NORESTART"
+      "silent": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
     },
     {
       "he": "2049",
@@ -6555,7 +6558,7 @@
       "cat": "נוספות",
       "repo": "BeniaBot/2049",
       "relver": "v1.9.3",
-      "silent": "/VERYSILENT /NORESTART"
+      "silent": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
     },
     {
       "he": "Subtext",
