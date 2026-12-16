@@ -246,8 +246,8 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 47,
-  "total": 163
+  "seen": 48,
+  "total": 164
  },
  "Setup-MediaPlayer.exe": {
   "carry": 53,
@@ -316,8 +316,8 @@
  },
  "Setup-PCManager.exe": {
   "carry": 54,
-  "seen": 1,
-  "total": 55
+  "seen": 2,
+  "total": 56
  },
  "Setup-People.exe": {
   "carry": 36,
@@ -456,23 +456,23 @@
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
-  "seen": 10,
-  "total": 10
+  "seen": 15,
+  "total": 15
  },
  "Setup-Theme-Mountains.exe": {
   "carry": 0,
-  "seen": 8,
-  "total": 8
+  "seen": 13,
+  "total": 13
  },
  "Setup-Theme-Space.exe": {
   "carry": 0,
-  "seen": 8,
-  "total": 8
+  "seen": 13,
+  "total": 13
  },
  "Setup-Theme-Water.exe": {
   "carry": 0,
-  "seen": 9,
-  "total": 9
+  "seen": 13,
+  "total": 13
  },
  "Setup-ToDo.exe": {
   "carry": 69,
@@ -481,8 +481,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 90,
-  "total": 95
+  "seen": 91,
+  "total": 96
  },
  "Setup-Translator-Original.exe": {
   "carry": 22,
@@ -501,8 +501,8 @@
  },
  "Setup-Weather.exe": {
   "carry": 50,
-  "seen": 1,
-  "total": 51
+  "seen": 2,
+  "total": 52
  },
  "Setup-WebpExtension.exe": {
   "carry": 64,
@@ -536,8 +536,8 @@
  },
  "SilentInstall.exe": {
   "carry": 35,
-  "seen": 1,
-  "total": 36
+  "seen": 4,
+  "total": 39
  },
  "StoreShell.exe": {
   "carry": 0,
@@ -631,18 +631,18 @@
  },
  "WINAPPS-W10-CORE.iso": {
   "carry": 10,
-  "seen": 27,
-  "total": 37
+  "seen": 28,
+  "total": 38
  },
  "WINAPPS-W11-CORE.iso": {
   "carry": 33,
-  "seen": 52,
-  "total": 85
+  "seen": 53,
+  "total": 86
  },
  "WolfSheepCabbage.html": {
   "carry": 12,
-  "seen": 36,
-  "total": 48
+  "seen": 38,
+  "total": 50
  },
  "#87b32f25445b2575": {
   "carry": 8,
