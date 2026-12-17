@@ -1,7 +1,7 @@
 {
  "2049_Setup.exe": {
-  "carry": 25,
-  "seen": 5,
+  "carry": 30,
+  "seen": 0,
   "total": 30
  },
  "AnyDesk-5.2.1.exe": {
@@ -21,13 +21,13 @@
  },
  "disc-kit.zip": {
   "carry": 37,
-  "seen": 2,
-  "total": 39
+  "seen": 4,
+  "total": 41
  },
  "disc-runtime.zip": {
   "carry": 0,
-  "seen": 39,
-  "total": 39
+  "seen": 41,
+  "total": 41
  },
  "ELIZA.exe": {
   "carry": 1,
@@ -41,8 +41,8 @@
  },
  "NekuDot-Full.exe": {
   "carry": 7,
-  "seen": 1,
-  "total": 8
+  "seen": 2,
+  "total": 9
  },
  "NekuDot-Model.exe": {
   "carry": 0,
@@ -71,13 +71,13 @@
  },
  "OCR-Hebrew-Yiddish-ABBYY.exe": {
   "carry": 0,
-  "seen": 8,
-  "total": 8
+  "seen": 10,
+  "total": 10
  },
  "OCR-Hebrew-Yiddish.exe": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "orbitap.html": {
   "carry": 0,
@@ -141,8 +141,8 @@
  },
  "Setup-Camera.exe": {
   "carry": 50,
-  "seen": 1,
-  "total": 51
+  "seen": 2,
+  "total": 52
  },
  "Setup-Clipchamp.exe": {
   "carry": 63,
@@ -151,8 +151,8 @@
  },
  "Setup-Clock.exe": {
   "carry": 49,
-  "seen": 1,
-  "total": 50
+  "seen": 2,
+  "total": 51
  },
  "Setup-Copilot.exe": {
   "carry": 31,
@@ -246,8 +246,8 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 49,
-  "total": 165
+  "seen": 52,
+  "total": 168
  },
  "Setup-MediaPlayer.exe": {
   "carry": 53,
@@ -316,13 +316,13 @@
  },
  "Setup-PCManager-Hebrew.exe": {
   "carry": 27,
-  "seen": 22,
-  "total": 49
+  "seen": 23,
+  "total": 50
  },
  "Setup-PCManager.exe": {
   "carry": 54,
-  "seen": 3,
-  "total": 57
+  "seen": 4,
+  "total": 58
  },
  "Setup-People.exe": {
   "carry": 36,
@@ -341,8 +341,8 @@
  },
  "Setup-Photos-Win10.exe": {
   "carry": 0,
-  "seen": 0,
-  "total": 0
+  "seen": 1,
+  "total": 1
  },
  "Setup-Photos-Win11.exe": {
   "carry": 0,
@@ -391,8 +391,8 @@
  },
  "Setup-RawExtension-Win11.exe": {
   "carry": 55,
-  "seen": 1,
-  "total": 56
+  "seen": 2,
+  "total": 57
  },
  "Setup-RemoteDesktop.exe": {
   "carry": 33,
@@ -401,8 +401,8 @@
  },
  "Setup-SnippingTool-Win10.exe": {
   "carry": 33,
-  "seen": 0,
-  "total": 33
+  "seen": 1,
+  "total": 34
  },
  "Setup-SnippingTool-Win11.exe": {
   "carry": 55,
@@ -461,23 +461,23 @@
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
-  "seen": 19,
-  "total": 19
+  "seen": 22,
+  "total": 22
  },
  "Setup-Theme-Mountains.exe": {
   "carry": 0,
-  "seen": 14,
-  "total": 14
+  "seen": 17,
+  "total": 17
  },
  "Setup-Theme-Space.exe": {
   "carry": 0,
-  "seen": 18,
-  "total": 18
+  "seen": 21,
+  "total": 21
  },
  "Setup-Theme-Water.exe": {
   "carry": 0,
-  "seen": 14,
-  "total": 14
+  "seen": 17,
+  "total": 17
  },
  "Setup-ToDo.exe": {
   "carry": 69,
@@ -486,8 +486,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 94,
-  "total": 99
+  "seen": 96,
+  "total": 101
  },
  "Setup-Translator-Original.exe": {
   "carry": 22,
@@ -521,8 +521,8 @@
  },
  "Setup-Widgets-Win11.exe": {
   "carry": 41,
-  "seen": 1,
-  "total": 42
+  "seen": 2,
+  "total": 43
  },
  "Setup-WinDbg.exe": {
   "carry": 1,
@@ -541,8 +541,8 @@
  },
  "SilentInstall.exe": {
   "carry": 35,
-  "seen": 5,
-  "total": 40
+  "seen": 6,
+  "total": 41
  },
  "StoreShell.exe": {
   "carry": 0,
@@ -556,13 +556,13 @@
  },
  "SubtitleStudio.exe": {
   "carry": 2,
-  "seen": 34,
-  "total": 36
+  "seen": 36,
+  "total": 38
  },
  "System-Components-All.exe": {
   "carry": 0,
-  "seen": 55,
-  "total": 55
+  "seen": 56,
+  "total": 56
  },
  "TikNick-Setup.exe": {
   "carry": 10,
@@ -646,8 +646,8 @@
  },
  "WINAPPS-W11-CORE.iso": {
   "carry": 87,
-  "seen": 0,
-  "total": 87
+  "seen": 2,
+  "total": 89
  },
  "WolfSheepCabbage.html": {
   "carry": 12,
