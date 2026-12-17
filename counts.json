@@ -20,8 +20,8 @@
   "total": 29
  },
  "disc-kit.zip": {
-  "carry": 1,
-  "seen": 36,
+  "carry": 37,
+  "seen": 0,
   "total": 37
  },
  "disc-runtime.zip": {
@@ -630,13 +630,13 @@
   "total": 2
  },
  "WINAPPS-W10-CORE.iso": {
-  "carry": 10,
-  "seen": 28,
+  "carry": 38,
+  "seen": 0,
   "total": 38
  },
  "WINAPPS-W11-CORE.iso": {
-  "carry": 33,
-  "seen": 54,
+  "carry": 87,
+  "seen": 0,
   "total": 87
  },
  "WolfSheepCabbage.html": {
