@@ -21,13 +21,13 @@
  },
  "disc-kit.zip": {
   "carry": 37,
-  "seen": 1,
-  "total": 38
+  "seen": 2,
+  "total": 39
  },
  "disc-runtime.zip": {
   "carry": 0,
-  "seen": 38,
-  "total": 38
+  "seen": 39,
+  "total": 39
  },
  "ELIZA.exe": {
   "carry": 1,
@@ -461,8 +461,8 @@
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
-  "seen": 16,
-  "total": 16
+  "seen": 19,
+  "total": 19
  },
  "Setup-Theme-Mountains.exe": {
   "carry": 0,
@@ -471,8 +471,8 @@
  },
  "Setup-Theme-Space.exe": {
   "carry": 0,
-  "seen": 15,
-  "total": 15
+  "seen": 18,
+  "total": 18
  },
  "Setup-Theme-Water.exe": {
   "carry": 0,
@@ -486,8 +486,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 92,
-  "total": 97
+  "seen": 94,
+  "total": 99
  },
  "Setup-Translator-Original.exe": {
   "carry": 22,
@@ -556,8 +556,8 @@
  },
  "SubtitleStudio.exe": {
   "carry": 2,
-  "seen": 32,
-  "total": 34
+  "seen": 34,
+  "total": 36
  },
  "System-Components-All.exe": {
   "carry": 0,
