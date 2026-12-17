@@ -1,8 +1,8 @@
 {
  "2049_Setup.exe": {
   "carry": 30,
-  "seen": 0,
-  "total": 30
+  "seen": 2,
+  "total": 32
  },
  "AnyDesk-5.2.1.exe": {
   "carry": 0,
@@ -16,8 +16,8 @@
  },
  "Csharf.bat": {
   "carry": 15,
-  "seen": 14,
-  "total": 29
+  "seen": 16,
+  "total": 31
  },
  "disc-kit.zip": {
   "carry": 37,
@@ -76,13 +76,13 @@
  },
  "OCR-Hebrew-Yiddish.exe": {
   "carry": 0,
-  "seen": 8,
-  "total": 8
+  "seen": 9,
+  "total": 9
  },
  "orbitap.html": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "Setup-3DViewer-Original.exe": {
   "carry": 14,
@@ -246,13 +246,13 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 52,
-  "total": 168
+  "seen": 53,
+  "total": 169
  },
  "Setup-MediaPlayer.exe": {
   "carry": 53,
-  "seen": 2,
-  "total": 55
+  "seen": 3,
+  "total": 56
  },
  "Setup-Messaging-Win10.exe": {
   "carry": 17,
@@ -286,8 +286,8 @@
  },
  "Setup-OfficeHub.exe": {
   "carry": 48,
-  "seen": 2,
-  "total": 50
+  "seen": 5,
+  "total": 53
  },
  "Setup-OneNote.exe": {
   "carry": 48,
@@ -406,8 +406,8 @@
  },
  "Setup-SnippingTool-Win11.exe": {
   "carry": 55,
-  "seen": 1,
-  "total": 56
+  "seen": 2,
+  "total": 57
  },
  "Setup-SoundRecorder-Win10.exe": {
   "carry": 23,
@@ -461,23 +461,23 @@
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
-  "seen": 22,
-  "total": 22
+  "seen": 23,
+  "total": 23
  },
  "Setup-Theme-Mountains.exe": {
   "carry": 0,
-  "seen": 17,
-  "total": 17
+  "seen": 18,
+  "total": 18
  },
  "Setup-Theme-Space.exe": {
   "carry": 0,
-  "seen": 21,
-  "total": 21
+  "seen": 22,
+  "total": 22
  },
  "Setup-Theme-Water.exe": {
   "carry": 0,
-  "seen": 17,
-  "total": 17
+  "seen": 18,
+  "total": 18
  },
  "Setup-ToDo.exe": {
   "carry": 69,
@@ -486,8 +486,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 96,
-  "total": 101
+  "seen": 97,
+  "total": 102
  },
  "Setup-Translator-Original.exe": {
   "carry": 22,
@@ -501,8 +501,8 @@
  },
  "Setup-VP9Extension.exe": {
   "carry": 58,
-  "seen": 2,
-  "total": 60
+  "seen": 3,
+  "total": 61
  },
  "Setup-Weather.exe": {
   "carry": 50,
