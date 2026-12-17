@@ -1653,6 +1653,8 @@ const EN = {
   'הכל': 'All',
   'Windows 10 ומעלה': 'Windows 10 and up',
   'ליבה': 'Core',
+  'כל החנות': 'The whole store',
+  'נפתח בגוגל דרייב': 'Opens on Google Drive',
   'הורדה בעברית': 'Download in Hebrew',
   'גרסה ניידת': 'Portable version',
   'עברית': 'Hebrew',
@@ -4322,6 +4324,7 @@ document.getElementById('q').addEventListener('input', e => {
 })();
 
 /* ===== ISO ===== */
+const FULL_ISO = [{ href: 'https://drive.google.com/file/d/14x4W3SHVtQ-cuPswIN0VwrewMi6p_UNN/view' }];
 function isoButtons() {
   const b = [];
   /* The sizes went from 582/445 MB to 1.2/1.1 GB when these two stopped being built by a second
@@ -4330,11 +4333,11 @@ function isoButtons() {
      small disc whose shop will not open on an offline Windows 10 is not small, it is broken. */
   if (LIVE['WINAPPS-W11-CORE.iso']) b.push('<a class="btn" href="' + REL + 'WINAPPS-W11-CORE.iso">' + T('ליבה') + ' · Win 11 · <span dir="ltr">1.6GB</span></a>');
   if (LIVE['WINAPPS-W10-CORE.iso']) b.push('<a class="btn" href="' + REL + 'WINAPPS-W10-CORE.iso">' + T('ליבה') + ' · Win 10 · <span dir="ltr">1.5GB</span></a>');
-  /* The full disc has no home - a GitHub release asset stops at 2GB and the disc is fifteen
-     times that. It sat here as a greyed-out "coming soon" for months, which is a dead end
-     dressed as a promise. The path that does exist is better anyway: pick what the machine
-     actually needs and burn exactly that, so the disc is the size of the job rather than the
-     size of the catalogue. The tool for it was already published; it just was not offered here. */
+  /* The full disc cannot live on GitHub - a release asset stops at 2GB and the disc is fifteen
+     times that - so it lives on Google Drive (17.12.2026) and opens there in a new tab. Building
+     your own disc stays beside it: most machines need a fraction of the catalogue. */
+  FULL_ISO.forEach(f => b.push('<a class="btn" href="' + f.href + '" target="_blank" rel="noopener" title="' +
+    T('נפתח בגוגל דרייב') + '">' + T('כל החנות') + ' · <span dir="ltr">33GB</span></a>'));
   b.push('<button class="btn lite" id="iso-own">' + T('דיסק משלכם — בוחרים מה נכנס') + '</button>');
   document.getElementById('iso-btns').innerHTML = b.join('');
   document.getElementById('iso-own').onclick = () => {
