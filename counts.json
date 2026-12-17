@@ -1,8 +1,8 @@
 {
  "2049_Setup.exe": {
   "carry": 25,
-  "seen": 3,
-  "total": 28
+  "seen": 5,
+  "total": 30
  },
  "AnyDesk-5.2.1.exe": {
   "carry": 0,
@@ -21,13 +21,13 @@
  },
  "disc-kit.zip": {
   "carry": 37,
-  "seen": 0,
-  "total": 37
+  "seen": 1,
+  "total": 38
  },
  "disc-runtime.zip": {
   "carry": 0,
-  "seen": 37,
-  "total": 37
+  "seen": 38,
+  "total": 38
  },
  "ELIZA.exe": {
   "carry": 1,
@@ -294,6 +294,11 @@
   "seen": 1,
   "total": 49
  },
+ "Setup-Otzaria.exe": {
+  "carry": 0,
+  "seen": 0,
+  "total": 0
+ },
  "Setup-Paint-Win11.exe": {
   "carry": 48,
   "seen": 1,
@@ -391,8 +396,8 @@
  },
  "Setup-RemoteDesktop.exe": {
   "carry": 33,
-  "seen": 2,
-  "total": 35
+  "seen": 4,
+  "total": 37
  },
  "Setup-SnippingTool-Win10.exe": {
   "carry": 33,
