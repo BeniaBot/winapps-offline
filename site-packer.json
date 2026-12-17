@@ -4682,6 +4682,7 @@
       "langMode": "chosen-at-install",
       "langHow": "ההתקנה שואלת באיזו שפה; אפשר גם לשנות אחר כך ב-Tools ← Options ← General ← Language.",
       "langHowEn": "The installer asks which language; it can also be changed later under Tools > Options > General > Language.",
+      "relver": "1.4.1.1032",
       "detect": "Everything",
       "note": "שתי גרסאות: היציבה (1.4) כברירת מחדל, וגרסת 1.5 החדשה יותר (בטא, אבל יציבה מאוד) עם שיפורים רבים כהורדה השנייה. שתיהן זעירות ועובדות לגמרי בלי רשת.",
       "noteEn": "Two versions: the stable 1.4 by default, and the newer 1.5 (a very stable beta) with many improvements as the second download. Both are tiny and work fully offline.",
@@ -5697,12 +5698,12 @@
       "cat": "תורה ולימוד",
       "desc": "ספרייה תורנית שהספרים כבר בתוך המתקין — תנ״ך, ש״ס, מדרש, הלכה, שו״ת וקבלה, עם חיפוש.",
       "color": "#8b5a2b",
-      "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.97%2B789/otzaria-0.9.97-windows-full.exe",
-      "match": "otzaria-*-windows-full.exe",
+      "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/Setup-Otzaria.exe",
+      "match": "Setup-Otzaria.exe",
       "files": [
         {
-          "exe": "otzaria-*-windows-full.exe",
-          "mb": 1919,
+          "exe": "Setup-Otzaria.exe",
+          "mb": 1,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -5714,15 +5715,98 @@
       "heb": true,
       "langMode": "hebrew-only",
       "repo": "Otzaria/otzaria",
-      "relver": "0.9.97+789",
+      "relver": "0.9.98.3",
       "needs": [
         "VCRedist64",
-        "WebView2"
+        "WebView2",
+        "OtzariaPart1",
+        "OtzariaPart2"
       ],
       "origin": "community",
-      "note": "הורדה אחת, בלי שלב שני. מופצת כאן באישור הפרויקט.",
-      "noteEn": "One download, no second step. Distributed here with the project's permission.",
-      "silent": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /ALLUSERS"
+      "src": "https://github.com/Otzaria/otzaria",
+      "more": [
+        {
+          "label": "חלק 1 מתוך 2",
+          "labelEn": "Part 1 of 2",
+          "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-000",
+          "mb": 1900
+        },
+        {
+          "label": "חלק 2 מתוך 2",
+          "labelEn": "Part 2 of 2",
+          "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-001",
+          "mb": 640
+        }
+      ],
+      "note": "המתקין המלא של אוצריא גדול מקובץ אחד, ולכן הוא מגיע בשני חלקים (שני הכפתורים שמתחת, 2.5 ג״ב). להוריד את שלושת הקבצים לאותה תיקייה ולהריץ את זה: הוא מחבר את החלקים, בודק שהם שלמים ומתקין. מופצת כאן באישור הפרויקט.",
+      "noteEn": "Otzaria's full installer is larger than one file, so it comes in two parts (the two buttons below, 2.5 GB). Download all three into one folder and run this one: it joins the parts, checks they are whole, and installs. Distributed here with the project's permission.",
+      "silent": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /ALLUSERS",
+      "alt": {
+        "label": "גרסה 0.9.97 — קובץ אחד, בלי חיבור חלקים",
+        "labelEn": "Version 0.9.97 - one file, no parts to join",
+        "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.97%2B789/otzaria-0.9.97-windows-full.exe",
+        "mb": 1919
+      }
+    },
+    {
+      "he": "אוצריא — חלק 1 מתוך 2",
+      "en": "OtzariaPart1",
+      "net": false,
+      "w32": true,
+      "cat": "תורה ולימוד",
+      "desc": "החלק הראשון של המתקין המלא. כל החלקים חייבים לשבת יחד",
+      "color": "#8b5a2b",
+      "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-000",
+      "match": "otzaria-*-windows-full.exe.part-000",
+      "files": [
+        {
+          "exe": "otzaria-*-windows-full.exe.part-000",
+          "mb": 1900,
+          "win": "all",
+          "minBuild": 0,
+          "ver": ""
+        }
+      ],
+      "descEn": "The first part of the full installer. All the parts must sit together",
+      "enName": "Otzaria — part 1 of 2",
+      "heb": true,
+      "langMode": "hebrew-only",
+      "repo": "Otzaria/otzaria",
+      "relver": "0.9.98.3+809",
+      "origin": "community",
+      "note": "קובץ נתונים, לא מתקין — אין מה להריץ. להניח באותה תיקייה עם חלק 2 ועם המתקין של אוצריא.",
+      "noteEn": "A data file, not an installer — there is nothing to run. Put it in one folder with part 2 and Otzaria's installer.",
+      "silent": "COPY:אוצריא"
+    },
+    {
+      "he": "אוצריא — חלק 2 מתוך 2",
+      "en": "OtzariaPart2",
+      "net": false,
+      "w32": true,
+      "cat": "תורה ולימוד",
+      "desc": "המשך אותו קובץ. כל החלקים חייבים לשבת יחד",
+      "color": "#8b5a2b",
+      "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-001",
+      "match": "otzaria-*-windows-full.exe.part-001",
+      "files": [
+        {
+          "exe": "otzaria-*-windows-full.exe.part-001",
+          "mb": 640,
+          "win": "all",
+          "minBuild": 0,
+          "ver": ""
+        }
+      ],
+      "descEn": "More of the same file. All the parts must sit together",
+      "enName": "Otzaria — part 2 of 2",
+      "heb": true,
+      "langMode": "hebrew-only",
+      "repo": "Otzaria/otzaria",
+      "relver": "0.9.98.3+809",
+      "origin": "community",
+      "note": "קובץ נתונים, לא מתקין — אין מה להריץ. להניח באותה תיקייה עם חלק 1 ועם המתקין של אוצריא.",
+      "noteEn": "A data file, not an installer — there is nothing to run. Put it in one folder with part 1 and Otzaria's installer.",
+      "silent": "COPY:אוצריא"
     },
     {
       "he": "כלי קודש",
@@ -5949,7 +6033,7 @@
       "heb": true,
       "langMode": "hebrew-only",
       "repo": "Ani-yakhol/Tarichon",
-      "relver": "v0.8.4",
+      "relver": "0.8.4",
       "origin": "community",
       "note": "המתקין המלא כולל את סביבת NET 8. מותקן למשתמש הנוכחי, בלי הרשאות מנהל.",
       "noteEn": "The Full installer bundles the .NET 8 runtime. Installs per-user, no admin.",
@@ -5981,7 +6065,7 @@
       "langMode": "follows-windows",
       "langHow": "הממשק עוקב אחרי שפת Windows. בחלונות בעברית הוא עולה בעברית; אפשר גם לבחור שפה בהגדרות של PowerToys עצמו.",
       "repo": "microsoft/PowerToys",
-      "relver": "v0.102.3290",
+      "relver": "0.102.3290.0",
       "detect": "PowerToys",
       "origin": "microsoft",
       "note": "המתקין למשתמש (User) כולל את סביבת ההרצה בתוכו — מתקין בלי הרשאות מנהל ובלי רשת. דורש Windows 11 (או 10 מעודכן).",
@@ -6041,6 +6125,7 @@
       "descEn": "Microsoft's system utilities: Process Explorer, Autoruns, PsExec and more — portable tools, no install.",
       "enName": "Sysinternals Suite",
       "icon": "icons/Sysinternals.png",
+      "relver": "2026.8",
       "origin": "microsoft",
       "note": "זיפ של כלים ניידים ישירות ממיקרוסופט: לפרוק ולהריץ כל כלי. אין התקנה, עובד לגמרי בלי רשת. (מחליף את גרסת החנות שלא נפתחה אופליין.)",
       "noteEn": "A zip of portable tools straight from Microsoft: extract and run any tool. No install, works fully offline. (Replaces the Store version that would not open offline.)",
@@ -6069,6 +6154,7 @@
       "enName": "WinDbg",
       "icon": "icons/WinDbg.png",
       "langMode": "follows-windows",
+      "relver": "1.2612.1001.0",
       "origin": "microsoft",
       "note": "קובץ msixbundle רשמי ממיקרוסופט (לא מהחנות): לחיצה כפולה פותחת את App Installer שמתקין אותו, והוא נפתח אופליין. גדול — כ-1.1 ג״ב. חלופה קלה יותר: \"כלי הדיבוג של Windows\" שבתוך ערכת ה-SDK.",
       "noteEn": "An official msixbundle from Microsoft (not the Store): double-click opens App Installer to install it, and it opens offline. Large — about 1.1 GB. A lighter alternative is the 'Debugging Tools for Windows' in the Windows SDK.",
@@ -6306,7 +6392,7 @@
       "near": "Tarichon",
       "langMode": "hebrew-only",
       "repo": "abaye123/ItimHebrewCalendar",
-      "relver": "v1.8.2",
+      "relver": "1.8.2",
       "origin": "community",
       "note": "הזמנים ההלכתיים מחושבים מקומית, ולכן ייתכנו סטיות של דקות ואין לסמוך עליהם למעשה.",
       "noteEn": "The halachic times are computed locally, so they can be off by minutes and should not be relied on in practice.",
@@ -6374,6 +6460,7 @@
       "icon": "icons/w32/capsfix.svg",
       "heb": true,
       "langMode": "hebrew-only",
+      "relver": "5",
       "origin": "community",
       "by": "cannon / mitmachim.top",
       "src": "https://mitmachim.top/topic/88637/",
@@ -6471,7 +6558,7 @@
       "enName": "Video2Audio",
       "heb": true,
       "repo": "egozkokus/Video2Audio",
-      "relver": "apps-v1",
+      "relver": "1.0.0 (עדכון 14.12.2026)",
       "needs": [
         "WebView2"
       ],

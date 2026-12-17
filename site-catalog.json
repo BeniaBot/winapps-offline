@@ -2428,6 +2428,7 @@
       "langHow": "ההתקנה שואלת באיזו שפה; אפשר גם לשנות אחר כך ב-Tools ← Options ← General ← Language.",
       "langHowEn": "The installer asks which language; it can also be changed later under Tools > Options > General > Language.",
       "detect": "Everything",
+      "relver": "1.4.1.1032",
       "files": [
         {
           "exe": "Everything-*-Setup.exe",
@@ -3440,29 +3441,112 @@
       "net": false,
       "heb": true,
       "w32": true,
-      "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.97%2B789/otzaria-0.9.97-windows-full.exe",
-      "match": "otzaria-*-windows-full.exe",
+      "url": "https://github.com/BeniaBot/winapps-offline/releases/download/apps-v1/Setup-Otzaria.exe",
+      "match": "Setup-Otzaria.exe",
       "silent": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /ALLUSERS",
+      "alt": {
+        "label": "גרסה 0.9.97 — קובץ אחד, בלי חיבור חלקים",
+        "labelEn": "Version 0.9.97 - one file, no parts to join",
+        "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.97%2B789/otzaria-0.9.97-windows-full.exe",
+        "mb": 1919
+      },
+      "more": [
+        {
+          "label": "חלק 1 מתוך 2",
+          "labelEn": "Part 1 of 2",
+          "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-000",
+          "mb": 1900
+        },
+        {
+          "label": "חלק 2 מתוך 2",
+          "labelEn": "Part 2 of 2",
+          "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-001",
+          "mb": 640
+        }
+      ],
       "repo": "Otzaria/otzaria",
       "icon": "icons/w32real/Otzaria.png",
       "color": "#8b5a2b",
       "desc": "ספרייה תורנית שהספרים כבר בתוך המתקין — תנ״ך, ש״ס, מדרש, הלכה, שו״ת וקבלה, עם חיפוש.",
       "descEn": "Torah library with the books inside the installer — Tanach, Shas, Midrash, Halacha, Responsa, Kabbalah, with search.",
       "enName": "Otzaria",
-      "noteEn": "One download, no second step. Distributed here with the project's permission.",
-      "note": "הורדה אחת, בלי שלב שני. מופצת כאן באישור הפרויקט.",
+      "noteEn": "Otzaria's full installer is larger than one file, so it comes in two parts (the two buttons below, 2.5 GB). Download all three into one folder and run this one: it joins the parts, checks they are whole, and installs. Distributed here with the project's permission.",
+      "note": "המתקין המלא של אוצריא גדול מקובץ אחד, ולכן הוא מגיע בשני חלקים (שני הכפתורים שמתחת, 2.5 ג״ב). להוריד את שלושת הקבצים לאותה תיקייה ולהריץ את זה: הוא מחבר את החלקים, בודק שהם שלמים ומתקין. מופצת כאן באישור הפרויקט.",
       "cat": "תורה ולימוד",
       "langMode": "hebrew-only",
       "needs": [
         "VCRedist64",
-        "WebView2"
+        "WebView2",
+        "OtzariaPart1",
+        "OtzariaPart2"
       ],
       "origin": "community",
-      "relver": "0.9.97+789",
+      "src": "https://github.com/Otzaria/otzaria",
+      "relver": "0.9.98.3",
       "files": [
         {
-          "exe": "otzaria-*-windows-full.exe",
-          "mb": 1919,
+          "exe": "Setup-Otzaria.exe",
+          "mb": 1,
+          "win": "all",
+          "minBuild": 0,
+          "ver": ""
+        }
+      ]
+    },
+    {
+      "he": "אוצריא — חלק 1 מתוך 2",
+      "en": "OtzariaPart1",
+      "net": false,
+      "heb": true,
+      "w32": true,
+      "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-000",
+      "match": "otzaria-*-windows-full.exe.part-000",
+      "silent": "COPY:אוצריא",
+      "repo": "Otzaria/otzaria",
+      "color": "#8b5a2b",
+      "desc": "החלק הראשון של המתקין המלא. כל החלקים חייבים לשבת יחד",
+      "descEn": "The first part of the full installer. All the parts must sit together",
+      "enName": "Otzaria — part 1 of 2",
+      "noteEn": "A data file, not an installer — there is nothing to run. Put it in one folder with part 2 and Otzaria's installer.",
+      "note": "קובץ נתונים, לא מתקין — אין מה להריץ. להניח באותה תיקייה עם חלק 2 ועם המתקין של אוצריא.",
+      "cat": "תורה ולימוד",
+      "langMode": "hebrew-only",
+      "origin": "community",
+      "relver": "0.9.98.3+809",
+      "files": [
+        {
+          "exe": "otzaria-*-windows-full.exe.part-000",
+          "mb": 1900,
+          "win": "all",
+          "minBuild": 0,
+          "ver": ""
+        }
+      ]
+    },
+    {
+      "he": "אוצריא — חלק 2 מתוך 2",
+      "en": "OtzariaPart2",
+      "net": false,
+      "heb": true,
+      "w32": true,
+      "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/otzaria-0.9.98-windows-full.exe.part-001",
+      "match": "otzaria-*-windows-full.exe.part-001",
+      "silent": "COPY:אוצריא",
+      "repo": "Otzaria/otzaria",
+      "color": "#8b5a2b",
+      "desc": "המשך אותו קובץ. כל החלקים חייבים לשבת יחד",
+      "descEn": "More of the same file. All the parts must sit together",
+      "enName": "Otzaria — part 2 of 2",
+      "noteEn": "A data file, not an installer — there is nothing to run. Put it in one folder with part 1 and Otzaria's installer.",
+      "note": "קובץ נתונים, לא מתקין — אין מה להריץ. להניח באותה תיקייה עם חלק 1 ועם המתקין של אוצריא.",
+      "cat": "תורה ולימוד",
+      "langMode": "hebrew-only",
+      "origin": "community",
+      "relver": "0.9.98.3+809",
+      "files": [
+        {
+          "exe": "otzaria-*-windows-full.exe.part-001",
+          "mb": 640,
           "win": "all",
           "minBuild": 0,
           "ver": ""
@@ -3689,7 +3773,7 @@
       "cat": "תורה ולימוד",
       "langMode": "hebrew-only",
       "origin": "community",
-      "relver": "v0.8.4",
+      "relver": "0.8.4",
       "files": [
         {
           "exe": "Tarichon-Setup-0.8.4-Full.exe",
@@ -3722,7 +3806,7 @@
       "langHow": "הממשק עוקב אחרי שפת Windows. בחלונות בעברית הוא עולה בעברית; אפשר גם לבחור שפה בהגדרות של PowerToys עצמו.",
       "detect": "PowerToys",
       "origin": "microsoft",
-      "relver": "v0.102.3290",
+      "relver": "0.102.3290.0",
       "files": [
         {
           "exe": "PowerToysUserSetup-*-x64.exe",
@@ -3781,6 +3865,7 @@
       "note": "זיפ של כלים ניידים ישירות ממיקרוסופט: לפרוק ולהריץ כל כלי. אין התקנה, עובד לגמרי בלי רשת. (מחליף את גרסת החנות שלא נפתחה אופליין.)",
       "cat": "כלי טכנאי",
       "origin": "microsoft",
+      "relver": "2026.8",
       "files": [
         {
           "exe": "SysinternalsSuite.zip",
@@ -3809,6 +3894,7 @@
       "cat": "כלי טכנאי",
       "langMode": "follows-windows",
       "origin": "microsoft",
+      "relver": "1.2612.1001.0",
       "files": [
         {
           "exe": "windbg.msixbundle",
@@ -4046,7 +4132,7 @@
       "near": "Tarichon",
       "langMode": "hebrew-only",
       "origin": "community",
-      "relver": "v1.8.2",
+      "relver": "1.8.2",
       "files": [
         {
           "exe": "ItimHebrewCalendar-Setup-1.8.2.exe",
@@ -4115,6 +4201,7 @@
       "origin": "community",
       "by": "cannon / mitmachim.top",
       "src": "https://mitmachim.top/topic/88637/",
+      "relver": "5",
       "files": [
         {
           "exe": "CapsFix-5.exe",
@@ -4214,7 +4301,7 @@
         "WebView2"
       ],
       "origin": "community",
-      "relver": "apps-v1",
+      "relver": "1.0.0 (עדכון 14.12.2026)",
       "files": [
         {
           "exe": "Video2Audio-setup.exe",
