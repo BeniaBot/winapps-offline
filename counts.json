@@ -206,8 +206,8 @@
  },
  "Setup-Hebrew.exe": {
   "carry": 0,
-  "seen": 53,
-  "total": 53
+  "seen": 55,
+  "total": 55
  },
  "Setup-HEIFExtension.exe": {
   "carry": 49,
@@ -426,8 +426,8 @@
  },
  "Setup-Store.exe": {
   "carry": 54,
-  "seen": 1,
-  "total": 55
+  "seen": 2,
+  "total": 56
  },
  "Setup-StorePurchase.exe": {
   "carry": 34,
