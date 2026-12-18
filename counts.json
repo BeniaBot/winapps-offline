@@ -1,8 +1,8 @@
 {
  "2049_Setup.exe": {
   "carry": 30,
-  "seen": 2,
-  "total": 32
+  "seen": 3,
+  "total": 33
  },
  "AnyDesk-5.2.1.exe": {
   "carry": 0,
@@ -16,28 +16,28 @@
  },
  "Csharf.bat": {
   "carry": 15,
-  "seen": 16,
-  "total": 31
+  "seen": 17,
+  "total": 32
  },
  "disc-kit.zip": {
   "carry": 37,
-  "seen": 4,
-  "total": 41
+  "seen": 5,
+  "total": 42
  },
  "disc-runtime.zip": {
   "carry": 0,
-  "seen": 41,
-  "total": 41
+  "seen": 42,
+  "total": 42
  },
  "ELIZA.exe": {
   "carry": 1,
-  "seen": 47,
-  "total": 48
+  "seen": 48,
+  "total": 49
  },
  "IsoBuilder.exe": {
   "carry": 61,
-  "seen": 8,
-  "total": 69
+  "seen": 9,
+  "total": 70
  },
  "NekuDot-Full.exe": {
   "carry": 7,
@@ -51,8 +51,8 @@
  },
  "NekuDot-Portable-Full.zip": {
   "carry": 0,
-  "seen": 0,
-  "total": 0
+  "seen": 1,
+  "total": 1
  },
  "NekuDot-Portable.zip": {
   "carry": 0,
@@ -116,8 +116,8 @@
  },
  "Setup-BingSearch-Win11.exe": {
   "carry": 0,
-  "seen": 1,
-  "total": 1
+  "seen": 2,
+  "total": 2
  },
  "Setup-BingSearch.exe": {
   "carry": 29,
@@ -281,8 +281,8 @@
  },
  "Setup-Notepad-Win11.exe": {
   "carry": 90,
-  "seen": 2,
-  "total": 92
+  "seen": 3,
+  "total": 93
  },
  "Setup-OfficeHub.exe": {
   "carry": 48,
@@ -406,8 +406,8 @@
  },
  "Setup-SnippingTool-Win11.exe": {
   "carry": 55,
-  "seen": 2,
-  "total": 57
+  "seen": 3,
+  "total": 58
  },
  "Setup-SoundRecorder-Win10.exe": {
   "carry": 23,
@@ -566,8 +566,8 @@
  },
  "TikNick-Setup.exe": {
   "carry": 10,
-  "seen": 10,
-  "total": 20
+  "seen": 11,
+  "total": 21
  },
  "UsageTimer.exe": {
   "carry": 0,
@@ -651,8 +651,8 @@
  },
  "WolfSheepCabbage.html": {
   "carry": 12,
-  "seen": 39,
-  "total": 51
+  "seen": 40,
+  "total": 52
  },
  "#87b32f25445b2575": {
   "carry": 8,
