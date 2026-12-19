@@ -1655,6 +1655,8 @@ const EN = {
   'ליבה': 'Core',
   'כל החנות': 'The whole store',
   'נפתח בגוגל דרייב': 'Opens on Google Drive',
+  'קישור חלופי': 'Alternative link',
+  'אותו דיסק, באתר אחסון אחר': 'The same disc, on another file host',
   'הורדה בעברית': 'Download in Hebrew',
   'גרסה ניידת': 'Portable version',
   'עברית': 'Hebrew',
@@ -4324,7 +4326,12 @@ document.getElementById('q').addEventListener('input', e => {
 })();
 
 /* ===== ISO ===== */
-const FULL_ISO = [{ href: 'https://did.li/2Rnsl' }]; // a did.li short link, never the bare Drive URL: filters block a Drive file whose direct link appears on a public page
+/* did.li short links, never the bare hosting URL: filters block a file whose direct link appears on a public page.
+   The second copy expires on 20.6.2027 unless it is renewed there. */
+const FULL_ISO = [
+  { href: 'https://did.li/2Rnsl', tip: 'נפתח בגוגל דרייב', size: '33GB' },
+  { href: 'https://did.li/qMEDN', tip: 'אותו דיסק, באתר אחסון אחר', note: 'קישור חלופי' },
+];
 function isoButtons() {
   const b = [];
   /* The sizes went from 582/445 MB to 1.2/1.1 GB when these two stopped being built by a second
@@ -4334,10 +4341,10 @@ function isoButtons() {
   if (LIVE['WINAPPS-W11-CORE.iso']) b.push('<a class="btn" href="' + REL + 'WINAPPS-W11-CORE.iso">' + T('ליבה') + ' · Win 11 · <span dir="ltr">1.6GB</span></a>');
   if (LIVE['WINAPPS-W10-CORE.iso']) b.push('<a class="btn" href="' + REL + 'WINAPPS-W10-CORE.iso">' + T('ליבה') + ' · Win 10 · <span dir="ltr">1.5GB</span></a>');
   /* The full disc cannot live on GitHub - a release asset stops at 2GB and the disc is fifteen
-     times that - so it lives on Google Drive (17.12.2026) and opens there in a new tab. Building
+     times that - so it lives on Google Drive (17.12.2026), with a second copy on another host, and opens there in a new tab. Building
      your own disc stays beside it: most machines need a fraction of the catalogue. */
-  FULL_ISO.forEach(f => b.push('<a class="btn" href="' + f.href + '" target="_blank" rel="noopener" title="' +
-    T('נפתח בגוגל דרייב') + '">' + T('כל החנות') + ' · <span dir="ltr">33GB</span></a>'));
+  FULL_ISO.forEach(f => b.push('<a class="btn' + (f.note ? ' lite' : '') + '" href="' + f.href + '" target="_blank" rel="noopener" title="' +
+    T(f.tip) + '">' + T('כל החנות') + ' · ' + (f.note ? T(f.note) : '<span dir="ltr">' + f.size + '</span>') + '</a>'));
   b.push('<button class="btn lite" id="iso-own">' + T('דיסק משלכם — בוחרים מה נכנס') + '</button>');
   document.getElementById('iso-btns').innerHTML = b.join('');
   document.getElementById('iso-own').onclick = () => {
