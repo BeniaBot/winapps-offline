@@ -21,13 +21,13 @@
  },
  "disc-kit.zip": {
   "carry": 37,
-  "seen": 5,
-  "total": 42
+  "seen": 6,
+  "total": 43
  },
  "disc-runtime.zip": {
   "carry": 0,
-  "seen": 42,
-  "total": 42
+  "seen": 43,
+  "total": 43
  },
  "ELIZA.exe": {
   "carry": 1,
@@ -246,8 +246,8 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 53,
-  "total": 169
+  "seen": 54,
+  "total": 170
  },
  "Setup-MediaPlayer.exe": {
   "carry": 53,
@@ -556,8 +556,8 @@
  },
  "SubtitleStudio.exe": {
   "carry": 2,
-  "seen": 36,
-  "total": 38
+  "seen": 37,
+  "total": 39
  },
  "System-Components-All.exe": {
   "carry": 0,
