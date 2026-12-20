@@ -36,8 +36,8 @@
  },
  "IsoBuilder.exe": {
   "carry": 61,
-  "seen": 9,
-  "total": 70
+  "seen": 10,
+  "total": 71
  },
  "NekuDot-Full.exe": {
   "carry": 7,
@@ -106,8 +106,8 @@
  },
  "Setup-AV1Extension.exe": {
   "carry": 56,
-  "seen": 3,
-  "total": 59
+  "seen": 4,
+  "total": 60
  },
  "Setup-BingSearch-Win10.exe": {
   "carry": 0,
@@ -136,8 +136,8 @@
  },
  "Setup-Calculator.exe": {
   "carry": 55,
-  "seen": 2,
-  "total": 57
+  "seen": 3,
+  "total": 58
  },
  "Setup-Camera.exe": {
   "carry": 50,
@@ -211,18 +211,18 @@
  },
  "Setup-HEIFExtension.exe": {
   "carry": 49,
-  "seen": 3,
-  "total": 52
+  "seen": 4,
+  "total": 53
  },
  "Setup-HEVCExtension-Win10.exe": {
   "carry": 26,
-  "seen": 0,
-  "total": 26
+  "seen": 1,
+  "total": 27
  },
  "Setup-HEVCExtension-Win11.exe": {
   "carry": 47,
-  "seen": 3,
-  "total": 50
+  "seen": 4,
+  "total": 51
  },
  "Setup-Journal-Original.exe": {
   "carry": 15,
@@ -251,8 +251,8 @@
  },
  "Setup-MediaPlayer.exe": {
   "carry": 53,
-  "seen": 5,
-  "total": 58
+  "seen": 6,
+  "total": 59
  },
  "Setup-Messaging-Win10.exe": {
   "carry": 17,
@@ -271,8 +271,8 @@
  },
  "Setup-MoviesTV.exe": {
   "carry": 59,
-  "seen": 4,
-  "total": 63
+  "seen": 5,
+  "total": 64
  },
  "Setup-News.exe": {
   "carry": 35,
@@ -281,8 +281,8 @@
  },
  "Setup-Notepad-Win11.exe": {
   "carry": 90,
-  "seen": 4,
-  "total": 94
+  "seen": 5,
+  "total": 95
  },
  "Setup-OfficeHub.exe": {
   "carry": 48,
@@ -301,8 +301,8 @@
  },
  "Setup-Paint-Win11.exe": {
   "carry": 48,
-  "seen": 2,
-  "total": 50
+  "seen": 3,
+  "total": 51
  },
  "Setup-Paint3D-Original.exe": {
   "carry": 10,
@@ -346,8 +346,8 @@
  },
  "Setup-Photos-Win11.exe": {
   "carry": 0,
-  "seen": 4,
-  "total": 4
+  "seen": 5,
+  "total": 5
  },
  "Setup-Photos.exe": {
   "carry": 4,
@@ -386,13 +386,13 @@
  },
  "Setup-RawExtension-Win10.exe": {
   "carry": 26,
-  "seen": 0,
-  "total": 26
+  "seen": 1,
+  "total": 27
  },
  "Setup-RawExtension-Win11.exe": {
   "carry": 55,
-  "seen": 4,
-  "total": 59
+  "seen": 5,
+  "total": 60
  },
  "Setup-RemoteDesktop.exe": {
   "carry": 33,
@@ -401,13 +401,13 @@
  },
  "Setup-SnippingTool-Win10.exe": {
   "carry": 33,
-  "seen": 2,
-  "total": 35
+  "seen": 3,
+  "total": 36
  },
  "Setup-SnippingTool-Win11.exe": {
   "carry": 55,
-  "seen": 4,
-  "total": 59
+  "seen": 6,
+  "total": 61
  },
  "Setup-SoundRecorder-Win10.exe": {
   "carry": 23,
@@ -501,8 +501,8 @@
  },
  "Setup-VP9Extension.exe": {
   "carry": 58,
-  "seen": 5,
-  "total": 63
+  "seen": 6,
+  "total": 64
  },
  "Setup-Weather.exe": {
   "carry": 50,
@@ -511,8 +511,8 @@
  },
  "Setup-WebpExtension.exe": {
   "carry": 64,
-  "seen": 3,
-  "total": 67
+  "seen": 4,
+  "total": 68
  },
  "Setup-Whiteboard.exe": {
   "carry": 1,
@@ -626,8 +626,8 @@
  },
  "Video2Audio-setup.exe": {
   "carry": 0,
-  "seen": 2,
-  "total": 2
+  "seen": 3,
+  "total": 3
  },
  "Widgets.NF.Setup.2.1.2.exe": {
   "carry": 0,
@@ -641,8 +641,8 @@
  },
  "WINAPPS-W10-CORE.iso": {
   "carry": 38,
-  "seen": 0,
-  "total": 38
+  "seen": 1,
+  "total": 39
  },
  "WINAPPS-W11-CORE.iso": {
   "carry": 87,
