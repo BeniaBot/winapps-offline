@@ -16,8 +16,8 @@
  },
  "Csharf.bat": {
   "carry": 15,
-  "seen": 17,
-  "total": 32
+  "seen": 18,
+  "total": 33
  },
  "disc-kit.zip": {
   "carry": 37,
@@ -181,8 +181,8 @@
  },
  "Setup-Family.exe": {
   "carry": 31,
-  "seen": 1,
-  "total": 32
+  "seen": 2,
+  "total": 33
  },
  "Setup-FeedbackHub.exe": {
   "carry": 28,
@@ -206,8 +206,8 @@
  },
  "Setup-Hebrew.exe": {
   "carry": 0,
-  "seen": 55,
-  "total": 55
+  "seen": 57,
+  "total": 57
  },
  "Setup-HEIFExtension.exe": {
   "carry": 49,
@@ -246,8 +246,8 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 54,
-  "total": 170
+  "seen": 55,
+  "total": 171
  },
  "Setup-MediaPlayer.exe": {
   "carry": 53,
@@ -276,8 +276,8 @@
  },
  "Setup-News.exe": {
   "carry": 35,
-  "seen": 1,
-  "total": 36
+  "seen": 3,
+  "total": 38
  },
  "Setup-Notepad-Win11.exe": {
   "carry": 90,
@@ -461,23 +461,23 @@
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
-  "seen": 23,
-  "total": 23
+  "seen": 24,
+  "total": 24
  },
  "Setup-Theme-Mountains.exe": {
   "carry": 0,
-  "seen": 18,
-  "total": 18
+  "seen": 19,
+  "total": 19
  },
  "Setup-Theme-Space.exe": {
   "carry": 0,
-  "seen": 22,
-  "total": 22
+  "seen": 23,
+  "total": 23
  },
  "Setup-Theme-Water.exe": {
   "carry": 0,
-  "seen": 18,
-  "total": 18
+  "seen": 19,
+  "total": 19
  },
  "Setup-ToDo.exe": {
   "carry": 69,
@@ -486,8 +486,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 97,
-  "total": 102
+  "seen": 98,
+  "total": 103
  },
  "Setup-Translator-Original.exe": {
   "carry": 22,
