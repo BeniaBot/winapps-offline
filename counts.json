@@ -251,8 +251,8 @@
  },
  "Setup-MediaPlayer.exe": {
   "carry": 53,
-  "seen": 10,
-  "total": 63
+  "seen": 12,
+  "total": 65
  },
  "Setup-Messaging-Win10.exe": {
   "carry": 17,
@@ -346,8 +346,8 @@
  },
  "Setup-Photos-Win11.exe": {
   "carry": 0,
-  "seen": 5,
-  "total": 5
+  "seen": 6,
+  "total": 6
  },
  "Setup-Photos.exe": {
   "carry": 4,
