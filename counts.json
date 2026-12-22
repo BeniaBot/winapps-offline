@@ -176,8 +176,8 @@
  },
  "Setup-Everything-Hebrew.exe": {
   "carry": 8,
-  "seen": 1,
-  "total": 9
+  "seen": 2,
+  "total": 10
  },
  "Setup-Family.exe": {
   "carry": 31,
@@ -271,8 +271,8 @@
  },
  "Setup-MoviesTV.exe": {
   "carry": 59,
-  "seen": 5,
-  "total": 64
+  "seen": 7,
+  "total": 66
  },
  "Setup-News.exe": {
   "carry": 35,
@@ -296,8 +296,8 @@
  },
  "Setup-Otzaria.exe": {
   "carry": 0,
-  "seen": 3,
-  "total": 3
+  "seen": 4,
+  "total": 4
  },
  "Setup-Paint-Win11.exe": {
   "carry": 48,
@@ -486,8 +486,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 101,
-  "total": 106
+  "seen": 102,
+  "total": 107
  },
  "Setup-Translator-Original.exe": {
   "carry": 22,
@@ -561,8 +561,8 @@
  },
  "System-Components-All.exe": {
   "carry": 0,
-  "seen": 56,
-  "total": 56
+  "seen": 57,
+  "total": 57
  },
  "TikNick-Setup.exe": {
   "carry": 10,
@@ -576,8 +576,8 @@
  },
  "VC2005-x64.exe": {
   "carry": 0,
-  "seen": 47,
-  "total": 47
+  "seen": 48,
+  "total": 48
  },
  "VC2005-x86.exe": {
   "carry": 0,
