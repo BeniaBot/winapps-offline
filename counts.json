@@ -1,8 +1,8 @@
 {
  "2049_Setup.exe": {
   "carry": 30,
-  "seen": 6,
-  "total": 36
+  "seen": 7,
+  "total": 37
  },
  "AnyDesk-5.2.1.exe": {
   "carry": 0,
@@ -11,13 +11,13 @@
  },
  "CapsFix-5.exe": {
   "carry": 0,
-  "seen": 33,
-  "total": 33
+  "seen": 34,
+  "total": 34
  },
  "Csharf.bat": {
   "carry": 15,
-  "seen": 19,
-  "total": 34
+  "seen": 21,
+  "total": 36
  },
  "disc-kit.zip": {
   "carry": 37,
@@ -36,8 +36,8 @@
  },
  "IsoBuilder.exe": {
   "carry": 61,
-  "seen": 10,
-  "total": 71
+  "seen": 11,
+  "total": 72
  },
  "NekuDot-Full.exe": {
   "carry": 7,
@@ -71,8 +71,8 @@
  },
  "OCR-Hebrew-Yiddish-ABBYY.exe": {
   "carry": 0,
-  "seen": 13,
-  "total": 13
+  "seen": 14,
+  "total": 14
  },
  "OCR-Hebrew-Yiddish.exe": {
   "carry": 0,
@@ -81,8 +81,8 @@
  },
  "orbitap.html": {
   "carry": 0,
-  "seen": 12,
-  "total": 12
+  "seen": 13,
+  "total": 13
  },
  "Setup-3DViewer-Original.exe": {
   "carry": 14,
@@ -211,8 +211,8 @@
  },
  "Setup-HEIFExtension.exe": {
   "carry": 49,
-  "seen": 4,
-  "total": 53
+  "seen": 6,
+  "total": 55
  },
  "Setup-HEVCExtension-Win10.exe": {
   "carry": 26,
@@ -281,8 +281,8 @@
  },
  "Setup-Notepad-Win11.exe": {
   "carry": 90,
-  "seen": 5,
-  "total": 95
+  "seen": 6,
+  "total": 96
  },
  "Setup-OfficeHub.exe": {
   "carry": 48,
@@ -461,23 +461,23 @@
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
-  "seen": 29,
-  "total": 29
+  "seen": 30,
+  "total": 30
  },
  "Setup-Theme-Mountains.exe": {
   "carry": 0,
-  "seen": 24,
-  "total": 24
+  "seen": 28,
+  "total": 28
  },
  "Setup-Theme-Space.exe": {
   "carry": 0,
-  "seen": 26,
-  "total": 26
+  "seen": 27,
+  "total": 27
  },
  "Setup-Theme-Water.exe": {
   "carry": 0,
-  "seen": 26,
-  "total": 26
+  "seen": 27,
+  "total": 27
  },
  "Setup-ToDo.exe": {
   "carry": 69,
@@ -486,8 +486,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 104,
-  "total": 109
+  "seen": 105,
+  "total": 110
  },
  "Setup-Translator-Original.exe": {
   "carry": 22,
@@ -541,8 +541,8 @@
  },
  "SilentInstall.exe": {
   "carry": 35,
-  "seen": 9,
-  "total": 44
+  "seen": 10,
+  "total": 45
  },
  "StoreShell.exe": {
   "carry": 0,
@@ -551,8 +551,8 @@
  },
  "Subtext.exe": {
   "carry": 0,
-  "seen": 7,
-  "total": 7
+  "seen": 8,
+  "total": 8
  },
  "SubtitleStudio.exe": {
   "carry": 2,
@@ -566,13 +566,13 @@
  },
  "TikNick-Setup.exe": {
   "carry": 10,
-  "seen": 12,
-  "total": 22
+  "seen": 13,
+  "total": 23
  },
  "UsageTimer.exe": {
   "carry": 0,
-  "seen": 10,
-  "total": 10
+  "seen": 11,
+  "total": 11
  },
  "VC2005-x64.exe": {
   "carry": 0,
@@ -641,18 +641,18 @@
  },
  "WINAPPS-W10-CORE.iso": {
   "carry": 38,
-  "seen": 1,
-  "total": 39
+  "seen": 6,
+  "total": 44
  },
  "WINAPPS-W11-CORE.iso": {
   "carry": 87,
-  "seen": 3,
-  "total": 90
+  "seen": 4,
+  "total": 91
  },
  "WolfSheepCabbage.html": {
   "carry": 12,
-  "seen": 43,
-  "total": 55
+  "seen": 44,
+  "total": 56
  },
  "#87b32f25445b2575": {
   "carry": 8,
