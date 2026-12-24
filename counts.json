@@ -426,13 +426,13 @@
  },
  "Setup-Store.exe": {
   "carry": 54,
-  "seen": 4,
-  "total": 58
+  "seen": 10,
+  "total": 64
  },
  "Setup-StorePurchase.exe": {
   "carry": 34,
-  "seen": 3,
-  "total": 37
+  "seen": 4,
+  "total": 38
  },
  "Setup-Sway-Original.exe": {
   "carry": 16,
