@@ -1,8 +1,8 @@
 {
  "2049_Setup.exe": {
   "carry": 30,
-  "seen": 7,
-  "total": 37
+  "seen": 8,
+  "total": 38
  },
  "AnyDesk-5.2.1.exe": {
   "carry": 0,
@@ -51,8 +51,8 @@
  },
  "NekuDot-Portable-Full.zip": {
   "carry": 0,
-  "seen": 1,
-  "total": 1
+  "seen": 2,
+  "total": 2
  },
  "NekuDot-Portable.zip": {
   "carry": 0,
@@ -486,8 +486,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 105,
-  "total": 110
+  "seen": 106,
+  "total": 111
  },
  "Setup-Translator-Original.exe": {
   "carry": 22,
