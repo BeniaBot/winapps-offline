@@ -11,13 +11,13 @@
  },
  "CapsFix-5.exe": {
   "carry": 0,
-  "seen": 34,
-  "total": 34
+  "seen": 36,
+  "total": 36
  },
  "Csharf.bat": {
   "carry": 15,
-  "seen": 23,
-  "total": 38
+  "seen": 24,
+  "total": 39
  },
  "disc-kit.zip": {
   "carry": 37,
@@ -101,8 +101,8 @@
  },
  "Setup-AppInstaller.exe": {
   "carry": 49,
-  "seen": 5,
-  "total": 54
+  "seen": 7,
+  "total": 56
  },
  "Setup-AV1Extension.exe": {
   "carry": 56,
@@ -141,8 +141,8 @@
  },
  "Setup-Camera.exe": {
   "carry": 50,
-  "seen": 7,
-  "total": 57
+  "seen": 8,
+  "total": 58
  },
  "Setup-Clipchamp.exe": {
   "carry": 63,
@@ -191,8 +191,8 @@
  },
  "Setup-FileRecovery.exe": {
   "carry": 78,
-  "seen": 4,
-  "total": 82
+  "seen": 5,
+  "total": 83
  },
  "Setup-GetHelp-Win10.exe": {
   "carry": 16,
@@ -206,8 +206,8 @@
  },
  "Setup-Hebrew.exe": {
   "carry": 0,
-  "seen": 64,
-  "total": 64
+  "seen": 65,
+  "total": 65
  },
  "Setup-HEIFExtension.exe": {
   "carry": 49,
@@ -316,13 +316,13 @@
  },
  "Setup-PCManager-Hebrew.exe": {
   "carry": 27,
-  "seen": 23,
-  "total": 50
+  "seen": 25,
+  "total": 52
  },
  "Setup-PCManager.exe": {
   "carry": 54,
-  "seen": 7,
-  "total": 61
+  "seen": 9,
+  "total": 63
  },
  "Setup-People.exe": {
   "carry": 36,
@@ -426,13 +426,13 @@
  },
  "Setup-Store.exe": {
   "carry": 54,
-  "seen": 10,
-  "total": 64
+  "seen": 12,
+  "total": 66
  },
  "Setup-StorePurchase.exe": {
   "carry": 34,
-  "seen": 4,
-  "total": 38
+  "seen": 7,
+  "total": 41
  },
  "Setup-Sway-Original.exe": {
   "carry": 16,
@@ -461,8 +461,8 @@
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
-  "seen": 32,
-  "total": 32
+  "seen": 33,
+  "total": 33
  },
  "Setup-Theme-Mountains.exe": {
   "carry": 0,
@@ -561,8 +561,8 @@
  },
  "System-Components-All.exe": {
   "carry": 0,
-  "seen": 58,
-  "total": 58
+  "seen": 59,
+  "total": 59
  },
  "TikNick-Setup.exe": {
   "carry": 10,
@@ -626,8 +626,8 @@
  },
  "Video2Audio-setup.exe": {
   "carry": 0,
-  "seen": 4,
-  "total": 4
+  "seen": 5,
+  "total": 5
  },
  "Widgets.NF.Setup.2.1.2.exe": {
   "carry": 0,
