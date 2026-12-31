@@ -246,13 +246,13 @@
  },
  "Setup-Maps.exe": {
   "carry": 116,
-  "seen": 61,
-  "total": 177
+  "seen": 62,
+  "total": 178
  },
  "Setup-MediaPlayer.exe": {
   "carry": 53,
-  "seen": 15,
-  "total": 68
+  "seen": 19,
+  "total": 72
  },
  "Setup-Messaging-Win10.exe": {
   "carry": 17,
@@ -271,8 +271,8 @@
  },
  "Setup-MoviesTV.exe": {
   "carry": 59,
-  "seen": 10,
-  "total": 69
+  "seen": 11,
+  "total": 70
  },
  "Setup-News.exe": {
   "carry": 35,
@@ -321,8 +321,8 @@
  },
  "Setup-PCManager.exe": {
   "carry": 54,
-  "seen": 9,
-  "total": 63
+  "seen": 11,
+  "total": 65
  },
  "Setup-People.exe": {
   "carry": 36,
@@ -346,8 +346,8 @@
  },
  "Setup-Photos-Win11.exe": {
   "carry": 0,
-  "seen": 6,
-  "total": 6
+  "seen": 7,
+  "total": 7
  },
  "Setup-Photos.exe": {
   "carry": 4,
@@ -406,8 +406,8 @@
  },
  "Setup-SnippingTool-Win11.exe": {
   "carry": 55,
-  "seen": 6,
-  "total": 61
+  "seen": 9,
+  "total": 64
  },
  "Setup-SoundRecorder-Win10.exe": {
   "carry": 23,
@@ -461,23 +461,23 @@
  },
  "Setup-Theme-Forest.exe": {
   "carry": 0,
-  "seen": 33,
-  "total": 33
+  "seen": 34,
+  "total": 34
  },
  "Setup-Theme-Mountains.exe": {
   "carry": 0,
-  "seen": 30,
-  "total": 30
+  "seen": 31,
+  "total": 31
  },
  "Setup-Theme-Space.exe": {
   "carry": 0,
-  "seen": 30,
-  "total": 30
+  "seen": 31,
+  "total": 31
  },
  "Setup-Theme-Water.exe": {
   "carry": 0,
-  "seen": 29,
-  "total": 29
+  "seen": 30,
+  "total": 30
  },
  "Setup-ToDo.exe": {
   "carry": 69,
@@ -486,8 +486,8 @@
  },
  "Setup-Translate.exe": {
   "carry": 5,
-  "seen": 109,
-  "total": 114
+  "seen": 110,
+  "total": 115
  },
  "Setup-Translator-Original.exe": {
   "carry": 22,
@@ -506,8 +506,8 @@
  },
  "Setup-Weather.exe": {
   "carry": 50,
-  "seen": 4,
-  "total": 54
+  "seen": 5,
+  "total": 55
  },
  "Setup-WebpExtension.exe": {
   "carry": 64,
